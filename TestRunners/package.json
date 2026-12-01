@@ -1,0 +1,23 @@
+{
+  "name": "test-runners",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:vitest": "vitest run",
+    "test:vitest-fast": "vitest run --no-isolate",
+    "test:jest-swc": "jest -c jest.swc.config.cjs",
+    "test:ts-jest": "jest -c jest.tsjest.config.cjs",
+    "test:node": "node --import ./setup-node.mjs --test 'tests/**/*.test.ts'",
+    "bench": "node scripts/bench.mjs 5"
+  },
+  "devDependencies": {
+    "@swc/core": "1.16.22",
+    "@swc/jest": "0.2.39",
+    "@types/jest": "*",
+    "jest": "30.5.2",
+    "ts-jest": "29.4.15",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2",
+    "zod": "4.6.7"
+  }
+}
