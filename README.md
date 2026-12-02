@@ -105,6 +105,7 @@ npm run dev
 | [BiomeVsEslint](BiomeVsEslint) | Biome замість ESLint + Prettier на справжньому проєкті |
 | [BuildTime](BuildTime) | next build: Turbopack проти webpack на NBY Shop |
 | [CVATailwind](CVATailwind) | class-variance-authority + Tailwind |
+| [DataFetching](DataFetching) | fetch + useEffect, SWR, TanStack Query: скільки запитів і KB |
 | [DateCompare](DateCompare) | Способи порівняння дат |
 | [DeepCloneRace](DeepCloneRace) | structuredClone, JSON і lodash cloneDeep |
 | [Knip](Knip) | Knip знаходить мертвий код |

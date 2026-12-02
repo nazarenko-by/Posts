@@ -1,0 +1,19 @@
+{
+  "name": "data-fetching",
+  "scripts": {
+    "build": "vite build",
+    "bench": "node scripts/bench.mjs 3"
+  },
+  "type": "module",
+  "dependencies": {
+    "@tanstack/react-query": "^5.108.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "swr": "^2.5.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.1"
+  },
+  "private": true
+}

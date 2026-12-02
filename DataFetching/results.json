@@ -1,0 +1,769 @@
+{
+  "date": "2026-12-02",
+  "runs": 3,
+  "versions": {
+    "react": "19.3.1",
+    "swr": "2.5.1",
+    "@tanstack/react-query": "5.108.4",
+    "vite": "8.4.1",
+    "chromium": "153.0.8010.12"
+  },
+  "results": {
+    "fetch": {
+      "jsGzipKB": 66.8,
+      "requests": 5,
+      "apiKB": 12.4,
+      "backMs": 189,
+      "againMs": 197,
+      "runs": [
+        {
+          "requests": [
+            {
+              "url": "/api/products",
+              "start": 89,
+              "end": 239,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products",
+              "start": 241,
+              "end": 391,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 3921,
+              "end": 4072,
+              "bytes": 2320
+            },
+            {
+              "url": "/api/products",
+              "start": 7112,
+              "end": 7263,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 10315,
+              "end": 10466,
+              "bytes": 2320
+            }
+          ],
+          "steps": [
+            {
+              "name": "каталог",
+              "at": 42
+            },
+            {
+              "name": "товар",
+              "at": 3893
+            },
+            {
+              "name": "назад",
+              "at": 7105
+            },
+            {
+              "name": "знову товар",
+              "at": 10300
+            },
+            {
+              "name": "інша вкладка",
+              "at": 13501
+            },
+            {
+              "name": "кінець",
+              "at": 16503
+            }
+          ],
+          "backMs": 191,
+          "againMs": 197,
+          "apiKB": 12.4
+        },
+        {
+          "requests": [
+            {
+              "url": "/api/products",
+              "start": 63,
+              "end": 214,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products",
+              "start": 215,
+              "end": 366,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 3902,
+              "end": 4053,
+              "bytes": 2320
+            },
+            {
+              "url": "/api/products",
+              "start": 7090,
+              "end": 7239,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 10300,
+              "end": 10451,
+              "bytes": 2320
+            }
+          ],
+          "steps": [
+            {
+              "name": "каталог",
+              "at": 28
+            },
+            {
+              "name": "товар",
+              "at": 3874
+            },
+            {
+              "name": "назад",
+              "at": 7084
+            },
+            {
+              "name": "знову товар",
+              "at": 10277
+            },
+            {
+              "name": "інша вкладка",
+              "at": 13487
+            },
+            {
+              "name": "кінець",
+              "at": 16490
+            }
+          ],
+          "backMs": 189,
+          "againMs": 205,
+          "apiKB": 12.4
+        },
+        {
+          "requests": [
+            {
+              "url": "/api/products",
+              "start": 67,
+              "end": 217,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products",
+              "start": 218,
+              "end": 369,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 3872,
+              "end": 4022,
+              "bytes": 2320
+            },
+            {
+              "url": "/api/products",
+              "start": 7056,
+              "end": 7206,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 10252,
+              "end": 10403,
+              "bytes": 2320
+            }
+          ],
+          "steps": [
+            {
+              "name": "каталог",
+              "at": 25
+            },
+            {
+              "name": "товар",
+              "at": 3857
+            },
+            {
+              "name": "назад",
+              "at": 7052
+            },
+            {
+              "name": "знову товар",
+              "at": 10242
+            },
+            {
+              "name": "інша вкладка",
+              "at": 13438
+            },
+            {
+              "name": "кінець",
+              "at": 16439
+            }
+          ],
+          "backMs": 186,
+          "againMs": 193,
+          "apiKB": 12.4
+        }
+      ]
+    },
+    "swr": {
+      "jsGzipKB": 72,
+      "requests": 5,
+      "apiKB": 12.4,
+      "backMs": 11,
+      "againMs": 25,
+      "runs": [
+        {
+          "requests": [
+            {
+              "url": "/api/products",
+              "start": 64,
+              "end": 214,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 3284,
+              "end": 3435,
+              "bytes": 2320
+            },
+            {
+              "url": "/api/products",
+              "start": 6471,
+              "end": 6622,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 9510,
+              "end": 9661,
+              "bytes": 2320
+            },
+            {
+              "url": "/api/products",
+              "start": 12511,
+              "end": 12661,
+              "bytes": 2698
+            }
+          ],
+          "steps": [
+            {
+              "name": "каталог",
+              "at": 27
+            },
+            {
+              "name": "товар",
+              "at": 3259
+            },
+            {
+              "name": "назад",
+              "at": 6464
+            },
+            {
+              "name": "знову товар",
+              "at": 9480
+            },
+            {
+              "name": "інша вкладка",
+              "at": 12509
+            },
+            {
+              "name": "кінець",
+              "at": 15514
+            }
+          ],
+          "backMs": 13,
+          "againMs": 23,
+          "apiKB": 12.4
+        },
+        {
+          "requests": [
+            {
+              "url": "/api/products",
+              "start": 59,
+              "end": 209,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 3277,
+              "end": 3427,
+              "bytes": 2320
+            },
+            {
+              "url": "/api/products",
+              "start": 6459,
+              "end": 6610,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 9504,
+              "end": 9654,
+              "bytes": 2320
+            },
+            {
+              "url": "/api/products",
+              "start": 12506,
+              "end": 12657,
+              "bytes": 2698
+            }
+          ],
+          "steps": [
+            {
+              "name": "каталог",
+              "at": 26
+            },
+            {
+              "name": "товар",
+              "at": 3251
+            },
+            {
+              "name": "назад",
+              "at": 6455
+            },
+            {
+              "name": "знову товар",
+              "at": 9468
+            },
+            {
+              "name": "інша вкладка",
+              "at": 12503
+            },
+            {
+              "name": "кінець",
+              "at": 15506
+            }
+          ],
+          "backMs": 10,
+          "againMs": 28,
+          "apiKB": 12.4
+        },
+        {
+          "requests": [
+            {
+              "url": "/api/products",
+              "start": 57,
+              "end": 207,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 3263,
+              "end": 3414,
+              "bytes": 2320
+            },
+            {
+              "url": "/api/products",
+              "start": 6448,
+              "end": 6600,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 9490,
+              "end": 9641,
+              "bytes": 2320
+            },
+            {
+              "url": "/api/products",
+              "start": 12495,
+              "end": 12645,
+              "bytes": 2698
+            }
+          ],
+          "steps": [
+            {
+              "name": "каталог",
+              "at": 26
+            },
+            {
+              "name": "товар",
+              "at": 3248
+            },
+            {
+              "name": "назад",
+              "at": 6443
+            },
+            {
+              "name": "знову товар",
+              "at": 9458
+            },
+            {
+              "name": "інша вкладка",
+              "at": 12490
+            },
+            {
+              "name": "кінець",
+              "at": 15496
+            }
+          ],
+          "backMs": 11,
+          "againMs": 25,
+          "apiKB": 12.4
+        }
+      ]
+    },
+    "tanstack": {
+      "jsGzipKB": 76.2,
+      "requests": 6,
+      "apiKB": 14.7,
+      "backMs": 14,
+      "againMs": 35,
+      "runs": [
+        {
+          "requests": [
+            {
+              "url": "/api/products",
+              "start": 86,
+              "end": 236,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 3293,
+              "end": 3442,
+              "bytes": 2320
+            },
+            {
+              "url": "/api/products",
+              "start": 6482,
+              "end": 6633,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 9521,
+              "end": 9672,
+              "bytes": 2320
+            },
+            {
+              "url": "/api/products",
+              "start": 12541,
+              "end": 12691,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 12541,
+              "end": 12692,
+              "bytes": 2320
+            }
+          ],
+          "steps": [
+            {
+              "name": "каталог",
+              "at": 33
+            },
+            {
+              "name": "товар",
+              "at": 3274
+            },
+            {
+              "name": "назад",
+              "at": 6475
+            },
+            {
+              "name": "знову товар",
+              "at": 9494
+            },
+            {
+              "name": "інша вкладка",
+              "at": 12538
+            },
+            {
+              "name": "кінець",
+              "at": 15543
+            }
+          ],
+          "backMs": 15,
+          "againMs": 37,
+          "apiKB": 14.7
+        },
+        {
+          "requests": [
+            {
+              "url": "/api/products",
+              "start": 90,
+              "end": 241,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 3303,
+              "end": 3454,
+              "bytes": 2320
+            },
+            {
+              "url": "/api/products",
+              "start": 6490,
+              "end": 6641,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 9515,
+              "end": 9665,
+              "bytes": 2320
+            },
+            {
+              "url": "/api/products",
+              "start": 12535,
+              "end": 12686,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 12536,
+              "end": 12686,
+              "bytes": 2320
+            }
+          ],
+          "steps": [
+            {
+              "name": "каталог",
+              "at": 32
+            },
+            {
+              "name": "товар",
+              "at": 3273
+            },
+            {
+              "name": "назад",
+              "at": 6484
+            },
+            {
+              "name": "знову товар",
+              "at": 9503
+            },
+            {
+              "name": "інша вкладка",
+              "at": 12532
+            },
+            {
+              "name": "кінець",
+              "at": 15539
+            }
+          ],
+          "backMs": 14,
+          "againMs": 21,
+          "apiKB": 14.7
+        },
+        {
+          "requests": [
+            {
+              "url": "/api/products",
+              "start": 77,
+              "end": 228,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 3285,
+              "end": 3436,
+              "bytes": 2320
+            },
+            {
+              "url": "/api/products",
+              "start": 6474,
+              "end": 6625,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 9515,
+              "end": 9665,
+              "bytes": 2320
+            },
+            {
+              "url": "/api/products",
+              "start": 12534,
+              "end": 12684,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 12535,
+              "end": 12685,
+              "bytes": 2320
+            }
+          ],
+          "steps": [
+            {
+              "name": "каталог",
+              "at": 32
+            },
+            {
+              "name": "товар",
+              "at": 3263
+            },
+            {
+              "name": "назад",
+              "at": 6469
+            },
+            {
+              "name": "знову товар",
+              "at": 9488
+            },
+            {
+              "name": "інша вкладка",
+              "at": 12531
+            },
+            {
+              "name": "кінець",
+              "at": 15537
+            }
+          ],
+          "backMs": 14,
+          "againMs": 35,
+          "apiKB": 14.7
+        }
+      ]
+    },
+    "tanstack-stale": {
+      "jsGzipKB": 76.2,
+      "requests": 2,
+      "apiKB": 4.9,
+      "backMs": 11,
+      "againMs": 23,
+      "runs": [
+        {
+          "requests": [
+            {
+              "url": "/api/products",
+              "start": 74,
+              "end": 224,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 3289,
+              "end": 3440,
+              "bytes": 2320
+            }
+          ],
+          "steps": [
+            {
+              "name": "каталог",
+              "at": 30
+            },
+            {
+              "name": "товар",
+              "at": 3266
+            },
+            {
+              "name": "назад",
+              "at": 6470
+            },
+            {
+              "name": "знову товар",
+              "at": 9485
+            },
+            {
+              "name": "інша вкладка",
+              "at": 12514
+            },
+            {
+              "name": "кінець",
+              "at": 15517
+            }
+          ],
+          "backMs": 11,
+          "againMs": 23,
+          "apiKB": 4.9
+        },
+        {
+          "requests": [
+            {
+              "url": "/api/products",
+              "start": 110,
+              "end": 261,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 3346,
+              "end": 3497,
+              "bytes": 2320
+            }
+          ],
+          "steps": [
+            {
+              "name": "каталог",
+              "at": 50
+            },
+            {
+              "name": "товар",
+              "at": 3317
+            },
+            {
+              "name": "назад",
+              "at": 6525
+            },
+            {
+              "name": "знову товар",
+              "at": 9537
+            },
+            {
+              "name": "інша вкладка",
+              "at": 12568
+            },
+            {
+              "name": "кінець",
+              "at": 15571
+            }
+          ],
+          "backMs": 9,
+          "againMs": 27,
+          "apiKB": 4.9
+        },
+        {
+          "requests": [
+            {
+              "url": "/api/products",
+              "start": 70,
+              "end": 220,
+              "bytes": 2698
+            },
+            {
+              "url": "/api/products/1",
+              "start": 3275,
+              "end": 3425,
+              "bytes": 2320
+            }
+          ],
+          "steps": [
+            {
+              "name": "каталог",
+              "at": 30
+            },
+            {
+              "name": "товар",
+              "at": 3256
+            },
+            {
+              "name": "назад",
+              "at": 6456
+            },
+            {
+              "name": "знову товар",
+              "at": 9471
+            },
+            {
+              "name": "інша вкладка",
+              "at": 12492
+            },
+            {
+              "name": "кінець",
+              "at": 15495
+            }
+          ],
+          "backMs": 11,
+          "againMs": 17,
+          "apiKB": 4.9
+        }
+      ]
+    }
+  }
+}
