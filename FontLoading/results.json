@@ -1,0 +1,855 @@
+{
+  "date": "2026-12-03",
+  "runs": 5,
+  "throttling": "RTT 150 мс, 1,6 Мбіт/с, CPU ×4, 390×844",
+  "results": {
+    "as-is": {
+      "fcp": 784,
+      "lcp": 784,
+      "cls": 0,
+      "h1Font": "-apple-system",
+      "fontRequests": 4,
+      "fontKB": 79.5,
+      "fontsDone": 1004,
+      "fontHosts": [
+        "localhost:3210"
+      ],
+      "waterfall": [
+        {
+          "host": "localhost:3210",
+          "file": "4fa387ec64143e14-s.p.2tuy5pz7dlieh.woff2",
+          "start": 179,
+          "end": 626,
+          "kb": 12.9
+        },
+        {
+          "host": "localhost:3210",
+          "file": "797e433ab948586e-s.p.0r6juujl39pe6.woff2",
+          "start": 181,
+          "end": 859,
+          "kb": 22.9
+        },
+        {
+          "host": "localhost:3210",
+          "file": "8a480f0b521d4e75-s.p.1qq4vpdcun5oj.woff2",
+          "start": 181,
+          "end": 701,
+          "kb": 14.8
+        },
+        {
+          "host": "localhost:3210",
+          "file": "caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2",
+          "start": 181,
+          "end": 986,
+          "kb": 28.9
+        }
+      ],
+      "runs": [
+        {
+          "cls": 0,
+          "lcp": 784,
+          "fcp": 784,
+          "h1Font": "-apple-system",
+          "fonts": [
+            {
+              "host": "localhost:3210",
+              "file": "4fa387ec64143e14-s.p.2tuy5pz7dlieh.woff2",
+              "start": 182,
+              "end": 636,
+              "kb": 12.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "797e433ab948586e-s.p.0r6juujl39pe6.woff2",
+              "start": 183,
+              "end": 869,
+              "kb": 22.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "8a480f0b521d4e75-s.p.1qq4vpdcun5oj.woff2",
+              "start": 183,
+              "end": 711,
+              "kb": 14.8
+            },
+            {
+              "host": "localhost:3210",
+              "file": "caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2",
+              "start": 184,
+              "end": 1018,
+              "kb": 28.9
+            }
+          ]
+        },
+        {
+          "cls": 0,
+          "lcp": 804,
+          "fcp": 804,
+          "h1Font": "-apple-system",
+          "fonts": [
+            {
+              "host": "localhost:3210",
+              "file": "4fa387ec64143e14-s.p.2tuy5pz7dlieh.woff2",
+              "start": 184,
+              "end": 613,
+              "kb": 12.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "797e433ab948586e-s.p.0r6juujl39pe6.woff2",
+              "start": 184,
+              "end": 876,
+              "kb": 22.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "8a480f0b521d4e75-s.p.1qq4vpdcun5oj.woff2",
+              "start": 185,
+              "end": 718,
+              "kb": 14.8
+            },
+            {
+              "host": "localhost:3210",
+              "file": "caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2",
+              "start": 186,
+              "end": 1011,
+              "kb": 28.9
+            }
+          ]
+        },
+        {
+          "cls": 0,
+          "lcp": 780,
+          "fcp": 780,
+          "h1Font": "-apple-system",
+          "fonts": [
+            {
+              "host": "localhost:3210",
+              "file": "4fa387ec64143e14-s.p.2tuy5pz7dlieh.woff2",
+              "start": 179,
+              "end": 626,
+              "kb": 12.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "797e433ab948586e-s.p.0r6juujl39pe6.woff2",
+              "start": 181,
+              "end": 859,
+              "kb": 22.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "8a480f0b521d4e75-s.p.1qq4vpdcun5oj.woff2",
+              "start": 181,
+              "end": 701,
+              "kb": 14.8
+            },
+            {
+              "host": "localhost:3210",
+              "file": "caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2",
+              "start": 181,
+              "end": 986,
+              "kb": 28.9
+            }
+          ]
+        },
+        {
+          "cls": 0,
+          "lcp": 788,
+          "fcp": 788,
+          "h1Font": "-apple-system",
+          "fonts": [
+            {
+              "host": "localhost:3210",
+              "file": "4fa387ec64143e14-s.p.2tuy5pz7dlieh.woff2",
+              "start": 175,
+              "end": 628,
+              "kb": 12.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "797e433ab948586e-s.p.0r6juujl39pe6.woff2",
+              "start": 175,
+              "end": 861,
+              "kb": 22.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "8a480f0b521d4e75-s.p.1qq4vpdcun5oj.woff2",
+              "start": 175,
+              "end": 714,
+              "kb": 14.8
+            },
+            {
+              "host": "localhost:3210",
+              "file": "caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2",
+              "start": 175,
+              "end": 1003,
+              "kb": 28.9
+            }
+          ]
+        },
+        {
+          "cls": 0,
+          "lcp": 784,
+          "fcp": 784,
+          "h1Font": "-apple-system",
+          "fonts": [
+            {
+              "host": "localhost:3210",
+              "file": "4fa387ec64143e14-s.p.2tuy5pz7dlieh.woff2",
+              "start": 177,
+              "end": 621,
+              "kb": 12.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "797e433ab948586e-s.p.0r6juujl39pe6.woff2",
+              "start": 178,
+              "end": 861,
+              "kb": 22.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "8a480f0b521d4e75-s.p.1qq4vpdcun5oj.woff2",
+              "start": 178,
+              "end": 704,
+              "kb": 14.8
+            },
+            {
+              "host": "localhost:3210",
+              "file": "caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2",
+              "start": 179,
+              "end": 1004,
+              "kb": 28.9
+            }
+          ]
+        }
+      ]
+    },
+    "next-font": {
+      "fcp": 812,
+      "lcp": 2044,
+      "cls": 0,
+      "h1Font": "Geist",
+      "fontRequests": 5,
+      "fontKB": 94.2,
+      "fontsDone": 1340,
+      "fontHosts": [
+        "localhost:3210"
+      ],
+      "waterfall": [
+        {
+          "host": "localhost:3210",
+          "file": "4fa387ec64143e14-s.p.2tuy5pz7dlieh.woff2",
+          "start": 182,
+          "end": 651,
+          "kb": 12.9
+        },
+        {
+          "host": "localhost:3210",
+          "file": "797e433ab948586e-s.p.0r6juujl39pe6.woff2",
+          "start": 182,
+          "end": 883,
+          "kb": 22.9
+        },
+        {
+          "host": "localhost:3210",
+          "file": "8a480f0b521d4e75-s.p.1qq4vpdcun5oj.woff2",
+          "start": 183,
+          "end": 741,
+          "kb": 14.8
+        },
+        {
+          "host": "localhost:3210",
+          "file": "caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2",
+          "start": 183,
+          "end": 1033,
+          "kb": 28.9
+        },
+        {
+          "host": "localhost:3210",
+          "file": "bbc41e54d2fcbd21-s.1rgnod-3esatf.woff2",
+          "start": 681,
+          "end": 1340,
+          "kb": 14.7
+        }
+      ],
+      "runs": [
+        {
+          "cls": 0.0000036425388278306003,
+          "lcp": 2056,
+          "fcp": 788,
+          "h1Font": "Geist",
+          "fonts": [
+            {
+              "host": "localhost:3210",
+              "file": "4fa387ec64143e14-s.p.2tuy5pz7dlieh.woff2",
+              "start": 170,
+              "end": 636,
+              "kb": 12.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "797e433ab948586e-s.p.0r6juujl39pe6.woff2",
+              "start": 171,
+              "end": 869,
+              "kb": 22.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "8a480f0b521d4e75-s.p.1qq4vpdcun5oj.woff2",
+              "start": 171,
+              "end": 719,
+              "kb": 14.8
+            },
+            {
+              "host": "localhost:3210",
+              "file": "caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2",
+              "start": 173,
+              "end": 1019,
+              "kb": 28.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "bbc41e54d2fcbd21-s.1rgnod-3esatf.woff2",
+              "start": 658,
+              "end": 1319,
+              "kb": 14.7
+            }
+          ]
+        },
+        {
+          "cls": 0.0000036425388278306003,
+          "lcp": 2044,
+          "fcp": 824,
+          "h1Font": "Geist",
+          "fonts": [
+            {
+              "host": "localhost:3210",
+              "file": "4fa387ec64143e14-s.p.2tuy5pz7dlieh.woff2",
+              "start": 169,
+              "end": 625,
+              "kb": 12.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "797e433ab948586e-s.p.0r6juujl39pe6.woff2",
+              "start": 169,
+              "end": 851,
+              "kb": 22.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "8a480f0b521d4e75-s.p.1qq4vpdcun5oj.woff2",
+              "start": 169,
+              "end": 700,
+              "kb": 14.8
+            },
+            {
+              "host": "localhost:3210",
+              "file": "caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2",
+              "start": 169,
+              "end": 979,
+              "kb": 28.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "bbc41e54d2fcbd21-s.1rgnod-3esatf.woff2",
+              "start": 688,
+              "end": 1368,
+              "kb": 14.7
+            }
+          ]
+        },
+        {
+          "cls": 0.0000036425388278306003,
+          "lcp": 2052,
+          "fcp": 812,
+          "h1Font": "Geist",
+          "fonts": [
+            {
+              "host": "localhost:3210",
+              "file": "4fa387ec64143e14-s.p.2tuy5pz7dlieh.woff2",
+              "start": 182,
+              "end": 651,
+              "kb": 12.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "797e433ab948586e-s.p.0r6juujl39pe6.woff2",
+              "start": 182,
+              "end": 883,
+              "kb": 22.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "8a480f0b521d4e75-s.p.1qq4vpdcun5oj.woff2",
+              "start": 183,
+              "end": 741,
+              "kb": 14.8
+            },
+            {
+              "host": "localhost:3210",
+              "file": "caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2",
+              "start": 183,
+              "end": 1033,
+              "kb": 28.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "bbc41e54d2fcbd21-s.1rgnod-3esatf.woff2",
+              "start": 681,
+              "end": 1340,
+              "kb": 14.7
+            }
+          ]
+        },
+        {
+          "cls": 0.0000036425388278306003,
+          "lcp": 2036,
+          "fcp": 848,
+          "h1Font": "Geist",
+          "fonts": [
+            {
+              "host": "localhost:3210",
+              "file": "4fa387ec64143e14-s.p.2tuy5pz7dlieh.woff2",
+              "start": 176,
+              "end": 621,
+              "kb": 12.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "797e433ab948586e-s.p.0r6juujl39pe6.woff2",
+              "start": 177,
+              "end": 862,
+              "kb": 22.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "8a480f0b521d4e75-s.p.1qq4vpdcun5oj.woff2",
+              "start": 181,
+              "end": 719,
+              "kb": 14.8
+            },
+            {
+              "host": "localhost:3210",
+              "file": "caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2",
+              "start": 181,
+              "end": 1004,
+              "kb": 28.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "bbc41e54d2fcbd21-s.1rgnod-3esatf.woff2",
+              "start": 702,
+              "end": 1386,
+              "kb": 14.7
+            }
+          ]
+        },
+        {
+          "cls": 0.0000036425388278306003,
+          "lcp": 2036,
+          "fcp": 796,
+          "h1Font": "Geist",
+          "fonts": [
+            {
+              "host": "localhost:3210",
+              "file": "4fa387ec64143e14-s.p.2tuy5pz7dlieh.woff2",
+              "start": 174,
+              "end": 636,
+              "kb": 12.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "797e433ab948586e-s.p.0r6juujl39pe6.woff2",
+              "start": 175,
+              "end": 868,
+              "kb": 22.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "8a480f0b521d4e75-s.p.1qq4vpdcun5oj.woff2",
+              "start": 175,
+              "end": 704,
+              "kb": 14.8
+            },
+            {
+              "host": "localhost:3210",
+              "file": "caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2",
+              "start": 175,
+              "end": 1026,
+              "kb": 28.9
+            },
+            {
+              "host": "localhost:3210",
+              "file": "bbc41e54d2fcbd21-s.1rgnod-3esatf.woff2",
+              "start": 662,
+              "end": 1326,
+              "kb": 14.7
+            }
+          ]
+        }
+      ]
+    },
+    "google-link": {
+      "fcp": 612,
+      "lcp": 2072,
+      "cls": 0,
+      "h1Font": "Geist",
+      "fontRequests": 6,
+      "fontKB": 98.2,
+      "fontsDone": 1664,
+      "fontHosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com"
+      ],
+      "waterfall": [
+        {
+          "host": "fonts.googleapis.com",
+          "file": "css2?family=Geist:wght@100..900&family=G",
+          "start": 173,
+          "end": 426,
+          "kb": 1.4
+        },
+        {
+          "host": "fonts.gstatic.com",
+          "file": "or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+          "start": 503,
+          "end": 1581,
+          "kb": 23.3
+        },
+        {
+          "host": "fonts.gstatic.com",
+          "file": "gyByhwUxId8gMEwcGFU.woff2",
+          "start": 504,
+          "end": 1664,
+          "kb": 29.5
+        },
+        {
+          "host": "fonts.gstatic.com",
+          "file": "or3nQ6H-1_WfwkMZI_qYFrkdmgPn.woff2",
+          "start": 517,
+          "end": 1446,
+          "kb": 15.1
+        },
+        {
+          "host": "fonts.gstatic.com",
+          "file": "or3nQ6H-1_WfwkMZI_qYFrMdmgPn.woff2",
+          "start": 517,
+          "end": 1408,
+          "kb": 13.4
+        },
+        {
+          "host": "fonts.gstatic.com",
+          "file": "gyByhwUxId8gMEwYGFWfOw.woff2",
+          "start": 546,
+          "end": 1566,
+          "kb": 15.5
+        }
+      ],
+      "runs": [
+        {
+          "cls": 0.0000036425388278306003,
+          "lcp": 2060,
+          "fcp": 600,
+          "h1Font": "Geist",
+          "fonts": [
+            {
+              "host": "fonts.googleapis.com",
+              "file": "css2?family=Geist:wght@100..900&family=G",
+              "start": 185,
+              "end": 442,
+              "kb": 1.4
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+              "start": 482,
+              "end": 1581,
+              "kb": 23.3
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "gyByhwUxId8gMEwcGFU.woff2",
+              "start": 483,
+              "end": 1670,
+              "kb": 29.5
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "or3nQ6H-1_WfwkMZI_qYFrkdmgPn.woff2",
+              "start": 496,
+              "end": 1461,
+              "kb": 15.1
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "or3nQ6H-1_WfwkMZI_qYFrMdmgPn.woff2",
+              "start": 497,
+              "end": 1415,
+              "kb": 13.4
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "gyByhwUxId8gMEwYGFWfOw.woff2",
+              "start": 522,
+              "end": 1550,
+              "kb": 15.5
+            }
+          ]
+        },
+        {
+          "cls": 0.0000036425388278306003,
+          "lcp": 2072,
+          "fcp": 624,
+          "h1Font": "Geist",
+          "fonts": [
+            {
+              "host": "fonts.googleapis.com",
+              "file": "css2?family=Geist:wght@100..900&family=G",
+              "start": 182,
+              "end": 448,
+              "kb": 1.4
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+              "start": 504,
+              "end": 1564,
+              "kb": 23.3
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "gyByhwUxId8gMEwcGFU.woff2",
+              "start": 505,
+              "end": 1647,
+              "kb": 29.5
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "or3nQ6H-1_WfwkMZI_qYFrkdmgPn.woff2",
+              "start": 518,
+              "end": 1497,
+              "kb": 15.1
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "or3nQ6H-1_WfwkMZI_qYFrMdmgPn.woff2",
+              "start": 518,
+              "end": 1444,
+              "kb": 13.4
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "gyByhwUxId8gMEwYGFWfOw.woff2",
+              "start": 533,
+              "end": 1504,
+              "kb": 15.5
+            }
+          ]
+        },
+        {
+          "cls": 0.0000036425388278306003,
+          "lcp": 2076,
+          "fcp": 612,
+          "h1Font": "Geist",
+          "fonts": [
+            {
+              "host": "fonts.googleapis.com",
+              "file": "css2?family=Geist:wght@100..900&family=G",
+              "start": 173,
+              "end": 426,
+              "kb": 1.4
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+              "start": 503,
+              "end": 1581,
+              "kb": 23.3
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "gyByhwUxId8gMEwcGFU.woff2",
+              "start": 504,
+              "end": 1664,
+              "kb": 29.5
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "or3nQ6H-1_WfwkMZI_qYFrkdmgPn.woff2",
+              "start": 517,
+              "end": 1446,
+              "kb": 15.1
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "or3nQ6H-1_WfwkMZI_qYFrMdmgPn.woff2",
+              "start": 517,
+              "end": 1408,
+              "kb": 13.4
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "gyByhwUxId8gMEwYGFWfOw.woff2",
+              "start": 546,
+              "end": 1566,
+              "kb": 15.5
+            }
+          ]
+        },
+        {
+          "cls": 0.0000036425388278306003,
+          "lcp": 2088,
+          "fcp": 600,
+          "h1Font": "Geist",
+          "fonts": [
+            {
+              "host": "fonts.googleapis.com",
+              "file": "css2?family=Geist:wght@100..900&family=G",
+              "start": 178,
+              "end": 446,
+              "kb": 1.4
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+              "start": 474,
+              "end": 1578,
+              "kb": 23.3
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "gyByhwUxId8gMEwcGFU.woff2",
+              "start": 474,
+              "end": 1661,
+              "kb": 29.5
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "or3nQ6H-1_WfwkMZI_qYFrkdmgPn.woff2",
+              "start": 487,
+              "end": 1443,
+              "kb": 15.1
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "or3nQ6H-1_WfwkMZI_qYFrMdmgPn.woff2",
+              "start": 487,
+              "end": 1406,
+              "kb": 13.4
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "gyByhwUxId8gMEwYGFWfOw.woff2",
+              "start": 512,
+              "end": 1541,
+              "kb": 15.5
+            }
+          ]
+        },
+        {
+          "cls": 0.0000036425388278306003,
+          "lcp": 2052,
+          "fcp": 628,
+          "h1Font": "Geist",
+          "fonts": [
+            {
+              "host": "fonts.googleapis.com",
+              "file": "css2?family=Geist:wght@100..900&family=G",
+              "start": 177,
+              "end": 442,
+              "kb": 1.4
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+              "start": 503,
+              "end": 1589,
+              "kb": 23.3
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "gyByhwUxId8gMEwcGFU.woff2",
+              "start": 504,
+              "end": 1672,
+              "kb": 29.5
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "or3nQ6H-1_WfwkMZI_qYFrkdmgPn.woff2",
+              "start": 520,
+              "end": 1454,
+              "kb": 15.1
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "or3nQ6H-1_WfwkMZI_qYFrMdmgPn.woff2",
+              "start": 520,
+              "end": 1424,
+              "kb": 13.4
+            },
+            {
+              "host": "fonts.gstatic.com",
+              "file": "gyByhwUxId8gMEwYGFWfOw.woff2",
+              "start": 548,
+              "end": 1559,
+              "kb": 15.5
+            }
+          ]
+        }
+      ]
+    },
+    "system": {
+      "fcp": 596,
+      "lcp": 596,
+      "cls": 0,
+      "h1Font": "system-ui",
+      "fontRequests": 0,
+      "fontKB": 0,
+      "fontsDone": 0,
+      "fontHosts": [],
+      "waterfall": [],
+      "runs": [
+        {
+          "cls": 0,
+          "lcp": 652,
+          "fcp": 652,
+          "h1Font": "system-ui",
+          "fonts": []
+        },
+        {
+          "cls": 0,
+          "lcp": 568,
+          "fcp": 568,
+          "h1Font": "system-ui",
+          "fonts": []
+        },
+        {
+          "cls": 0,
+          "lcp": 552,
+          "fcp": 552,
+          "h1Font": "system-ui",
+          "fonts": []
+        },
+        {
+          "cls": 0,
+          "lcp": 624,
+          "fcp": 624,
+          "h1Font": "system-ui",
+          "fonts": []
+        },
+        {
+          "cls": 0,
+          "lcp": 596,
+          "fcp": 596,
+          "h1Font": "system-ui",
+          "fonts": []
+        }
+      ]
+    }
+  },
+  "chromium": "153.0.8010.12"
+}

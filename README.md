@@ -80,6 +80,7 @@ npm run dev
 | [CssWeight](CssWeight) | Скільки CSS (і JS) їде в браузер, якщо зверстати **ту саму сторінку** в Tailwind v4, CSS Modules і vanilla-extract? |
 | [FlexboxVsGrid](FlexboxVsGrid) | Flexbox vs Grid |
 | [FluidType](FluidType) | Один заголовок трьома способами: **`40px`**, **`2.5rem`** і **`clamp()`**. |
+| [FontLoading](FontLoading) | next/font, Google Fonts `<link>` чи системний шрифт |
 
 ## React та хуки
 
