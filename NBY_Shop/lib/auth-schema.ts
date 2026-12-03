@@ -15,11 +15,5 @@ export const signInSchema = z.object({
 	password: z.string().min(1, "Введи пароль"),
 });
 
-export type AuthFields = "name" | "email" | "password" | "form";
-
-export type AuthState = {
-	status: "idle" | "invalid" | "error";
-	errors: Partial<Record<AuthFields, string>>;
-};
-
-export const initialAuthState: AuthState = { status: "idle", errors: {} };
+// Тип стану й initialAuthState — у lib/auth-state.ts (без zod, пост #233).
+export type { AuthFields, AuthState } from "@/lib/auth-state";

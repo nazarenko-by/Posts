@@ -6,7 +6,7 @@ import { useActionState } from "react";
 import { useCart } from "@/context/CartContext";
 import { formatUAH } from "@/lib/format";
 import { submitCheckout } from "@/app/checkout/actions";
-import { initialCheckoutState, type CheckoutState } from "@/lib/checkout-schema";
+import { initialCheckoutState, type CheckoutState } from "@/lib/checkout-state";
 import { detectCardBrand, digitsOnly, formatCardNumber, formatExpiry } from "@/lib/card";
 import { PaymentDeclinedModal } from "@/components/PaymentDeclinedModal";
 import { SHIPPING_OPTIONS, PAYMENT_OPTIONS, COD_FEE_UAH } from "@/lib/pricing";

@@ -3,25 +3,11 @@
 /*
   Токени — 1:1 з ShopProject/DESIGN_SYSTEM.md (дизайн-кіт від 04.09.2026).
   Tailwind v4 генерує утиліти (bg-accent, text-fg-muted, rounded-card...)
-  прямо з --color-*/
---radius-*
-	нижче
-	—
-	окремий
-	tailwind.config
-	не
-	потрібен.
-	Dark
-	mode
-	перемикається
-	атрибутом
-	[data-theme="dark"]
-	(не .dark клас)
-	—
-	так
-	у
-	кіті,
-важливо звірити з цим у епізоді 3 (next-themes). */ @theme {
+  прямо з --color-* / --radius-* нижче — окремий tailwind.config не потрібен.
+  Dark mode перемикається атрибутом [data-theme="dark"] (не .dark клас) — так у кіті,
+  важливо звірити з цим у епізоді 3 (next-themes).
+*/
+@theme {
 	--color-bg: #ffffff;
 	--color-bg-subtle: #fafafa;
 	--color-bg-muted: #f4f4f5;

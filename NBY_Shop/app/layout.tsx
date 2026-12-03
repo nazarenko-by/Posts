@@ -71,10 +71,11 @@ export default function RootLayout({
 	// Обране — епізод 9: WishlistProvider поряд з CartProvider — той самий
 	// рівень дерева, той самий lazy-init-з-localStorage принцип, окремий стан.
 	return (
-		<html lang="uk" suppressHydrationWarning>
-			<body
-				className={`${geistSans.variable} ${geistMono.variable} flex min-h-screen flex-col bg-bg-muted antialiased`}
-			>
+		// Пост #258 — змінні next/font мають стояти на <html>, а не на <body>:
+		// --font-sans у globals.css рахується на :root, і на <body> змінної
+		// --font-geist-sans там ще не існує — Geist вантажився, але не застосовувався.
+		<html lang="uk" className={`${geistSans.variable} ${geistMono.variable}`} suppressHydrationWarning>
+			<body className="flex min-h-screen flex-col bg-bg-muted antialiased">
 				<ThemeProvider>
 					<CartProvider>
 						<WishlistProvider>

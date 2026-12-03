@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useActionState } from "react";
 import { signIn, signUp } from "@/app/auth/actions";
-import { initialAuthState, type AuthState } from "@/lib/auth-schema";
+import { initialAuthState, type AuthState } from "@/lib/auth-state";
 import { buttonVariants } from "@/components/ui/button";
 
 // Епізод 14 — s_auth з кіту (COMPONENTS.md): split-panel картка. Кіт малює
