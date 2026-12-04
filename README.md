@@ -42,7 +42,6 @@ npm run dev
 | [BinarySearch/TS](BinarySearch/TS) | Бінарний пошук: реалізація на TypeScript |
 | [BubbleSort](BubbleSort) | Сортування бульбашкою на D3 |
 | [ForceGraph](ForceGraph) | Force-directed граф |
-| [ImageFormats](ImageFormats) | Одне фото в JPEG, WebP, AVIF і JPEG XL: скільки важить **однакова якість**? |
 | [LineChart](LineChart) | Лінійні графіки на D3 |
 | [LinkedList](LinkedList) | Зв'язний список |
 | [MergeSort](MergeSort) | Сортування злиттям |
@@ -66,7 +65,6 @@ npm run dev
 | [PageTransitions](PageTransitions) | Переходи між сторінками |
 | [ReactSpring](ReactSpring) | react-spring |
 | [RequestAnimationFrame](RequestAnimationFrame) | `requestAnimationFrame` |
-| [ReRenderRace](ReRenderRace) | Одне й те саме дерево магазину з 13 компонентів, зібране тричі: на **Zustand**, **Redux Toolkit** і **React Context** |
 | [Shaders](Shaders) | Hero-секція з живим WebGPU-фоном |
 
 ## CSS
@@ -80,7 +78,34 @@ npm run dev
 | [CssWeight](CssWeight) | Скільки CSS (і JS) їде в браузер, якщо зверстати **ту саму сторінку** в Tailwind v4, CSS Modules і vanilla-extract? |
 | [FlexboxVsGrid](FlexboxVsGrid) | Flexbox vs Grid |
 | [FluidType](FluidType) | Один заголовок трьома способами: **`40px`**, **`2.5rem`** і **`clamp()`**. |
-| [FontLoading](FontLoading) | next/font, Google Fonts `<link>` чи системний шрифт |
+
+## Швидкість сторінки
+
+| Папка | Опис |
+|-------|------|
+| [FontLoading](FontLoading) | next/font, Google Fonts `<link>` чи системний шрифт: LCP і CLS |
+| [ImageFormats](ImageFormats) | Одне фото в JPEG, WebP, AVIF і JPEG XL: скільки важить **однакова якість**? |
+| [LoadingWaterfall](LoadingWaterfall) | Один і той самий лендінг (шапка з мобільним меню, hero, три картки, FAQ-акордеон), зібраний трьома способами |
+| [UaSitesWeight](UaSitesWeight) | З чого складаються сторінки Дії, Нової пошти і monobank: вага, JS, трекери, фреймворк |
+
+## JavaScript
+
+| Папка | Опис |
+|-------|------|
+| [DateCompare](DateCompare) | Способи порівняння дат |
+| [DeepCloneRace](DeepCloneRace) | structuredClone, JSON і lodash cloneDeep |
+| [LoopRace](LoopRace) | for, for...of, forEach, reduce, map на 1 000 000 елементів |
+| [PromiseTimeline](PromiseTimeline) | Один дашборд, три запити, один із них падає |
+| [StorageSpeed](StorageSpeed) | Запис 10 000 ключів: localStorage, IndexedDB, cookies |
+
+## TypeScript і валідація
+
+| Папка | Опис |
+|-------|------|
+| [EnumVsUnion](EnumVsUnion) | Один і той самий статус замовлення трьома способами — **enum**, **union-тип** і **об'єкт `as const`** |
+| [TypecheckSpeed](TypecheckSpeed) | tsc на TypeScript 5.9 / 6.0 проти нативного 7.0 / 7.1 beta |
+| [ValidatorRace](ValidatorRace) | Zod, Zod Mini, Valibot, ArkType на справжній схемі |
+| [Zod](Zod) | Валідація з Zod |
 
 ## React та хуки
 
@@ -88,42 +113,44 @@ npm run dev
 |-------|------|
 | [ClientBundleDiff](ClientBundleDiff) | Скільки JS тримають на сервері Server Components у NBY Shop. Той самий магазин збирається двічі |
 | [CompilerVsMemo](CompilerVsMemo) | Чи потрібен `useMemo`, коли є React Compiler? |
-| [FormDialogToast](FormDialogToast) | Форма + діалог + toast |
-| [PackageManagers](FormDialogToast) | install NBY Shop: npm, pnpm, Yarn, Bun |
+| [DataFetching](DataFetching) | fetch + useEffect, SWR, TanStack Query: скільки запитів і KB |
 | [ReactD3Integration](ReactD3Integration) | Інтеграція D3 у React |
-| [ReactHookForm](ReactHookForm) | React Hook Form |
 | [ReactPerformance](ReactPerformance) | Ре-рендери до і після оптимізації |
+| [ReRenderRace](ReRenderRace) | Одне й те саме дерево магазину з 13 компонентів, зібране тричі: на **Zustand**, **Redux Toolkit** і **React Context** |
 | [useDebounce](useDebounce) | Хук `useDebounce` |
 | [useDeviceType](useDeviceType) | Хук `useDeviceType` |
 | [UseEffectWaterfall](UseEffectWaterfall) | Один і той самий пошук по 72 frontend-пакетах, зроблений двічі ... |
 | [useMediaQuery](useMediaQuery) | Хук `useMediaQuery` |
 | [useWindowWidth](useWindowWidth) | Хук `useWindowWidth` |
 
-## Бібліотеки та інструменти
+## UI-бібліотеки та форми
+
+| Папка | Опис |
+|-------|------|
+| [CVATailwind](CVATailwind) | class-variance-authority + Tailwind |
+| [FormDialogToast](FormDialogToast) | Форма + діалог + toast |
+| [RadixUI](RadixUI) | Radix UI |
+| [ReactHookForm](ReactHookForm) | React Hook Form |
+| [ShadcnUI](ShadcnUI) | shadcn/ui |
+| [Storybook](Storybook) | Storybook для UI-кіту |
+
+## Збірка, лінтери, тести
 
 | Папка | Опис |
 |-------|------|
 | [BiomeVsEslint](BiomeVsEslint) | Biome замість ESLint + Prettier на справжньому проєкті |
 | [BuildTime](BuildTime) | next build: Turbopack проти webpack на NBY Shop |
-| [CVATailwind](CVATailwind) | class-variance-authority + Tailwind |
-| [DataFetching](DataFetching) | fetch + useEffect, SWR, TanStack Query: скільки запитів і KB |
-| [DateCompare](DateCompare) | Способи порівняння дат |
-| [DeepCloneRace](DeepCloneRace) | structuredClone, JSON і lodash cloneDeep |
 | [Knip](Knip) | Knip знаходить мертвий код |
-| [LoadingWaterfall](LoadingWaterfall) | Один і той самий лендінг (шапка з мобільним меню, hero, три картки, FAQ-акордеон), зібраний трьома способами |
-| [LoopRace](LoopRace) | for, for...of, forEach, reduce, map на 1 000 000 елементів |
-| [NodeFrameworks](NodeFrameworks) | Express, Fastify, Hono: запитів на секунду |
 | [OxlintVsBiome](OxlintVsBiome) | ESLint + Prettier, Biome і Oxlint + Oxfmt на одному справжньому проєкті |
+| [PackageManagers](PackageManagers) | install NBY Shop: npm, pnpm, Yarn, Bun |
+| [TestRunners](TestRunners) | Vitest, Jest і node:test на тестах NBY Shop |
+
+## Бекенд і база даних
+
+| Папка | Опис |
+|-------|------|
+| [NodeFrameworks](NodeFrameworks) | Express, Fastify, Hono: запитів на секунду |
 | [PrismaVsDrizzle](PrismaVsDrizzle) | Prisma 6, Prisma 7 і Drizzle на SQLite-базі NBY Shop |
-| [PromiseTimeline](PromiseTimeline) | Один дашборд, три запити, один із них падає |
-| [RadixUI](RadixUI) | Radix UI |
-| [ShadcnUI](ShadcnUI) | shadcn/ui |
-| [StorageSpeed](StorageSpeedStorybook) | запис 10 000 ключів: localStorage, IndexedDB, cookies |
-| [Storybook](Storybook) | Storybook для UI-кіту |
-| [TestRunners](Storybook) | Vitest, Jest і node:test на тестах NBY Shop |
-| [TypecheckSpeed](TypecheckSpeed) | tsc на TypeScript 5.9 / 6.0 проти нативного 7.0 / 7.1 beta |
-| [ValidatorRace](ValidatorRace) | Zod, Zod Mini, Valibot, ArkType на справжній схемі |
-| [Zod](Zod) | Валідація з Zod |
 
 ## Серії
 
@@ -137,12 +164,6 @@ npm run dev
 | [ReactPatterns](ReactPatterns) | Патерни React |
 | [RefactorSeries](RefactorSeries) | Рефакторинг живого коду |
 | [NodeBackend](NodeBackend) | Бекенд на Node для фронтендерів |
-
-## TS
-
-| Папка | Опис |
-|-------|------|
-| [EnumVsUnion](EnumVsUnion) | Один і той самий статус замовлення трьома способами — **enum**, **union-тип** і **об'єкт `as const`** |
 
 ## Стек
 

@@ -1,0 +1,4648 @@
+{
+  "date": "2026-12-04",
+  "chromium": "153.0.8010.12",
+  "runs": 5,
+  "profile": "390×844 mobile, DPR 3, CPU ×4, мережа реальна (датацентр), кеш вимкнено",
+  "pages": [
+    {
+      "site": "Дія",
+      "url": "https://diia.gov.ua/",
+      "framework": {
+        "vue": null,
+        "nuxt": false,
+        "nuxtVer": null,
+        "react": false,
+        "jquery": "3.7.1",
+        "october": true,
+        "htmlKB": 144.7,
+        "server": "cloudflare",
+        "poweredBy": null,
+        "cache": "DYNAMIC"
+      },
+      "median": {
+        "requests": 56,
+        "totalKB": 8845.3,
+        "firstPartyKB": 8085.6,
+        "thirdPartyKB": 759.6,
+        "thirdPartyRequests": 11,
+        "hosts": 7,
+        "jsKB": 981.2,
+        "jsDecodedKB": 3311.7,
+        "fcp": 1764,
+        "lcp": 2064,
+        "tbt": 602,
+        "cls": 0,
+        "dom": 1107,
+        "loadMs": 3551
+      },
+      "tracker": {
+        "requests": 11,
+        "kb": 759.6,
+        "jsKB": 757.3,
+        "hosts": 6
+      },
+      "imagesKB": 6002.7,
+      "mediaKB": 1565.3,
+      "top": [
+        {
+          "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/40a/979/61e40a9797c60473526109.jpeg",
+          "type": "Image",
+          "kb": 1734.3
+        },
+        {
+          "url": "https://diia.gov.ua/img/diia-october-prod/sites/1/banners_2025/BANNER_MOBILE.mp4",
+          "type": "Media",
+          "kb": 1566.4
+        },
+        {
+          "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/40d/4b5/61e40d4b531cd972392919.jpg",
+          "type": "Image",
+          "kb": 925.6
+        },
+        {
+          "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/40b/c6c/61e40bc6c7feb708199051.jpg",
+          "type": "Image",
+          "kb": 795.2
+        },
+        {
+          "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/409/f7d/61e409f7d582d957764552.jpg",
+          "type": "Image",
+          "kb": 731.8
+        },
+        {
+          "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/620/3be/c06/6203bec062fe8591271599.jpg",
+          "type": "Image",
+          "kb": 643.7
+        }
+      ],
+      "coverage": {
+        "totalKB": 3314.7,
+        "usedKB": 1489.3,
+        "unusedPct": 55,
+        "byHost": {
+          "diia.gov.ua": {
+            "totalKB": 800.5,
+            "unusedPct": 72
+          },
+          "static.cloudflareinsights.com": {
+            "totalKB": 31.1,
+            "unusedPct": 41
+          },
+          "www.googletagmanager.com": {
+            "totalKB": 1500.3,
+            "unusedPct": 53
+          },
+          "www.google-analytics.com": {
+            "totalKB": 51.1,
+            "unusedPct": 51
+          },
+          "connect.facebook.net": {
+            "totalKB": 931.7,
+            "unusedPct": 45
+          }
+        }
+      },
+      "thirdHosts": [
+        "static.cloudflareinsights.com",
+        "www.googletagmanager.com",
+        "www.google-analytics.com",
+        "connect.facebook.net",
+        "www.facebook.com",
+        "stats.g.doubleclick.net"
+      ],
+      "types": {
+        "Document": {
+          "n": 1,
+          "kb": 20.1,
+          "decodedKB": 159.8
+        },
+        "Other": {
+          "n": 1,
+          "kb": 0.7,
+          "decodedKB": 0.1
+        },
+        "Stylesheet": {
+          "n": 1,
+          "kb": 146.4,
+          "decodedKB": 507
+        },
+        "Image": {
+          "n": 30,
+          "kb": 6003.7,
+          "decodedKB": 5980.2
+        },
+        "Script": {
+          "n": 12,
+          "kb": 981.7,
+          "decodedKB": 3312.7
+        },
+        "Font": {
+          "n": 3,
+          "kb": 122.8,
+          "decodedKB": 119.6
+        },
+        "XHR": {
+          "n": 5,
+          "kb": 4.4,
+          "decodedKB": 0.1
+        },
+        "Media": {
+          "n": 1,
+          "kb": 1566.4,
+          "decodedKB": 1564
+        },
+        "Ping": {
+          "n": 2,
+          "kb": 1.5,
+          "decodedKB": 0
+        }
+      },
+      "runs": [
+        {
+          "loadMs": 4287,
+          "lcp": 2064,
+          "fcp": 1764,
+          "cls": 0.093,
+          "tbt": 1008,
+          "lcpTag": "IMG img",
+          "dom": 1107,
+          "requests": 56,
+          "totalKB": 8847.6,
+          "firstPartyKB": 8087.3,
+          "thirdPartyKB": 760.3,
+          "thirdPartyRequests": 11,
+          "hosts": 7,
+          "thirdHosts": [
+            "static.cloudflareinsights.com",
+            "www.googletagmanager.com",
+            "www.google-analytics.com",
+            "connect.facebook.net",
+            "www.facebook.com",
+            "stats.g.doubleclick.net"
+          ],
+          "types": {
+            "Document": {
+              "n": 1,
+              "kb": 20.1,
+              "decodedKB": 159.8
+            },
+            "Other": {
+              "n": 1,
+              "kb": 0.7,
+              "decodedKB": 0.1
+            },
+            "Stylesheet": {
+              "n": 1,
+              "kb": 146.4,
+              "decodedKB": 507
+            },
+            "Image": {
+              "n": 30,
+              "kb": 6003.7,
+              "decodedKB": 5980.2
+            },
+            "Script": {
+              "n": 12,
+              "kb": 981.7,
+              "decodedKB": 3312.7
+            },
+            "Font": {
+              "n": 3,
+              "kb": 122.8,
+              "decodedKB": 119.6
+            },
+            "XHR": {
+              "n": 5,
+              "kb": 4.4,
+              "decodedKB": 0.1
+            },
+            "Media": {
+              "n": 1,
+              "kb": 1566.4,
+              "decodedKB": 1564
+            },
+            "Ping": {
+              "n": 2,
+              "kb": 1.5,
+              "decodedKB": 0
+            }
+          },
+          "cov": {
+            "totalKB": 3314.7,
+            "usedKB": 1489.3,
+            "unusedPct": 55,
+            "byHost": {
+              "diia.gov.ua": {
+                "totalKB": 800.5,
+                "unusedPct": 72
+              },
+              "static.cloudflareinsights.com": {
+                "totalKB": 31.1,
+                "unusedPct": 41
+              },
+              "www.googletagmanager.com": {
+                "totalKB": 1500.3,
+                "unusedPct": 53
+              },
+              "www.google-analytics.com": {
+                "totalKB": 51.1,
+                "unusedPct": 51
+              },
+              "connect.facebook.net": {
+                "totalKB": 931.7,
+                "unusedPct": 45
+              }
+            }
+          },
+          "tracker": {
+            "requests": 11,
+            "kb": 760.3,
+            "jsKB": 757.3,
+            "hosts": 6
+          },
+          "top": [
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/40a/979/61e40a9797c60473526109.jpeg",
+              "type": "Image",
+              "kb": 1734.3
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/sites/1/banners_2025/BANNER_MOBILE.mp4",
+              "type": "Media",
+              "kb": 1566.4
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/40d/4b5/61e40d4b531cd972392919.jpg",
+              "type": "Image",
+              "kb": 925.6
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/40b/c6c/61e40bc6c7feb708199051.jpg",
+              "type": "Image",
+              "kb": 795.2
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/409/f7d/61e409f7d582d957764552.jpg",
+              "type": "Image",
+              "kb": 731.8
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/620/3be/c06/6203bec062fe8591271599.jpg",
+              "type": "Image",
+              "kb": 643.7
+            }
+          ]
+        },
+        {
+          "loadMs": 3567,
+          "lcp": 2012,
+          "fcp": 1776,
+          "cls": 0,
+          "tbt": 562,
+          "lcpTag": "IMG img",
+          "dom": 1107,
+          "requests": 55,
+          "totalKB": 8843.6,
+          "firstPartyKB": 8083.9,
+          "thirdPartyKB": 759.6,
+          "thirdPartyRequests": 10,
+          "hosts": 7,
+          "thirdHosts": [
+            "static.cloudflareinsights.com",
+            "www.googletagmanager.com",
+            "www.google-analytics.com",
+            "connect.facebook.net",
+            "stats.g.doubleclick.net",
+            "www.facebook.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 1,
+              "kb": 20.1,
+              "decodedKB": 159.8
+            },
+            "Other": {
+              "n": 1,
+              "kb": 0.7,
+              "decodedKB": 0.1
+            },
+            "Stylesheet": {
+              "n": 1,
+              "kb": 146,
+              "decodedKB": 507
+            },
+            "Image": {
+              "n": 29,
+              "kb": 6002.7,
+              "decodedKB": 5980.2
+            },
+            "Script": {
+              "n": 12,
+              "kb": 981.4,
+              "decodedKB": 3311.7
+            },
+            "Font": {
+              "n": 3,
+              "kb": 122.8,
+              "decodedKB": 119.6
+            },
+            "XHR": {
+              "n": 5,
+              "kb": 3.2,
+              "decodedKB": 0.1
+            },
+            "Media": {
+              "n": 1,
+              "kb": 1565.3,
+              "decodedKB": 1564
+            },
+            "Ping": {
+              "n": 2,
+              "kb": 1.5,
+              "decodedKB": 0
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 10,
+            "kb": 759.6,
+            "jsKB": 757.3,
+            "hosts": 6
+          },
+          "top": [
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/40a/979/61e40a9797c60473526109.jpeg",
+              "type": "Image",
+              "kb": 1734.3
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/sites/1/banners_2025/BANNER_MOBILE.mp4",
+              "type": "Media",
+              "kb": 1565.3
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/40d/4b5/61e40d4b531cd972392919.jpg",
+              "type": "Image",
+              "kb": 925.6
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/40b/c6c/61e40bc6c7feb708199051.jpg",
+              "type": "Image",
+              "kb": 795.2
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/409/f7d/61e409f7d582d957764552.jpg",
+              "type": "Image",
+              "kb": 732.2
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/620/3be/c06/6203bec062fe8591271599.jpg",
+              "type": "Image",
+              "kb": 643.4
+            }
+          ]
+        },
+        {
+          "loadMs": 3206,
+          "lcp": 1732,
+          "fcp": 1364,
+          "cls": 0.093,
+          "tbt": 629,
+          "lcpTag": "IMG img",
+          "dom": 1107,
+          "requests": 56,
+          "totalKB": 8844,
+          "firstPartyKB": 8084.3,
+          "thirdPartyKB": 759.7,
+          "thirdPartyRequests": 11,
+          "hosts": 8,
+          "thirdHosts": [
+            "static.cloudflareinsights.com",
+            "www.googletagmanager.com",
+            "www.google-analytics.com",
+            "connect.facebook.net",
+            "www.facebook.com",
+            "stats.g.doubleclick.net",
+            "analytics.google.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 1,
+              "kb": 20.1,
+              "decodedKB": 159.8
+            },
+            "Other": {
+              "n": 1,
+              "kb": 0.7,
+              "decodedKB": 0.1
+            },
+            "Stylesheet": {
+              "n": 1,
+              "kb": 145.8,
+              "decodedKB": 507
+            },
+            "Image": {
+              "n": 29,
+              "kb": 6002,
+              "decodedKB": 5980.2
+            },
+            "Script": {
+              "n": 12,
+              "kb": 980.9,
+              "decodedKB": 3311.2
+            },
+            "Font": {
+              "n": 3,
+              "kb": 122.8,
+              "decodedKB": 119.6
+            },
+            "XHR": {
+              "n": 5,
+              "kb": 4.9,
+              "decodedKB": 0.1
+            },
+            "Media": {
+              "n": 1,
+              "kb": 1565.3,
+              "decodedKB": 1564
+            },
+            "Ping": {
+              "n": 2,
+              "kb": 1.5,
+              "decodedKB": 0
+            },
+            "Fetch": {
+              "n": 1,
+              "kb": 0,
+              "decodedKB": 0
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 11,
+            "kb": 759.7,
+            "jsKB": 757.4,
+            "hosts": 7
+          },
+          "top": [
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/40a/979/61e40a9797c60473526109.jpeg",
+              "type": "Image",
+              "kb": 1734.3
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/sites/1/banners_2025/BANNER_MOBILE.mp4",
+              "type": "Media",
+              "kb": 1565.3
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/40d/4b5/61e40d4b531cd972392919.jpg",
+              "type": "Image",
+              "kb": 925.6
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/40b/c6c/61e40bc6c7feb708199051.jpg",
+              "type": "Image",
+              "kb": 795.2
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/409/f7d/61e409f7d582d957764552.jpg",
+              "type": "Image",
+              "kb": 731.8
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/620/3be/c06/6203bec062fe8591271599.jpg",
+              "type": "Image",
+              "kb": 643.4
+            }
+          ]
+        },
+        {
+          "loadMs": 3513,
+          "lcp": 2124,
+          "fcp": 1584,
+          "cls": 0,
+          "tbt": 602,
+          "lcpTag": "DIV",
+          "dom": 1107,
+          "requests": 57,
+          "totalKB": 8847.2,
+          "firstPartyKB": 8087.6,
+          "thirdPartyKB": 759.6,
+          "thirdPartyRequests": 12,
+          "hosts": 8,
+          "thirdHosts": [
+            "static.cloudflareinsights.com",
+            "www.googletagmanager.com",
+            "www.google-analytics.com",
+            "connect.facebook.net",
+            "www.facebook.com",
+            "stats.g.doubleclick.net",
+            "analytics.google.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 1,
+              "kb": 20.1,
+              "decodedKB": 159.8
+            },
+            "Other": {
+              "n": 1,
+              "kb": 0.7,
+              "decodedKB": 0.1
+            },
+            "Stylesheet": {
+              "n": 1,
+              "kb": 146.7,
+              "decodedKB": 507
+            },
+            "Image": {
+              "n": 29,
+              "kb": 6003,
+              "decodedKB": 5980.2
+            },
+            "Script": {
+              "n": 12,
+              "kb": 980.9,
+              "decodedKB": 3311.4
+            },
+            "Font": {
+              "n": 3,
+              "kb": 122.8,
+              "decodedKB": 119.6
+            },
+            "XHR": {
+              "n": 5,
+              "kb": 6.7,
+              "decodedKB": 0.1
+            },
+            "Media": {
+              "n": 1,
+              "kb": 1565,
+              "decodedKB": 1564
+            },
+            "Ping": {
+              "n": 2,
+              "kb": 1.5,
+              "decodedKB": 0
+            },
+            "Fetch": {
+              "n": 2,
+              "kb": 0,
+              "decodedKB": 0
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 12,
+            "kb": 759.6,
+            "jsKB": 757.3,
+            "hosts": 7
+          },
+          "top": [
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/40a/979/61e40a9797c60473526109.jpeg",
+              "type": "Image",
+              "kb": 1734
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/sites/1/banners_2025/BANNER_MOBILE.mp4",
+              "type": "Media",
+              "kb": 1565
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/40d/4b5/61e40d4b531cd972392919.jpg",
+              "type": "Image",
+              "kb": 925.2
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/40b/c6c/61e40bc6c7feb708199051.jpg",
+              "type": "Image",
+              "kb": 795.2
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/409/f7d/61e409f7d582d957764552.jpg",
+              "type": "Image",
+              "kb": 732.2
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/620/3be/c06/6203bec062fe8591271599.jpg",
+              "type": "Image",
+              "kb": 643.7
+            }
+          ]
+        },
+        {
+          "loadMs": 3551,
+          "lcp": 2316,
+          "fcp": 1848,
+          "cls": 0,
+          "tbt": 572,
+          "lcpTag": "DIV",
+          "dom": 1107,
+          "requests": 56,
+          "totalKB": 8845.3,
+          "firstPartyKB": 8085.6,
+          "thirdPartyKB": 759.6,
+          "thirdPartyRequests": 11,
+          "hosts": 7,
+          "thirdHosts": [
+            "static.cloudflareinsights.com",
+            "www.googletagmanager.com",
+            "www.google-analytics.com",
+            "connect.facebook.net",
+            "stats.g.doubleclick.net",
+            "www.facebook.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 1,
+              "kb": 20.1,
+              "decodedKB": 159.8
+            },
+            "Other": {
+              "n": 1,
+              "kb": 0.7,
+              "decodedKB": 0.1
+            },
+            "Stylesheet": {
+              "n": 1,
+              "kb": 146.8,
+              "decodedKB": 507
+            },
+            "Image": {
+              "n": 29,
+              "kb": 6002.4,
+              "decodedKB": 5980.2
+            },
+            "Script": {
+              "n": 12,
+              "kb": 981.2,
+              "decodedKB": 3312.2
+            },
+            "Font": {
+              "n": 3,
+              "kb": 122.4,
+              "decodedKB": 119.6
+            },
+            "XHR": {
+              "n": 5,
+              "kb": 4.9,
+              "decodedKB": 0.1
+            },
+            "Media": {
+              "n": 1,
+              "kb": 1565.3,
+              "decodedKB": 1564
+            },
+            "Ping": {
+              "n": 2,
+              "kb": 1.5,
+              "decodedKB": 0
+            },
+            "Fetch": {
+              "n": 1,
+              "kb": 0,
+              "decodedKB": 0
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 11,
+            "kb": 759.6,
+            "jsKB": 757.3,
+            "hosts": 6
+          },
+          "top": [
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/40a/979/61e40a9797c60473526109.jpeg",
+              "type": "Image",
+              "kb": 1734
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/sites/1/banners_2025/BANNER_MOBILE.mp4",
+              "type": "Media",
+              "kb": 1565.3
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/40d/4b5/61e40d4b531cd972392919.jpg",
+              "type": "Image",
+              "kb": 925.6
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/40b/c6c/61e40bc6c7feb708199051.jpg",
+              "type": "Image",
+              "kb": 795.2
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/61e/409/f7d/61e409f7d582d957764552.jpg",
+              "type": "Image",
+              "kb": 732.2
+            },
+            {
+              "url": "https://diia.gov.ua/img/diia-october-prod/uploads/public/620/3be/c06/6203bec062fe8591271599.jpg",
+              "type": "Image",
+              "kb": 643.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "Дія",
+      "url": "https://diia.gov.ua/services/reyestraciya-fop",
+      "framework": {
+        "vue": null,
+        "nuxt": false,
+        "nuxtVer": null,
+        "react": false,
+        "jquery": "3.7.1",
+        "october": true,
+        "htmlKB": 102.6,
+        "server": "cloudflare",
+        "poweredBy": null,
+        "cache": "DYNAMIC"
+      },
+      "median": {
+        "requests": 34,
+        "totalKB": 1183.9,
+        "firstPartyKB": 424.3,
+        "thirdPartyKB": 759.6,
+        "thirdPartyRequests": 11,
+        "hosts": 7,
+        "jsKB": 912.7,
+        "jsDecodedKB": 3037.6,
+        "fcp": 1868,
+        "lcp": 1868,
+        "tbt": 475,
+        "cls": 0,
+        "dom": 822,
+        "loadMs": 3118
+      },
+      "tracker": {
+        "requests": 11,
+        "kb": 759.6,
+        "jsKB": 757.3,
+        "hosts": 6
+      },
+      "imagesKB": 17.2,
+      "mediaKB": 0,
+      "top": [
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-KDV8QBGVW1&cx=c&_slc=1",
+          "type": "Script",
+          "kb": 180.4
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-ZF72K12ETR&cx=c&gtm=4e6c21",
+          "type": "Script",
+          "kb": 180.2
+        },
+        {
+          "url": "https://diia.gov.ua/combine/44261ff286f3cd30e7cdd7bb96061748-1795442983",
+          "type": "Stylesheet",
+          "kb": 146.9
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtm.js?id=GTM-WBX3V3Z",
+          "type": "Script",
+          "kb": 142.9
+        },
+        {
+          "url": "https://connect.facebook.net/signals/config/2853763384889398?v=2.9.442&r=stable&domain=diia.gov.ua&im=1&hme=c97a47f1e76c62dde8dda24b5deedf53",
+          "type": "Script",
+          "kb": 121.7
+        },
+        {
+          "url": "https://diia.gov.ua/combine/c24ad03ddedd315ab1ef3576b378b8d2-1795442983",
+          "type": "Script",
+          "kb": 108.9
+        }
+      ],
+      "coverage": {
+        "totalKB": 3039.3,
+        "usedKB": 1439,
+        "unusedPct": 53,
+        "byHost": {
+          "diia.gov.ua": {
+            "totalKB": 525,
+            "unusedPct": 65
+          },
+          "static.cloudflareinsights.com": {
+            "totalKB": 31.1,
+            "unusedPct": 44
+          },
+          "www.googletagmanager.com": {
+            "totalKB": 1500.3,
+            "unusedPct": 53
+          },
+          "www.google-analytics.com": {
+            "totalKB": 51.1,
+            "unusedPct": 51
+          },
+          "connect.facebook.net": {
+            "totalKB": 931.7,
+            "unusedPct": 45
+          }
+        }
+      },
+      "thirdHosts": [
+        "static.cloudflareinsights.com",
+        "www.googletagmanager.com",
+        "www.google-analytics.com",
+        "connect.facebook.net",
+        "www.facebook.com",
+        "stats.g.doubleclick.net",
+        "analytics.google.com"
+      ],
+      "types": {
+        "Document": {
+          "n": 1,
+          "kb": 18,
+          "decodedKB": 117.4
+        },
+        "Other": {
+          "n": 1,
+          "kb": 0.7,
+          "decodedKB": 0.1
+        },
+        "Stylesheet": {
+          "n": 1,
+          "kb": 146.9,
+          "decodedKB": 507
+        },
+        "Script": {
+          "n": 14,
+          "kb": 912.7,
+          "decodedKB": 3037.3
+        },
+        "Font": {
+          "n": 2,
+          "kb": 81.2,
+          "decodedKB": 79.1
+        },
+        "Image": {
+          "n": 6,
+          "kb": 17.2,
+          "decodedKB": 25
+        },
+        "XHR": {
+          "n": 6,
+          "kb": 7.5,
+          "decodedKB": 0.1
+        },
+        "Ping": {
+          "n": 2,
+          "kb": 1.5,
+          "decodedKB": 0
+        },
+        "Fetch": {
+          "n": 2,
+          "kb": 0,
+          "decodedKB": 0
+        }
+      },
+      "runs": [
+        {
+          "loadMs": 5942,
+          "lcp": 4252,
+          "fcp": 4252,
+          "cls": 0,
+          "tbt": 709,
+          "lcpTag": "P",
+          "dom": 821,
+          "requests": 35,
+          "totalKB": 1185.6,
+          "firstPartyKB": 426,
+          "thirdPartyKB": 759.6,
+          "thirdPartyRequests": 12,
+          "hosts": 8,
+          "thirdHosts": [
+            "static.cloudflareinsights.com",
+            "www.googletagmanager.com",
+            "www.google-analytics.com",
+            "connect.facebook.net",
+            "www.facebook.com",
+            "stats.g.doubleclick.net",
+            "analytics.google.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 1,
+              "kb": 18,
+              "decodedKB": 117.4
+            },
+            "Other": {
+              "n": 1,
+              "kb": 0.7,
+              "decodedKB": 0.1
+            },
+            "Stylesheet": {
+              "n": 1,
+              "kb": 146.9,
+              "decodedKB": 507
+            },
+            "Script": {
+              "n": 14,
+              "kb": 912.7,
+              "decodedKB": 3037.3
+            },
+            "Font": {
+              "n": 2,
+              "kb": 81.2,
+              "decodedKB": 79.1
+            },
+            "Image": {
+              "n": 6,
+              "kb": 17.2,
+              "decodedKB": 25
+            },
+            "XHR": {
+              "n": 6,
+              "kb": 7.5,
+              "decodedKB": 0.1
+            },
+            "Ping": {
+              "n": 2,
+              "kb": 1.5,
+              "decodedKB": 0
+            },
+            "Fetch": {
+              "n": 2,
+              "kb": 0,
+              "decodedKB": 0
+            }
+          },
+          "cov": {
+            "totalKB": 3039.3,
+            "usedKB": 1439,
+            "unusedPct": 53,
+            "byHost": {
+              "diia.gov.ua": {
+                "totalKB": 525,
+                "unusedPct": 65
+              },
+              "static.cloudflareinsights.com": {
+                "totalKB": 31.1,
+                "unusedPct": 44
+              },
+              "www.googletagmanager.com": {
+                "totalKB": 1500.3,
+                "unusedPct": 53
+              },
+              "www.google-analytics.com": {
+                "totalKB": 51.1,
+                "unusedPct": 51
+              },
+              "connect.facebook.net": {
+                "totalKB": 931.7,
+                "unusedPct": 45
+              }
+            }
+          },
+          "tracker": {
+            "requests": 12,
+            "kb": 759.6,
+            "jsKB": 757.3,
+            "hosts": 7
+          },
+          "top": [
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-KDV8QBGVW1&cx=c&_slc=1",
+              "type": "Script",
+              "kb": 180.4
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-ZF72K12ETR&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 180.2
+            },
+            {
+              "url": "https://diia.gov.ua/combine/44261ff286f3cd30e7cdd7bb96061748-1795442983",
+              "type": "Stylesheet",
+              "kb": 146.9
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-WBX3V3Z",
+              "type": "Script",
+              "kb": 142.9
+            },
+            {
+              "url": "https://connect.facebook.net/signals/config/2853763384889398?v=2.9.442&r=stable&domain=diia.gov.ua&im=1&hme=c97a47f1e76c62dde8dda24b5deedf53",
+              "type": "Script",
+              "kb": 121.7
+            },
+            {
+              "url": "https://diia.gov.ua/combine/c24ad03ddedd315ab1ef3576b378b8d2-1795442983",
+              "type": "Script",
+              "kb": 108.9
+            }
+          ]
+        },
+        {
+          "loadMs": 3118,
+          "lcp": 1868,
+          "fcp": 1868,
+          "cls": 0,
+          "tbt": 394,
+          "lcpTag": "P",
+          "dom": 822,
+          "requests": 34,
+          "totalKB": 1182.2,
+          "firstPartyKB": 421.9,
+          "thirdPartyKB": 760.3,
+          "thirdPartyRequests": 11,
+          "hosts": 7,
+          "thirdHosts": [
+            "static.cloudflareinsights.com",
+            "www.googletagmanager.com",
+            "www.google-analytics.com",
+            "connect.facebook.net",
+            "stats.g.doubleclick.net",
+            "www.facebook.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 1,
+              "kb": 18,
+              "decodedKB": 117.5
+            },
+            "Other": {
+              "n": 1,
+              "kb": 0.7,
+              "decodedKB": 0.1
+            },
+            "Stylesheet": {
+              "n": 1,
+              "kb": 146.7,
+              "decodedKB": 507
+            },
+            "Script": {
+              "n": 14,
+              "kb": 912.5,
+              "decodedKB": 3036.8
+            },
+            "Font": {
+              "n": 2,
+              "kb": 80.9,
+              "decodedKB": 79.1
+            },
+            "Image": {
+              "n": 7,
+              "kb": 17.5,
+              "decodedKB": 25
+            },
+            "XHR": {
+              "n": 6,
+              "kb": 4.4,
+              "decodedKB": 0.1
+            },
+            "Ping": {
+              "n": 2,
+              "kb": 1.5,
+              "decodedKB": 0
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 11,
+            "kb": 760.3,
+            "jsKB": 757.3,
+            "hosts": 6
+          },
+          "top": [
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-KDV8QBGVW1&cx=c&_slc=1",
+              "type": "Script",
+              "kb": 180.4
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-ZF72K12ETR&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 180.2
+            },
+            {
+              "url": "https://diia.gov.ua/combine/44261ff286f3cd30e7cdd7bb96061748-1795442983",
+              "type": "Stylesheet",
+              "kb": 146.7
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-WBX3V3Z",
+              "type": "Script",
+              "kb": 142.9
+            },
+            {
+              "url": "https://connect.facebook.net/signals/config/2853763384889398?v=2.9.442&r=stable&domain=diia.gov.ua&im=1&hme=c97a47f1e76c62dde8dda24b5deedf53",
+              "type": "Script",
+              "kb": 121.7
+            },
+            {
+              "url": "https://diia.gov.ua/combine/c24ad03ddedd315ab1ef3576b378b8d2-1795442983",
+              "type": "Script",
+              "kb": 108.8
+            }
+          ]
+        },
+        {
+          "loadMs": 2335,
+          "lcp": 1332,
+          "fcp": 1332,
+          "cls": 0,
+          "tbt": 441,
+          "lcpTag": "P",
+          "dom": 822,
+          "requests": 33,
+          "totalKB": 1180.8,
+          "firstPartyKB": 421.1,
+          "thirdPartyKB": 759.6,
+          "thirdPartyRequests": 10,
+          "hosts": 7,
+          "thirdHosts": [
+            "static.cloudflareinsights.com",
+            "www.googletagmanager.com",
+            "www.google-analytics.com",
+            "connect.facebook.net",
+            "www.facebook.com",
+            "stats.g.doubleclick.net"
+          ],
+          "types": {
+            "Document": {
+              "n": 1,
+              "kb": 18,
+              "decodedKB": 117.4
+            },
+            "Other": {
+              "n": 1,
+              "kb": 0.7,
+              "decodedKB": 0.1
+            },
+            "Stylesheet": {
+              "n": 1,
+              "kb": 146.3,
+              "decodedKB": 507
+            },
+            "Script": {
+              "n": 14,
+              "kb": 912.6,
+              "decodedKB": 3037.6
+            },
+            "Image": {
+              "n": 6,
+              "kb": 17.2,
+              "decodedKB": 25
+            },
+            "Font": {
+              "n": 2,
+              "kb": 81.2,
+              "decodedKB": 79.1
+            },
+            "XHR": {
+              "n": 6,
+              "kb": 3.2,
+              "decodedKB": 0.1
+            },
+            "Ping": {
+              "n": 2,
+              "kb": 1.5,
+              "decodedKB": 0
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 10,
+            "kb": 759.6,
+            "jsKB": 757.3,
+            "hosts": 6
+          },
+          "top": [
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-KDV8QBGVW1&cx=c&_slc=1",
+              "type": "Script",
+              "kb": 180.4
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-ZF72K12ETR&cx=c&gtm=4e6c30h2",
+              "type": "Script",
+              "kb": 180.3
+            },
+            {
+              "url": "https://diia.gov.ua/combine/44261ff286f3cd30e7cdd7bb96061748-1795442983",
+              "type": "Stylesheet",
+              "kb": 146.3
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-WBX3V3Z",
+              "type": "Script",
+              "kb": 142.8
+            },
+            {
+              "url": "https://connect.facebook.net/signals/config/2853763384889398?v=2.9.442&r=stable&domain=diia.gov.ua&im=1&hme=c97a47f1e76c62dde8dda24b5deedf53",
+              "type": "Script",
+              "kb": 121.7
+            },
+            {
+              "url": "https://diia.gov.ua/combine/c24ad03ddedd315ab1ef3576b378b8d2-1795442983",
+              "type": "Script",
+              "kb": 108.9
+            }
+          ]
+        },
+        {
+          "loadMs": 3633,
+          "lcp": 2108,
+          "fcp": 2108,
+          "cls": 0,
+          "tbt": 529,
+          "lcpTag": "P",
+          "dom": 822,
+          "requests": 34,
+          "totalKB": 1184.3,
+          "firstPartyKB": 424.7,
+          "thirdPartyKB": 759.6,
+          "thirdPartyRequests": 11,
+          "hosts": 7,
+          "thirdHosts": [
+            "static.cloudflareinsights.com",
+            "www.googletagmanager.com",
+            "www.google-analytics.com",
+            "connect.facebook.net",
+            "stats.g.doubleclick.net",
+            "www.facebook.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 1,
+              "kb": 18,
+              "decodedKB": 117.4
+            },
+            "Other": {
+              "n": 1,
+              "kb": 0.7,
+              "decodedKB": 0.1
+            },
+            "Stylesheet": {
+              "n": 1,
+              "kb": 146,
+              "decodedKB": 507
+            },
+            "Script": {
+              "n": 14,
+              "kb": 913.4,
+              "decodedKB": 3039.1
+            },
+            "Font": {
+              "n": 2,
+              "kb": 80.9,
+              "decodedKB": 79.1
+            },
+            "Image": {
+              "n": 6,
+              "kb": 16.9,
+              "decodedKB": 25
+            },
+            "XHR": {
+              "n": 6,
+              "kb": 6.9,
+              "decodedKB": 0.1
+            },
+            "Ping": {
+              "n": 2,
+              "kb": 1.5,
+              "decodedKB": 0
+            },
+            "Fetch": {
+              "n": 1,
+              "kb": 0,
+              "decodedKB": 0
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 11,
+            "kb": 759.6,
+            "jsKB": 757.3,
+            "hosts": 6
+          },
+          "top": [
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-KDV8QBGVW1&cx=c&_slc=1",
+              "type": "Script",
+              "kb": 180.4
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-ZF72K12ETR&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 180.2
+            },
+            {
+              "url": "https://diia.gov.ua/combine/44261ff286f3cd30e7cdd7bb96061748-1795442983",
+              "type": "Stylesheet",
+              "kb": 146
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-WBX3V3Z",
+              "type": "Script",
+              "kb": 142.9
+            },
+            {
+              "url": "https://connect.facebook.net/signals/config/2853763384889398?v=2.9.442&r=stable&domain=diia.gov.ua&im=1&hme=c97a47f1e76c62dde8dda24b5deedf53",
+              "type": "Script",
+              "kb": 121.7
+            },
+            {
+              "url": "https://diia.gov.ua/combine/c24ad03ddedd315ab1ef3576b378b8d2-1795442983",
+              "type": "Script",
+              "kb": 109
+            }
+          ]
+        },
+        {
+          "loadMs": 2916,
+          "lcp": 1568,
+          "fcp": 1568,
+          "cls": 0,
+          "tbt": 475,
+          "lcpTag": "P",
+          "dom": 821,
+          "requests": 34,
+          "totalKB": 1183.9,
+          "firstPartyKB": 424.3,
+          "thirdPartyKB": 759.6,
+          "thirdPartyRequests": 11,
+          "hosts": 8,
+          "thirdHosts": [
+            "static.cloudflareinsights.com",
+            "www.googletagmanager.com",
+            "www.google-analytics.com",
+            "connect.facebook.net",
+            "stats.g.doubleclick.net",
+            "www.facebook.com",
+            "analytics.google.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 1,
+              "kb": 18,
+              "decodedKB": 117.4
+            },
+            "Other": {
+              "n": 1,
+              "kb": 0.7,
+              "decodedKB": 0.1
+            },
+            "Stylesheet": {
+              "n": 1,
+              "kb": 146.9,
+              "decodedKB": 507
+            },
+            "Script": {
+              "n": 14,
+              "kb": 912.7,
+              "decodedKB": 3038.9
+            },
+            "Image": {
+              "n": 6,
+              "kb": 17.2,
+              "decodedKB": 25
+            },
+            "Font": {
+              "n": 2,
+              "kb": 80.9,
+              "decodedKB": 79.1
+            },
+            "XHR": {
+              "n": 6,
+              "kb": 6.1,
+              "decodedKB": 0.1
+            },
+            "Ping": {
+              "n": 2,
+              "kb": 1.5,
+              "decodedKB": 0
+            },
+            "Fetch": {
+              "n": 1,
+              "kb": 0,
+              "decodedKB": 0
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 11,
+            "kb": 759.6,
+            "jsKB": 757.3,
+            "hosts": 7
+          },
+          "top": [
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-KDV8QBGVW1&cx=c&_slc=1",
+              "type": "Script",
+              "kb": 180.4
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-ZF72K12ETR&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 180.2
+            },
+            {
+              "url": "https://diia.gov.ua/combine/44261ff286f3cd30e7cdd7bb96061748-1795442983",
+              "type": "Stylesheet",
+              "kb": 146.9
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-WBX3V3Z",
+              "type": "Script",
+              "kb": 142.9
+            },
+            {
+              "url": "https://connect.facebook.net/signals/config/2853763384889398?v=2.9.442&r=stable&domain=diia.gov.ua&im=1&hme=c97a47f1e76c62dde8dda24b5deedf53",
+              "type": "Script",
+              "kb": 121.7
+            },
+            {
+              "url": "https://diia.gov.ua/combine/c24ad03ddedd315ab1ef3576b378b8d2-1795442983",
+              "type": "Script",
+              "kb": 108.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "Нова пошта",
+      "url": "https://novaposhta.ua/",
+      "framework": {
+        "vue": "3.5.47",
+        "nuxt": true,
+        "nuxtVer": null,
+        "react": false,
+        "jquery": null,
+        "october": false,
+        "htmlKB": 385.4,
+        "server": "Google Frontend",
+        "poweredBy": null,
+        "cache": null
+      },
+      "median": {
+        "requests": 160,
+        "totalKB": 3610.1,
+        "firstPartyKB": 861,
+        "thirdPartyKB": 2749.1,
+        "thirdPartyRequests": 54,
+        "hosts": 20,
+        "jsKB": 1692.2,
+        "jsDecodedKB": 5317.2,
+        "fcp": 512,
+        "lcp": 612,
+        "tbt": 1277,
+        "cls": 0.027,
+        "dom": 1834,
+        "loadMs": 808
+      },
+      "tracker": {
+        "requests": 24,
+        "kb": 1185.5,
+        "jsKB": 1176.1,
+        "hosts": 15
+      },
+      "imagesKB": 1582.7,
+      "mediaKB": 0,
+      "top": [
+        {
+          "url": "https://site-assets.novapost.com/b1327a59-cab1-445b-be9d-03a4bc8c697f.jpg",
+          "type": "Image",
+          "kb": 280
+        },
+        {
+          "url": "https://site-assets.novapost.com/f3f45578-ec72-4668-9dd4-95d6ed1da50f.jpg",
+          "type": "Image",
+          "kb": 254.3
+        },
+        {
+          "url": "https://site-assets.novapost.com/e77fa624-d2e5-47d7-a351-c6c08bde6f34.jpg",
+          "type": "Image",
+          "kb": 233.1
+        },
+        {
+          "url": "https://site-assets.novapost.com/5ad637f7-a553-4859-9027-50f3f89ec813.jpg",
+          "type": "Image",
+          "kb": 200
+        },
+        {
+          "url": "https://site-assets.novapost.com/2fc27715-d58d-4613-b48a-ea4fe66ac295.png",
+          "type": "Image",
+          "kb": 199.6
+        },
+        {
+          "url": "https://novaposhta.ua/_np-app-ua/chunk-0.Bqm4bDXi.js",
+          "type": "Script",
+          "kb": 196.5
+        }
+      ],
+      "coverage": {
+        "totalKB": 5325.8,
+        "usedKB": 2553.8,
+        "unusedPct": 52,
+        "byHost": {
+          "novaposhta.ua": {
+            "totalKB": 1330.1,
+            "unusedPct": 51
+          },
+          "www.googletagmanager.com": {
+            "totalKB": 2122.5,
+            "unusedPct": 57
+          },
+          "www.clarity.ms": {
+            "totalKB": 0.7,
+            "unusedPct": 11
+          },
+          "analytics.tiktok.com": {
+            "totalKB": 640.9,
+            "unusedPct": 54
+          },
+          "communication-public.npu.np.work": {
+            "totalKB": 33,
+            "unusedPct": 42
+          },
+          "connect.facebook.net": {
+            "totalKB": 1085.1,
+            "unusedPct": 41
+          },
+          "esputnik.com": {
+            "totalKB": 41.4,
+            "unusedPct": 77
+          },
+          "scripts.clarity.ms": {
+            "totalKB": 72.1,
+            "unusedPct": 56
+          }
+        }
+      },
+      "thirdHosts": [
+        "site-assets.novapost.com",
+        "esputnik.com",
+        "www.googletagmanager.com",
+        "connect.facebook.net",
+        "www.clarity.ms",
+        "analytics.tiktok.com",
+        "communication-public.npu.np.work",
+        "analytics.google.com",
+        "stats.g.doubleclick.net",
+        "scripts.clarity.ms",
+        "c.clarity.ms",
+        "13350944.fls.doubleclick.net",
+        "ad.doubleclick.net",
+        "adservice.google.com",
+        "analytics-ipv6.tiktokw.us",
+        "n.clarity.ms",
+        "mpc2-prod-29-is5qnl632q-uc.a.run.app",
+        "www.facebook.com"
+      ],
+      "types": {
+        "Document": {
+          "n": 3,
+          "kb": 43.1,
+          "decodedKB": 207.7
+        },
+        "Font": {
+          "n": 8,
+          "kb": 157.2,
+          "decodedKB": 151.4
+        },
+        "Image": {
+          "n": 20,
+          "kb": 1569,
+          "decodedKB": 1559.6
+        },
+        "Stylesheet": {
+          "n": 29,
+          "kb": 75.6,
+          "decodedKB": 275
+        },
+        "Script": {
+          "n": 76,
+          "kb": 1692.6,
+          "decodedKB": 5317.1
+        },
+        "Fetch": {
+          "n": 4,
+          "kb": 40.3,
+          "decodedKB": 184.7
+        },
+        "Ping": {
+          "n": 6,
+          "kb": 6.3,
+          "decodedKB": 0
+        },
+        "XHR": {
+          "n": 1,
+          "kb": 0.3,
+          "decodedKB": 0
+        }
+      },
+      "runs": [
+        {
+          "loadMs": 754,
+          "lcp": 500,
+          "fcp": 500,
+          "cls": 0.027,
+          "tbt": 1742,
+          "lcpTag": "DIV img",
+          "dom": 1207,
+          "requests": 147,
+          "totalKB": 3584.5,
+          "firstPartyKB": 861.5,
+          "thirdPartyKB": 2723,
+          "thirdPartyRequests": 41,
+          "hosts": 19,
+          "thirdHosts": [
+            "site-assets.novapost.com",
+            "esputnik.com",
+            "www.googletagmanager.com",
+            "connect.facebook.net",
+            "www.clarity.ms",
+            "analytics.tiktok.com",
+            "communication-public.npu.np.work",
+            "analytics.google.com",
+            "stats.g.doubleclick.net",
+            "scripts.clarity.ms",
+            "c.clarity.ms",
+            "13350944.fls.doubleclick.net",
+            "ad.doubleclick.net",
+            "adservice.google.com",
+            "analytics-ipv6.tiktokw.us",
+            "n.clarity.ms",
+            "mpc2-prod-29-is5qnl632q-uc.a.run.app",
+            "www.facebook.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 43.1,
+              "decodedKB": 207.7
+            },
+            "Font": {
+              "n": 8,
+              "kb": 157.2,
+              "decodedKB": 151.4
+            },
+            "Image": {
+              "n": 20,
+              "kb": 1569,
+              "decodedKB": 1559.6
+            },
+            "Stylesheet": {
+              "n": 29,
+              "kb": 75.6,
+              "decodedKB": 275
+            },
+            "Script": {
+              "n": 76,
+              "kb": 1692.6,
+              "decodedKB": 5317.1
+            },
+            "Fetch": {
+              "n": 4,
+              "kb": 40.3,
+              "decodedKB": 184.7
+            },
+            "Ping": {
+              "n": 6,
+              "kb": 6.3,
+              "decodedKB": 0
+            },
+            "XHR": {
+              "n": 1,
+              "kb": 0.3,
+              "decodedKB": 0
+            }
+          },
+          "cov": {
+            "totalKB": 5325.8,
+            "usedKB": 2553.8,
+            "unusedPct": 52,
+            "byHost": {
+              "novaposhta.ua": {
+                "totalKB": 1330.1,
+                "unusedPct": 51
+              },
+              "www.googletagmanager.com": {
+                "totalKB": 2122.5,
+                "unusedPct": 57
+              },
+              "www.clarity.ms": {
+                "totalKB": 0.7,
+                "unusedPct": 11
+              },
+              "analytics.tiktok.com": {
+                "totalKB": 640.9,
+                "unusedPct": 54
+              },
+              "communication-public.npu.np.work": {
+                "totalKB": 33,
+                "unusedPct": 42
+              },
+              "connect.facebook.net": {
+                "totalKB": 1085.1,
+                "unusedPct": 41
+              },
+              "esputnik.com": {
+                "totalKB": 41.4,
+                "unusedPct": 77
+              },
+              "scripts.clarity.ms": {
+                "totalKB": 72.1,
+                "unusedPct": 56
+              }
+            }
+          },
+          "tracker": {
+            "requests": 24,
+            "kb": 1186.2,
+            "jsKB": 1176.4,
+            "hosts": 15
+          },
+          "top": [
+            {
+              "url": "https://site-assets.novapost.com/b1327a59-cab1-445b-be9d-03a4bc8c697f.jpg",
+              "type": "Image",
+              "kb": 280
+            },
+            {
+              "url": "https://site-assets.novapost.com/f3f45578-ec72-4668-9dd4-95d6ed1da50f.jpg",
+              "type": "Image",
+              "kb": 254.3
+            },
+            {
+              "url": "https://site-assets.novapost.com/e77fa624-d2e5-47d7-a351-c6c08bde6f34.jpg",
+              "type": "Image",
+              "kb": 233.1
+            },
+            {
+              "url": "https://site-assets.novapost.com/5ad637f7-a553-4859-9027-50f3f89ec813.jpg",
+              "type": "Image",
+              "kb": 200
+            },
+            {
+              "url": "https://site-assets.novapost.com/2fc27715-d58d-4613-b48a-ea4fe66ac295.png",
+              "type": "Image",
+              "kb": 199.6
+            },
+            {
+              "url": "https://novaposhta.ua/_np-app-ua/chunk-0.Bqm4bDXi.js",
+              "type": "Script",
+              "kb": 196.5
+            }
+          ]
+        },
+        {
+          "loadMs": 747,
+          "lcp": 620,
+          "fcp": 548,
+          "cls": 0.003,
+          "tbt": 1277,
+          "lcpTag": "DIV img",
+          "dom": 1834,
+          "requests": 160,
+          "totalKB": 3600.8,
+          "firstPartyKB": 861.3,
+          "thirdPartyKB": 2739.6,
+          "thirdPartyRequests": 54,
+          "hosts": 20,
+          "thirdHosts": [
+            "site-assets.novapost.com",
+            "esputnik.com",
+            "www.googletagmanager.com",
+            "connect.facebook.net",
+            "www.clarity.ms",
+            "analytics.tiktok.com",
+            "communication-public.npu.np.work",
+            "analytics.google.com",
+            "stats.g.doubleclick.net",
+            "scripts.clarity.ms",
+            "c.clarity.ms",
+            "13350944.fls.doubleclick.net",
+            "ad.doubleclick.net",
+            "mpc2-prod-29-is5qnl632q-uc.a.run.app",
+            "www.facebook.com",
+            "adservice.google.com",
+            "analytics-ipv6.tiktokw.us",
+            "f.clarity.ms",
+            "fonts.googleapis.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 45.8,
+              "decodedKB": 209
+            },
+            "Font": {
+              "n": 8,
+              "kb": 157.3,
+              "decodedKB": 151.4
+            },
+            "Image": {
+              "n": 30,
+              "kb": 1582.8,
+              "decodedKB": 1570.4
+            },
+            "Stylesheet": {
+              "n": 31,
+              "kb": 77.3,
+              "decodedKB": 286.3
+            },
+            "Script": {
+              "n": 77,
+              "kb": 1692.1,
+              "decodedKB": 5317.2
+            },
+            "Fetch": {
+              "n": 4,
+              "kb": 40.1,
+              "decodedKB": 184.7
+            },
+            "Ping": {
+              "n": 6,
+              "kb": 5.2,
+              "decodedKB": 0
+            },
+            "XHR": {
+              "n": 1,
+              "kb": 0.3,
+              "decodedKB": 0
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 24,
+            "kb": 1184.7,
+            "jsKB": 1176.1,
+            "hosts": 15
+          },
+          "top": [
+            {
+              "url": "https://site-assets.novapost.com/b1327a59-cab1-445b-be9d-03a4bc8c697f.jpg",
+              "type": "Image",
+              "kb": 280
+            },
+            {
+              "url": "https://site-assets.novapost.com/f3f45578-ec72-4668-9dd4-95d6ed1da50f.jpg",
+              "type": "Image",
+              "kb": 254.3
+            },
+            {
+              "url": "https://site-assets.novapost.com/e77fa624-d2e5-47d7-a351-c6c08bde6f34.jpg",
+              "type": "Image",
+              "kb": 233.1
+            },
+            {
+              "url": "https://site-assets.novapost.com/5ad637f7-a553-4859-9027-50f3f89ec813.jpg",
+              "type": "Image",
+              "kb": 200
+            },
+            {
+              "url": "https://site-assets.novapost.com/2fc27715-d58d-4613-b48a-ea4fe66ac295.png",
+              "type": "Image",
+              "kb": 199.6
+            },
+            {
+              "url": "https://novaposhta.ua/_np-app-ua/chunk-0.Bqm4bDXi.js",
+              "type": "Script",
+              "kb": 196.5
+            }
+          ]
+        },
+        {
+          "loadMs": 808,
+          "lcp": 612,
+          "fcp": 476,
+          "cls": 0.027,
+          "tbt": 1262,
+          "lcpTag": "DIV img",
+          "dom": 1562,
+          "requests": 155,
+          "totalKB": 3756.2,
+          "firstPartyKB": 860.5,
+          "thirdPartyKB": 2895.7,
+          "thirdPartyRequests": 49,
+          "hosts": 20,
+          "thirdHosts": [
+            "site-assets.novapost.com",
+            "esputnik.com",
+            "www.googletagmanager.com",
+            "connect.facebook.net",
+            "www.clarity.ms",
+            "analytics.tiktok.com",
+            "communication-public.npu.np.work",
+            "analytics.google.com",
+            "stats.g.doubleclick.net",
+            "scripts.clarity.ms",
+            "c.clarity.ms",
+            "13350944.fls.doubleclick.net",
+            "ad.doubleclick.net",
+            "mpc2-prod-29-is5qnl632q-uc.a.run.app",
+            "www.facebook.com",
+            "adservice.google.com",
+            "analytics-ipv6.tiktokw.us",
+            "h.clarity.ms",
+            "fonts.googleapis.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 44.6,
+              "decodedKB": 209
+            },
+            "Font": {
+              "n": 8,
+              "kb": 157.2,
+              "decodedKB": 151.4
+            },
+            "Image": {
+              "n": 24,
+              "kb": 1581.3,
+              "decodedKB": 1569.7
+            },
+            "Stylesheet": {
+              "n": 31,
+              "kb": 87.5,
+              "decodedKB": 328.4
+            },
+            "Script": {
+              "n": 78,
+              "kb": 1840.3,
+              "decodedKB": 5664.7
+            },
+            "Fetch": {
+              "n": 4,
+              "kb": 40.1,
+              "decodedKB": 184.7
+            },
+            "Ping": {
+              "n": 6,
+              "kb": 5,
+              "decodedKB": 0
+            },
+            "XHR": {
+              "n": 1,
+              "kb": 0.3,
+              "decodedKB": 0
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 24,
+            "kb": 1184.4,
+            "jsKB": 1176,
+            "hosts": 15
+          },
+          "top": [
+            {
+              "url": "https://site-assets.novapost.com/b1327a59-cab1-445b-be9d-03a4bc8c697f.jpg",
+              "type": "Image",
+              "kb": 280
+            },
+            {
+              "url": "https://site-assets.novapost.com/f3f45578-ec72-4668-9dd4-95d6ed1da50f.jpg",
+              "type": "Image",
+              "kb": 254.3
+            },
+            {
+              "url": "https://site-assets.novapost.com/e77fa624-d2e5-47d7-a351-c6c08bde6f34.jpg",
+              "type": "Image",
+              "kb": 233.1
+            },
+            {
+              "url": "https://site-assets.novapost.com/5ad637f7-a553-4859-9027-50f3f89ec813.jpg",
+              "type": "Image",
+              "kb": 200
+            },
+            {
+              "url": "https://site-assets.novapost.com/2fc27715-d58d-4613-b48a-ea4fe66ac295.png",
+              "type": "Image",
+              "kb": 199.6
+            },
+            {
+              "url": "https://novaposhta.ua/_np-app-ua/chunk-0.Bqm4bDXi.js",
+              "type": "Script",
+              "kb": 196.5
+            }
+          ]
+        },
+        {
+          "loadMs": 985,
+          "lcp": 836,
+          "fcp": 764,
+          "cls": 0.003,
+          "tbt": 1182,
+          "lcpTag": "DIV img",
+          "dom": 2195,
+          "requests": 161,
+          "totalKB": 3622.7,
+          "firstPartyKB": 860.4,
+          "thirdPartyKB": 2762.3,
+          "thirdPartyRequests": 54,
+          "hosts": 20,
+          "thirdHosts": [
+            "site-assets.novapost.com",
+            "esputnik.com",
+            "www.googletagmanager.com",
+            "connect.facebook.net",
+            "www.clarity.ms",
+            "analytics.tiktok.com",
+            "communication-public.npu.np.work",
+            "analytics.google.com",
+            "stats.g.doubleclick.net",
+            "scripts.clarity.ms",
+            "c.clarity.ms",
+            "13350944.fls.doubleclick.net",
+            "ad.doubleclick.net",
+            "analytics-ipv6.tiktokw.us",
+            "mpc2-prod-29-is5qnl632q-uc.a.run.app",
+            "www.facebook.com",
+            "adservice.google.com",
+            "q.clarity.ms",
+            "fonts.googleapis.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 44.6,
+              "decodedKB": 209
+            },
+            "Font": {
+              "n": 8,
+              "kb": 157.2,
+              "decodedKB": 151.4
+            },
+            "Image": {
+              "n": 30,
+              "kb": 1607.5,
+              "decodedKB": 1591
+            },
+            "Stylesheet": {
+              "n": 31,
+              "kb": 75.5,
+              "decodedKB": 275
+            },
+            "Script": {
+              "n": 78,
+              "kb": 1691.3,
+              "decodedKB": 5317.2
+            },
+            "Fetch": {
+              "n": 4,
+              "kb": 40.1,
+              "decodedKB": 184.7
+            },
+            "Ping": {
+              "n": 6,
+              "kb": 6.1,
+              "decodedKB": 0
+            },
+            "XHR": {
+              "n": 1,
+              "kb": 0.3,
+              "decodedKB": 0
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 24,
+            "kb": 1185.5,
+            "jsKB": 1175.9,
+            "hosts": 15
+          },
+          "top": [
+            {
+              "url": "https://site-assets.novapost.com/b1327a59-cab1-445b-be9d-03a4bc8c697f.jpg",
+              "type": "Image",
+              "kb": 280
+            },
+            {
+              "url": "https://site-assets.novapost.com/f3f45578-ec72-4668-9dd4-95d6ed1da50f.jpg",
+              "type": "Image",
+              "kb": 254.3
+            },
+            {
+              "url": "https://site-assets.novapost.com/e77fa624-d2e5-47d7-a351-c6c08bde6f34.jpg",
+              "type": "Image",
+              "kb": 233.1
+            },
+            {
+              "url": "https://site-assets.novapost.com/5ad637f7-a553-4859-9027-50f3f89ec813.jpg",
+              "type": "Image",
+              "kb": 200
+            },
+            {
+              "url": "https://site-assets.novapost.com/2fc27715-d58d-4613-b48a-ea4fe66ac295.png",
+              "type": "Image",
+              "kb": 199.6
+            },
+            {
+              "url": "https://novaposhta.ua/_np-app-ua/chunk-0.Bqm4bDXi.js",
+              "type": "Script",
+              "kb": 196.4
+            }
+          ]
+        },
+        {
+          "loadMs": 862,
+          "lcp": 512,
+          "fcp": 512,
+          "cls": 0.027,
+          "tbt": 1320,
+          "lcpTag": "DIV img",
+          "dom": 1834,
+          "requests": 169,
+          "totalKB": 3610.1,
+          "firstPartyKB": 861,
+          "thirdPartyKB": 2749.1,
+          "thirdPartyRequests": 63,
+          "hosts": 20,
+          "thirdHosts": [
+            "site-assets.novapost.com",
+            "esputnik.com",
+            "www.googletagmanager.com",
+            "connect.facebook.net",
+            "www.clarity.ms",
+            "analytics.tiktok.com",
+            "communication-public.npu.np.work",
+            "analytics.google.com",
+            "stats.g.doubleclick.net",
+            "scripts.clarity.ms",
+            "c.clarity.ms",
+            "13350944.fls.doubleclick.net",
+            "ad.doubleclick.net",
+            "analytics-ipv6.tiktokw.us",
+            "adservice.google.com",
+            "mpc2-prod-29-is5qnl632q-uc.a.run.app",
+            "www.facebook.com",
+            "j.clarity.ms",
+            "fonts.googleapis.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 44.6,
+              "decodedKB": 209
+            },
+            "Font": {
+              "n": 8,
+              "kb": 157.2,
+              "decodedKB": 151.4
+            },
+            "Image": {
+              "n": 30,
+              "kb": 1582.7,
+              "decodedKB": 1570.4
+            },
+            "Stylesheet": {
+              "n": 31,
+              "kb": 77.1,
+              "decodedKB": 284.8
+            },
+            "Script": {
+              "n": 77,
+              "kb": 1692.2,
+              "decodedKB": 5317.1
+            },
+            "Fetch": {
+              "n": 4,
+              "kb": 40.1,
+              "decodedKB": 184.7
+            },
+            "Ping": {
+              "n": 15,
+              "kb": 16.3,
+              "decodedKB": 0
+            },
+            "XHR": {
+              "n": 1,
+              "kb": 0,
+              "decodedKB": 0
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 33,
+            "kb": 1195.7,
+            "jsKB": 1176.2,
+            "hosts": 15
+          },
+          "top": [
+            {
+              "url": "https://site-assets.novapost.com/b1327a59-cab1-445b-be9d-03a4bc8c697f.jpg",
+              "type": "Image",
+              "kb": 280
+            },
+            {
+              "url": "https://site-assets.novapost.com/f3f45578-ec72-4668-9dd4-95d6ed1da50f.jpg",
+              "type": "Image",
+              "kb": 254.3
+            },
+            {
+              "url": "https://site-assets.novapost.com/e77fa624-d2e5-47d7-a351-c6c08bde6f34.jpg",
+              "type": "Image",
+              "kb": 233.1
+            },
+            {
+              "url": "https://site-assets.novapost.com/5ad637f7-a553-4859-9027-50f3f89ec813.jpg",
+              "type": "Image",
+              "kb": 200
+            },
+            {
+              "url": "https://site-assets.novapost.com/2fc27715-d58d-4613-b48a-ea4fe66ac295.png",
+              "type": "Image",
+              "kb": 199.6
+            },
+            {
+              "url": "https://novaposhta.ua/_np-app-ua/chunk-0.Bqm4bDXi.js",
+              "type": "Script",
+              "kb": 196.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "Нова пошта",
+      "url": "https://novaposhta.ua/shipping-cost",
+      "framework": {
+        "vue": "3.5.47",
+        "nuxt": true,
+        "nuxtVer": null,
+        "react": false,
+        "jquery": null,
+        "october": false,
+        "htmlKB": 603.2,
+        "server": "Google Frontend",
+        "poweredBy": null,
+        "cache": null
+      },
+      "median": {
+        "requests": 151,
+        "totalKB": 2181.1,
+        "firstPartyKB": 831.6,
+        "thirdPartyKB": 1349.5,
+        "thirdPartyRequests": 46,
+        "hosts": 20,
+        "jsKB": 1682.1,
+        "jsDecodedKB": 5361.4,
+        "fcp": 888,
+        "lcp": 888,
+        "tbt": 1360,
+        "cls": 0.047,
+        "dom": 2598,
+        "loadMs": 1230
+      },
+      "tracker": {
+        "requests": 23,
+        "kb": 990,
+        "jsKB": 981.5,
+        "hosts": 15
+      },
+      "imagesKB": 185.1,
+      "mediaKB": 0,
+      "top": [
+        {
+          "url": "https://novaposhta.ua/_np-app-ua/chunk-0.Bqm4bDXi.js",
+          "type": "Script",
+          "kb": 196.5
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-ST02P79DP0&cx=c&gtm=4e6c21",
+          "type": "Script",
+          "kb": 194.1
+        },
+        {
+          "url": "https://connect.facebook.net/signals/config/437826187936066?v=2.9.442&r=stable&domain=novaposhta.ua&im=1&hme=c97a47f1e76c62dde8dda24b5deedf5",
+          "type": "Script",
+          "kb": 172.7
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtm.js?id=GTM-KWZHHLHC",
+          "type": "Script",
+          "kb": 168.9
+        },
+        {
+          "url": "https://communication-public.npu.np.work/assets/index-dsugb0_C.js",
+          "type": "Script",
+          "kb": 148.7
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/destination?id=DC-13350944&cx=c&gtm=4e6c21",
+          "type": "Script",
+          "kb": 147.3
+        }
+      ],
+      "coverage": {
+        "totalKB": 5021,
+        "usedKB": 2500.8,
+        "unusedPct": 50,
+        "byHost": {
+          "novaposhta.ua": {
+            "totalKB": 1612.2,
+            "unusedPct": 51
+          },
+          "www.googletagmanager.com": {
+            "totalKB": 1535.5,
+            "unusedPct": 53
+          },
+          "esputnik.com": {
+            "totalKB": 41.4,
+            "unusedPct": 75
+          },
+          "www.clarity.ms": {
+            "totalKB": 0.8,
+            "unusedPct": 10
+          },
+          "analytics.tiktok.com": {
+            "totalKB": 640.9,
+            "unusedPct": 56
+          },
+          "connect.facebook.net": {
+            "totalKB": 1085.1,
+            "unusedPct": 41
+          },
+          "communication-public.npu.np.work": {
+            "totalKB": 33,
+            "unusedPct": 42
+          },
+          "scripts.clarity.ms": {
+            "totalKB": 72.1,
+            "unusedPct": 58
+          }
+        }
+      },
+      "thirdHosts": [
+        "site-assets.novapost.com",
+        "esputnik.com",
+        "www.googletagmanager.com",
+        "connect.facebook.net",
+        "www.clarity.ms",
+        "analytics.tiktok.com",
+        "communication-public.npu.np.work",
+        "analytics.google.com",
+        "stats.g.doubleclick.net",
+        "scripts.clarity.ms",
+        "c.clarity.ms",
+        "13350944.fls.doubleclick.net",
+        "ad.doubleclick.net",
+        "mpc2-prod-29-is5qnl632q-uc.a.run.app",
+        "www.facebook.com",
+        "adservice.google.com",
+        "analytics-ipv6.tiktokw.us",
+        "fonts.googleapis.com",
+        "n.clarity.ms"
+      ],
+      "types": {
+        "Document": {
+          "n": 3,
+          "kb": 33.4,
+          "decodedKB": 283.9
+        },
+        "Font": {
+          "n": 6,
+          "kb": 121,
+          "decodedKB": 116.7
+        },
+        "Image": {
+          "n": 14,
+          "kb": 186.3,
+          "decodedKB": 179.9
+        },
+        "Stylesheet": {
+          "n": 28,
+          "kb": 81,
+          "decodedKB": 310.8
+        },
+        "Script": {
+          "n": 85,
+          "kb": 1682.4,
+          "decodedKB": 5361.4
+        },
+        "Fetch": {
+          "n": 4,
+          "kb": 71.5,
+          "decodedKB": 341.7
+        },
+        "Ping": {
+          "n": 6,
+          "kb": 5.4,
+          "decodedKB": 0
+        },
+        "XHR": {
+          "n": 1,
+          "kb": 0,
+          "decodedKB": 0
+        }
+      },
+      "runs": [
+        {
+          "loadMs": 1636,
+          "lcp": 1376,
+          "fcp": 1376,
+          "cls": 0.047,
+          "tbt": 2068,
+          "lcpTag": "P",
+          "dom": 2598,
+          "requests": 147,
+          "totalKB": 2181.1,
+          "firstPartyKB": 831.6,
+          "thirdPartyKB": 1349.5,
+          "thirdPartyRequests": 42,
+          "hosts": 20,
+          "thirdHosts": [
+            "site-assets.novapost.com",
+            "esputnik.com",
+            "www.googletagmanager.com",
+            "connect.facebook.net",
+            "www.clarity.ms",
+            "analytics.tiktok.com",
+            "communication-public.npu.np.work",
+            "analytics.google.com",
+            "stats.g.doubleclick.net",
+            "scripts.clarity.ms",
+            "c.clarity.ms",
+            "13350944.fls.doubleclick.net",
+            "ad.doubleclick.net",
+            "mpc2-prod-29-is5qnl632q-uc.a.run.app",
+            "www.facebook.com",
+            "adservice.google.com",
+            "analytics-ipv6.tiktokw.us",
+            "fonts.googleapis.com",
+            "n.clarity.ms"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 33.4,
+              "decodedKB": 283.9
+            },
+            "Font": {
+              "n": 6,
+              "kb": 121,
+              "decodedKB": 116.7
+            },
+            "Image": {
+              "n": 14,
+              "kb": 186.3,
+              "decodedKB": 179.9
+            },
+            "Stylesheet": {
+              "n": 28,
+              "kb": 81,
+              "decodedKB": 310.8
+            },
+            "Script": {
+              "n": 85,
+              "kb": 1682.4,
+              "decodedKB": 5361.4
+            },
+            "Fetch": {
+              "n": 4,
+              "kb": 71.5,
+              "decodedKB": 341.7
+            },
+            "Ping": {
+              "n": 6,
+              "kb": 5.4,
+              "decodedKB": 0
+            },
+            "XHR": {
+              "n": 1,
+              "kb": 0,
+              "decodedKB": 0
+            }
+          },
+          "cov": {
+            "totalKB": 5021,
+            "usedKB": 2500.8,
+            "unusedPct": 50,
+            "byHost": {
+              "novaposhta.ua": {
+                "totalKB": 1612.2,
+                "unusedPct": 51
+              },
+              "www.googletagmanager.com": {
+                "totalKB": 1535.5,
+                "unusedPct": 53
+              },
+              "esputnik.com": {
+                "totalKB": 41.4,
+                "unusedPct": 75
+              },
+              "www.clarity.ms": {
+                "totalKB": 0.8,
+                "unusedPct": 10
+              },
+              "analytics.tiktok.com": {
+                "totalKB": 640.9,
+                "unusedPct": 56
+              },
+              "connect.facebook.net": {
+                "totalKB": 1085.1,
+                "unusedPct": 41
+              },
+              "communication-public.npu.np.work": {
+                "totalKB": 33,
+                "unusedPct": 42
+              },
+              "scripts.clarity.ms": {
+                "totalKB": 72.1,
+                "unusedPct": 58
+              }
+            }
+          },
+          "tracker": {
+            "requests": 23,
+            "kb": 990,
+            "jsKB": 981.5,
+            "hosts": 15
+          },
+          "top": [
+            {
+              "url": "https://novaposhta.ua/_np-app-ua/chunk-0.Bqm4bDXi.js",
+              "type": "Script",
+              "kb": 196.5
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-ST02P79DP0&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 194.1
+            },
+            {
+              "url": "https://connect.facebook.net/signals/config/437826187936066?v=2.9.442&r=stable&domain=novaposhta.ua&im=1&hme=c97a47f1e76c62dde8dda24b5deedf5",
+              "type": "Script",
+              "kb": 172.7
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-KWZHHLHC",
+              "type": "Script",
+              "kb": 168.9
+            },
+            {
+              "url": "https://communication-public.npu.np.work/assets/index-dsugb0_C.js",
+              "type": "Script",
+              "kb": 148.7
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/destination?id=DC-13350944&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 147.3
+            }
+          ]
+        },
+        {
+          "loadMs": 883,
+          "lcp": 800,
+          "fcp": 800,
+          "cls": 0.027,
+          "tbt": 1388,
+          "lcpTag": "H1",
+          "dom": 2598,
+          "requests": 161,
+          "totalKB": 2188.9,
+          "firstPartyKB": 831,
+          "thirdPartyKB": 1357.9,
+          "thirdPartyRequests": 56,
+          "hosts": 21,
+          "thirdHosts": [
+            "site-assets.novapost.com",
+            "esputnik.com",
+            "www.googletagmanager.com",
+            "connect.facebook.net",
+            "www.clarity.ms",
+            "analytics.tiktok.com",
+            "communication-public.npu.np.work",
+            "scripts.clarity.ms",
+            "c.clarity.ms",
+            "analytics.google.com",
+            "stats.g.doubleclick.net",
+            "mpc2-prod-29-is5qnl632q-uc.a.run.app",
+            "www.facebook.com",
+            "13350944.fls.doubleclick.net",
+            "ad.doubleclick.net",
+            "analytics-ipv6.tiktokw.us",
+            "fonts.googleapis.com",
+            "l.clarity.ms",
+            "adservice.google.com",
+            "fonts.gstatic.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 33.4,
+              "decodedKB": 283.9
+            },
+            "Font": {
+              "n": 8,
+              "kb": 121.1,
+              "decodedKB": 116.7
+            },
+            "Image": {
+              "n": 15,
+              "kb": 185.1,
+              "decodedKB": 179.9
+            },
+            "Stylesheet": {
+              "n": 28,
+              "kb": 81,
+              "decodedKB": 310.8
+            },
+            "Script": {
+              "n": 85,
+              "kb": 1682.1,
+              "decodedKB": 5361.5
+            },
+            "Fetch": {
+              "n": 5,
+              "kb": 71,
+              "decodedKB": 341.7
+            },
+            "Ping": {
+              "n": 15,
+              "kb": 14.9,
+              "decodedKB": 0
+            },
+            "XHR": {
+              "n": 2,
+              "kb": 0.3,
+              "decodedKB": 0
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 33,
+            "kb": 999.7,
+            "jsKB": 981.8,
+            "hosts": 15
+          },
+          "top": [
+            {
+              "url": "https://novaposhta.ua/_np-app-ua/chunk-0.Bqm4bDXi.js",
+              "type": "Script",
+              "kb": 196.4
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-ST02P79DP0&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 194.1
+            },
+            {
+              "url": "https://connect.facebook.net/signals/config/437826187936066?v=2.9.442&r=stable&domain=novaposhta.ua&im=1&hme=c97a47f1e76c62dde8dda24b5deedf5",
+              "type": "Script",
+              "kb": 172.8
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-KWZHHLHC",
+              "type": "Script",
+              "kb": 168.9
+            },
+            {
+              "url": "https://communication-public.npu.np.work/assets/index-dsugb0_C.js",
+              "type": "Script",
+              "kb": 148.7
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/destination?id=DC-13350944&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 147.3
+            }
+          ]
+        },
+        {
+          "loadMs": 1230,
+          "lcp": 1052,
+          "fcp": 1052,
+          "cls": 0.047,
+          "tbt": 1360,
+          "lcpTag": "H1",
+          "dom": 2598,
+          "requests": 147,
+          "totalKB": 2031,
+          "firstPartyKB": 831.6,
+          "thirdPartyKB": 1199.4,
+          "thirdPartyRequests": 42,
+          "hosts": 20,
+          "thirdHosts": [
+            "site-assets.novapost.com",
+            "esputnik.com",
+            "www.googletagmanager.com",
+            "connect.facebook.net",
+            "www.clarity.ms",
+            "analytics.tiktok.com",
+            "communication-public.npu.np.work",
+            "analytics.google.com",
+            "stats.g.doubleclick.net",
+            "scripts.clarity.ms",
+            "c.clarity.ms",
+            "13350944.fls.doubleclick.net",
+            "ad.doubleclick.net",
+            "adservice.google.com",
+            "mpc2-prod-29-is5qnl632q-uc.a.run.app",
+            "www.facebook.com",
+            "analytics-ipv6.tiktokw.us",
+            "i.clarity.ms",
+            "fonts.googleapis.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 33.4,
+              "decodedKB": 283.9
+            },
+            "Font": {
+              "n": 6,
+              "kb": 121.1,
+              "decodedKB": 116.7
+            },
+            "Image": {
+              "n": 14,
+              "kb": 185.1,
+              "decodedKB": 179.9
+            },
+            "Stylesheet": {
+              "n": 28,
+              "kb": 81.1,
+              "decodedKB": 310.8
+            },
+            "Script": {
+              "n": 85,
+              "kb": 1533.6,
+              "decodedKB": 5013.7
+            },
+            "Fetch": {
+              "n": 4,
+              "kb": 71.5,
+              "decodedKB": 341.7
+            },
+            "Ping": {
+              "n": 6,
+              "kb": 5.2,
+              "decodedKB": 0
+            },
+            "XHR": {
+              "n": 1,
+              "kb": 0,
+              "decodedKB": 0
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 23,
+            "kb": 989.9,
+            "jsKB": 981.5,
+            "hosts": 15
+          },
+          "top": [
+            {
+              "url": "https://novaposhta.ua/_np-app-ua/chunk-0.Bqm4bDXi.js",
+              "type": "Script",
+              "kb": 196.4
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-ST02P79DP0&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 194.1
+            },
+            {
+              "url": "https://connect.facebook.net/signals/config/437826187936066?v=2.9.442&r=stable&domain=novaposhta.ua&im=1&hme=c97a47f1e76c62dde8dda24b5deedf5",
+              "type": "Script",
+              "kb": 172.7
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-KWZHHLHC",
+              "type": "Script",
+              "kb": 168.9
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/destination?id=DC-13350944&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 147.3
+            },
+            {
+              "url": "https://site-assets.novapost.com/0705c140-9b70-41cd-a63c-83d6c4c92576.png",
+              "type": "Image",
+              "kb": 133.6
+            }
+          ]
+        },
+        {
+          "loadMs": 1280,
+          "lcp": 888,
+          "fcp": 888,
+          "cls": 0.047,
+          "tbt": 1313,
+          "lcpTag": "P",
+          "dom": 2598,
+          "requests": 155,
+          "totalKB": 2033.5,
+          "firstPartyKB": 832.1,
+          "thirdPartyKB": 1201.3,
+          "thirdPartyRequests": 50,
+          "hosts": 20,
+          "thirdHosts": [
+            "site-assets.novapost.com",
+            "esputnik.com",
+            "www.googletagmanager.com",
+            "connect.facebook.net",
+            "www.clarity.ms",
+            "analytics.tiktok.com",
+            "communication-public.npu.np.work",
+            "analytics.google.com",
+            "stats.g.doubleclick.net",
+            "scripts.clarity.ms",
+            "c.clarity.ms",
+            "13350944.fls.doubleclick.net",
+            "ad.doubleclick.net",
+            "mpc2-prod-29-is5qnl632q-uc.a.run.app",
+            "www.facebook.com",
+            "adservice.google.com",
+            "analytics-ipv6.tiktokw.us",
+            "fonts.googleapis.com",
+            "h.clarity.ms"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 33.4,
+              "decodedKB": 283.9
+            },
+            "Font": {
+              "n": 6,
+              "kb": 121.1,
+              "decodedKB": 116.7
+            },
+            "Image": {
+              "n": 14,
+              "kb": 185.1,
+              "decodedKB": 179.9
+            },
+            "Stylesheet": {
+              "n": 28,
+              "kb": 80.8,
+              "decodedKB": 310.8
+            },
+            "Script": {
+              "n": 85,
+              "kb": 1534.1,
+              "decodedKB": 5013.7
+            },
+            "Fetch": {
+              "n": 4,
+              "kb": 71.5,
+              "decodedKB": 341.7
+            },
+            "Ping": {
+              "n": 14,
+              "kb": 7.5,
+              "decodedKB": 0
+            },
+            "XHR": {
+              "n": 1,
+              "kb": 0,
+              "decodedKB": 0
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 31,
+            "kb": 992.2,
+            "jsKB": 981.5,
+            "hosts": 15
+          },
+          "top": [
+            {
+              "url": "https://novaposhta.ua/_np-app-ua/chunk-0.Bqm4bDXi.js",
+              "type": "Script",
+              "kb": 196.5
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-ST02P79DP0&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 194.1
+            },
+            {
+              "url": "https://connect.facebook.net/signals/config/437826187936066?v=2.9.442&r=stable&domain=novaposhta.ua&im=1&hme=c97a47f1e76c62dde8dda24b5deedf5",
+              "type": "Script",
+              "kb": 172.7
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-KWZHHLHC",
+              "type": "Script",
+              "kb": 168.9
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/destination?id=DC-13350944&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 147.3
+            },
+            {
+              "url": "https://site-assets.novapost.com/0705c140-9b70-41cd-a63c-83d6c4c92576.png",
+              "type": "Image",
+              "kb": 133.6
+            }
+          ]
+        },
+        {
+          "loadMs": 985,
+          "lcp": 740,
+          "fcp": 740,
+          "cls": 0.027,
+          "tbt": 1330,
+          "lcpTag": "H1",
+          "dom": 2598,
+          "requests": 151,
+          "totalKB": 2246.7,
+          "firstPartyKB": 832.1,
+          "thirdPartyKB": 1414.6,
+          "thirdPartyRequests": 46,
+          "hosts": 21,
+          "thirdHosts": [
+            "site-assets.novapost.com",
+            "esputnik.com",
+            "www.googletagmanager.com",
+            "connect.facebook.net",
+            "www.clarity.ms",
+            "analytics.tiktok.com",
+            "communication-public.npu.np.work",
+            "analytics.google.com",
+            "stats.g.doubleclick.net",
+            "scripts.clarity.ms",
+            "c.clarity.ms",
+            "13350944.fls.doubleclick.net",
+            "ad.doubleclick.net",
+            "mpc2-prod-29-is5qnl632q-uc.a.run.app",
+            "www.facebook.com",
+            "adservice.google.com",
+            "fonts.googleapis.com",
+            "analytics-ipv6.tiktokw.us",
+            "j.clarity.ms",
+            "fonts.gstatic.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 33.4,
+              "decodedKB": 283.9
+            },
+            "Font": {
+              "n": 8,
+              "kb": 188.2,
+              "decodedKB": 182.3
+            },
+            "Image": {
+              "n": 15,
+              "kb": 185.2,
+              "decodedKB": 179.9
+            },
+            "Stylesheet": {
+              "n": 28,
+              "kb": 81.3,
+              "decodedKB": 310.8
+            },
+            "Script": {
+              "n": 85,
+              "kb": 1683,
+              "decodedKB": 5361.5
+            },
+            "Fetch": {
+              "n": 5,
+              "kb": 71.5,
+              "decodedKB": 341.7
+            },
+            "Ping": {
+              "n": 6,
+              "kb": 3.8,
+              "decodedKB": 0
+            },
+            "XHR": {
+              "n": 1,
+              "kb": 0.3,
+              "decodedKB": 0
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 23,
+            "kb": 989.1,
+            "jsKB": 981.8,
+            "hosts": 15
+          },
+          "top": [
+            {
+              "url": "https://novaposhta.ua/_np-app-ua/chunk-0.Bqm4bDXi.js",
+              "type": "Script",
+              "kb": 196.4
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-ST02P79DP0&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 194.1
+            },
+            {
+              "url": "https://connect.facebook.net/signals/config/437826187936066?v=2.9.442&r=stable&domain=novaposhta.ua&im=1&hme=c97a47f1e76c62dde8dda24b5deedf5",
+              "type": "Script",
+              "kb": 172.7
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-KWZHHLHC",
+              "type": "Script",
+              "kb": 169
+            },
+            {
+              "url": "https://communication-public.npu.np.work/assets/index-dsugb0_C.js",
+              "type": "Script",
+              "kb": 148.7
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/destination?id=DC-13350944&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 147.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "monobank",
+      "url": "https://monobank.ua/",
+      "framework": {
+        "vue": "3.5.26",
+        "nuxt": false,
+        "nuxtVer": null,
+        "react": false,
+        "jquery": null,
+        "october": false,
+        "htmlKB": 366.3,
+        "server": "n/a",
+        "poweredBy": null,
+        "cache": "Hit from cloudfront"
+      },
+      "median": {
+        "requests": 121,
+        "totalKB": 2712,
+        "firstPartyKB": 1626.8,
+        "thirdPartyKB": 1085.2,
+        "thirdPartyRequests": 38,
+        "hosts": 16,
+        "jsKB": 1747.3,
+        "jsDecodedKB": 6120,
+        "fcp": 344,
+        "lcp": 824,
+        "tbt": 1297,
+        "cls": 0.078,
+        "dom": 1543,
+        "loadMs": 3878
+      },
+      "tracker": {
+        "requests": 36,
+        "kb": 1066.8,
+        "jsKB": 1052.1,
+        "hosts": 14
+      },
+      "imagesKB": 727.1,
+      "mediaKB": 0,
+      "top": [
+        {
+          "url": "https://monobank.ua/assets/img/b2c/line6/line6-phone1@3x-zBUrhkXF.avif",
+          "type": "Image",
+          "kb": 264.7
+        },
+        {
+          "url": "https://monobank.ua/assets/index-Bl1D9J_5.js",
+          "type": "Script",
+          "kb": 243.3
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-EK8DB3C1CW&cx=c&gtm=4e6c21",
+          "type": "Script",
+          "kb": 198.7
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtm.js?id=GTM-N2LLSX3",
+          "type": "Script",
+          "kb": 193
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=AW-844425728&l=gads_dataLayer",
+          "type": "Script",
+          "kb": 167.3
+        },
+        {
+          "url": "https://monobank.ua/assets/img/b2c/line6/line6-phone2@3x-Cb8-ISKc.avif",
+          "type": "Image",
+          "kb": 155.7
+        }
+      ],
+      "coverage": {
+        "totalKB": 5893.2,
+        "usedKB": 3393.2,
+        "unusedPct": 42,
+        "byHost": {
+          "monobank.ua": {
+            "totalKB": 2349.8,
+            "unusedPct": 32
+          },
+          "www.googletagmanager.com": {
+            "totalKB": 2170.7,
+            "unusedPct": 50
+          },
+          "snap.licdn.com": {
+            "totalKB": 61.1,
+            "unusedPct": 56
+          },
+          "connect.facebook.net": {
+            "totalKB": 664.7,
+            "unusedPct": 46
+          },
+          "analytics.tiktok.com": {
+            "totalKB": 640.3,
+            "unusedPct": 52
+          },
+          "googleads.g.doubleclick.net": {
+            "totalKB": 6.6,
+            "unusedPct": 47
+          }
+        }
+      },
+      "thirdHosts": [
+        "icons.monobank.com.ua",
+        "www.googletagmanager.com",
+        "snap.licdn.com",
+        "googleads.g.doubleclick.net",
+        "connect.facebook.net",
+        "analytics.tiktok.com",
+        "www.google.com",
+        "ad.doubleclick.net",
+        "px.ads.linkedin.com",
+        "stats.g.doubleclick.net",
+        "analytics.google.com",
+        "www.facebook.com",
+        "10256581.fls.doubleclick.net",
+        "analytics-ipv6.tiktokw.us",
+        "adservice.google.com"
+      ],
+      "types": {
+        "Document": {
+          "n": 3,
+          "kb": 56.6,
+          "decodedKB": 271
+        },
+        "Script": {
+          "n": 50,
+          "kb": 1747.2,
+          "decodedKB": 6119.9
+        },
+        "Stylesheet": {
+          "n": 17,
+          "kb": 64.3,
+          "decodedKB": 305.1
+        },
+        "Image": {
+          "n": 27,
+          "kb": 727.1,
+          "decodedKB": 711.2
+        },
+        "Font": {
+          "n": 3,
+          "kb": 105.1,
+          "decodedKB": 103.4
+        },
+        "Fetch": {
+          "n": 13,
+          "kb": 3.1,
+          "decodedKB": 0.6
+        },
+        "Ping": {
+          "n": 17,
+          "kb": 20,
+          "decodedKB": 0
+        },
+        "Preflight": {
+          "n": 1,
+          "kb": 0,
+          "decodedKB": 0
+        },
+        "Manifest": {
+          "n": 1,
+          "kb": 0.8,
+          "decodedKB": 0.1
+        }
+      },
+      "runs": [
+        {
+          "loadMs": 5257,
+          "lcp": 808,
+          "fcp": 344,
+          "cls": 0.078,
+          "tbt": 2120,
+          "lcpTag": "IMG img",
+          "dom": 1543,
+          "requests": 132,
+          "totalKB": 2724.2,
+          "firstPartyKB": 1626,
+          "thirdPartyKB": 1098.3,
+          "thirdPartyRequests": 49,
+          "hosts": 16,
+          "thirdHosts": [
+            "icons.monobank.com.ua",
+            "www.googletagmanager.com",
+            "snap.licdn.com",
+            "googleads.g.doubleclick.net",
+            "connect.facebook.net",
+            "analytics.tiktok.com",
+            "www.google.com",
+            "ad.doubleclick.net",
+            "px.ads.linkedin.com",
+            "stats.g.doubleclick.net",
+            "analytics.google.com",
+            "www.facebook.com",
+            "10256581.fls.doubleclick.net",
+            "analytics-ipv6.tiktokw.us",
+            "adservice.google.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 56.6,
+              "decodedKB": 271
+            },
+            "Script": {
+              "n": 50,
+              "kb": 1747.2,
+              "decodedKB": 6119.9
+            },
+            "Stylesheet": {
+              "n": 17,
+              "kb": 64.3,
+              "decodedKB": 305.1
+            },
+            "Image": {
+              "n": 27,
+              "kb": 727.1,
+              "decodedKB": 711.2
+            },
+            "Font": {
+              "n": 3,
+              "kb": 105.1,
+              "decodedKB": 103.4
+            },
+            "Fetch": {
+              "n": 13,
+              "kb": 3.1,
+              "decodedKB": 0.6
+            },
+            "Ping": {
+              "n": 17,
+              "kb": 20,
+              "decodedKB": 0
+            },
+            "Preflight": {
+              "n": 1,
+              "kb": 0,
+              "decodedKB": 0
+            },
+            "Manifest": {
+              "n": 1,
+              "kb": 0.8,
+              "decodedKB": 0.1
+            }
+          },
+          "cov": {
+            "totalKB": 5893.2,
+            "usedKB": 3393.2,
+            "unusedPct": 42,
+            "byHost": {
+              "monobank.ua": {
+                "totalKB": 2349.8,
+                "unusedPct": 32
+              },
+              "www.googletagmanager.com": {
+                "totalKB": 2170.7,
+                "unusedPct": 50
+              },
+              "snap.licdn.com": {
+                "totalKB": 61.1,
+                "unusedPct": 56
+              },
+              "connect.facebook.net": {
+                "totalKB": 664.7,
+                "unusedPct": 46
+              },
+              "analytics.tiktok.com": {
+                "totalKB": 640.3,
+                "unusedPct": 52
+              },
+              "googleads.g.doubleclick.net": {
+                "totalKB": 6.6,
+                "unusedPct": 47
+              }
+            }
+          },
+          "tracker": {
+            "requests": 47,
+            "kb": 1079.9,
+            "jsKB": 1052,
+            "hosts": 14
+          },
+          "top": [
+            {
+              "url": "https://monobank.ua/assets/img/b2c/line6/line6-phone1@3x-zBUrhkXF.avif",
+              "type": "Image",
+              "kb": 264.7
+            },
+            {
+              "url": "https://monobank.ua/assets/index-Bl1D9J_5.js",
+              "type": "Script",
+              "kb": 243.3
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-EK8DB3C1CW&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 198.7
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-N2LLSX3",
+              "type": "Script",
+              "kb": 193
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=AW-844425728&l=gads_dataLayer",
+              "type": "Script",
+              "kb": 167.3
+            },
+            {
+              "url": "https://monobank.ua/assets/img/b2c/line6/line6-phone2@3x-Cb8-ISKc.avif",
+              "type": "Image",
+              "kb": 155.7
+            }
+          ]
+        },
+        {
+          "loadMs": 3876,
+          "lcp": 824,
+          "fcp": 332,
+          "cls": 0.078,
+          "tbt": 1154,
+          "lcpTag": "IMG img",
+          "dom": 1543,
+          "requests": 121,
+          "totalKB": 2711.8,
+          "firstPartyKB": 1626.8,
+          "thirdPartyKB": 1085,
+          "thirdPartyRequests": 38,
+          "hosts": 16,
+          "thirdHosts": [
+            "icons.monobank.com.ua",
+            "www.googletagmanager.com",
+            "snap.licdn.com",
+            "googleads.g.doubleclick.net",
+            "www.google.com",
+            "connect.facebook.net",
+            "analytics.tiktok.com",
+            "ad.doubleclick.net",
+            "stats.g.doubleclick.net",
+            "analytics.google.com",
+            "px.ads.linkedin.com",
+            "10256581.fls.doubleclick.net",
+            "www.facebook.com",
+            "analytics-ipv6.tiktokw.us",
+            "adservice.google.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 56.6,
+              "decodedKB": 271.1
+            },
+            "Script": {
+              "n": 50,
+              "kb": 1747.2,
+              "decodedKB": 6120
+            },
+            "Stylesheet": {
+              "n": 17,
+              "kb": 64.3,
+              "decodedKB": 305.1
+            },
+            "Image": {
+              "n": 27,
+              "kb": 727.1,
+              "decodedKB": 711.2
+            },
+            "Font": {
+              "n": 3,
+              "kb": 105.1,
+              "decodedKB": 103.4
+            },
+            "Fetch": {
+              "n": 13,
+              "kb": 4,
+              "decodedKB": 0.7
+            },
+            "Ping": {
+              "n": 6,
+              "kb": 6.7,
+              "decodedKB": 0
+            },
+            "Preflight": {
+              "n": 1,
+              "kb": 0,
+              "decodedKB": 0
+            },
+            "Manifest": {
+              "n": 1,
+              "kb": 0.8,
+              "decodedKB": 0.1
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 36,
+            "kb": 1066.6,
+            "jsKB": 1052,
+            "hosts": 14
+          },
+          "top": [
+            {
+              "url": "https://monobank.ua/assets/img/b2c/line6/line6-phone1@3x-zBUrhkXF.avif",
+              "type": "Image",
+              "kb": 264.7
+            },
+            {
+              "url": "https://monobank.ua/assets/index-Bl1D9J_5.js",
+              "type": "Script",
+              "kb": 243.3
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-EK8DB3C1CW&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 198.7
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-N2LLSX3",
+              "type": "Script",
+              "kb": 193
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=AW-844425728&l=gads_dataLayer",
+              "type": "Script",
+              "kb": 167.3
+            },
+            {
+              "url": "https://monobank.ua/assets/img/b2c/line6/line6-phone2@3x-Cb8-ISKc.avif",
+              "type": "Image",
+              "kb": 155.7
+            }
+          ]
+        },
+        {
+          "loadMs": 3878,
+          "lcp": 836,
+          "fcp": 352,
+          "cls": 0.078,
+          "tbt": 1222,
+          "lcpTag": "IMG img",
+          "dom": 1543,
+          "requests": 121,
+          "totalKB": 2711.1,
+          "firstPartyKB": 1626,
+          "thirdPartyKB": 1085.1,
+          "thirdPartyRequests": 38,
+          "hosts": 16,
+          "thirdHosts": [
+            "icons.monobank.com.ua",
+            "www.googletagmanager.com",
+            "snap.licdn.com",
+            "googleads.g.doubleclick.net",
+            "connect.facebook.net",
+            "analytics.tiktok.com",
+            "www.google.com",
+            "ad.doubleclick.net",
+            "stats.g.doubleclick.net",
+            "analytics.google.com",
+            "px.ads.linkedin.com",
+            "10256581.fls.doubleclick.net",
+            "www.facebook.com",
+            "adservice.google.com",
+            "analytics-ipv6.tiktokw.us"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 56.6,
+              "decodedKB": 271.1
+            },
+            "Script": {
+              "n": 50,
+              "kb": 1747.3,
+              "decodedKB": 6120
+            },
+            "Stylesheet": {
+              "n": 17,
+              "kb": 64.3,
+              "decodedKB": 305.1
+            },
+            "Image": {
+              "n": 27,
+              "kb": 727.1,
+              "decodedKB": 711.2
+            },
+            "Font": {
+              "n": 3,
+              "kb": 105.1,
+              "decodedKB": 103.4
+            },
+            "Fetch": {
+              "n": 13,
+              "kb": 3.1,
+              "decodedKB": 0.6
+            },
+            "Ping": {
+              "n": 6,
+              "kb": 6.7,
+              "decodedKB": 0
+            },
+            "Manifest": {
+              "n": 1,
+              "kb": 0.8,
+              "decodedKB": 0.1
+            },
+            "Preflight": {
+              "n": 1,
+              "kb": 0,
+              "decodedKB": 0
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 36,
+            "kb": 1066.7,
+            "jsKB": 1052.1,
+            "hosts": 14
+          },
+          "top": [
+            {
+              "url": "https://monobank.ua/assets/img/b2c/line6/line6-phone1@3x-zBUrhkXF.avif",
+              "type": "Image",
+              "kb": 264.7
+            },
+            {
+              "url": "https://monobank.ua/assets/index-Bl1D9J_5.js",
+              "type": "Script",
+              "kb": 243.3
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-EK8DB3C1CW&cx=c&gtm=4e6c21h1",
+              "type": "Script",
+              "kb": 198.6
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-N2LLSX3",
+              "type": "Script",
+              "kb": 193
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=AW-844425728&l=gads_dataLayer",
+              "type": "Script",
+              "kb": 167.3
+            },
+            {
+              "url": "https://monobank.ua/assets/img/b2c/line6/line6-phone2@3x-Cb8-ISKc.avif",
+              "type": "Image",
+              "kb": 155.7
+            }
+          ]
+        },
+        {
+          "loadMs": 3862,
+          "lcp": 792,
+          "fcp": 296,
+          "cls": 0.078,
+          "tbt": 1297,
+          "lcpTag": "IMG img",
+          "dom": 1543,
+          "requests": 121,
+          "totalKB": 2712,
+          "firstPartyKB": 1626.8,
+          "thirdPartyKB": 1085.2,
+          "thirdPartyRequests": 38,
+          "hosts": 16,
+          "thirdHosts": [
+            "icons.monobank.com.ua",
+            "www.googletagmanager.com",
+            "snap.licdn.com",
+            "googleads.g.doubleclick.net",
+            "www.google.com",
+            "connect.facebook.net",
+            "analytics.tiktok.com",
+            "ad.doubleclick.net",
+            "stats.g.doubleclick.net",
+            "analytics.google.com",
+            "px.ads.linkedin.com",
+            "10256581.fls.doubleclick.net",
+            "www.facebook.com",
+            "analytics-ipv6.tiktokw.us",
+            "adservice.google.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 56.6,
+              "decodedKB": 271.1
+            },
+            "Script": {
+              "n": 50,
+              "kb": 1747.5,
+              "decodedKB": 6120
+            },
+            "Stylesheet": {
+              "n": 17,
+              "kb": 64.3,
+              "decodedKB": 305.1
+            },
+            "Image": {
+              "n": 27,
+              "kb": 727.1,
+              "decodedKB": 711.2
+            },
+            "Font": {
+              "n": 3,
+              "kb": 105.1,
+              "decodedKB": 103.4
+            },
+            "Fetch": {
+              "n": 13,
+              "kb": 4,
+              "decodedKB": 0.7
+            },
+            "Ping": {
+              "n": 6,
+              "kb": 6.6,
+              "decodedKB": 0
+            },
+            "Manifest": {
+              "n": 1,
+              "kb": 0.8,
+              "decodedKB": 0.1
+            },
+            "Preflight": {
+              "n": 1,
+              "kb": 0,
+              "decodedKB": 0
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 36,
+            "kb": 1066.8,
+            "jsKB": 1052.3,
+            "hosts": 14
+          },
+          "top": [
+            {
+              "url": "https://monobank.ua/assets/img/b2c/line6/line6-phone1@3x-zBUrhkXF.avif",
+              "type": "Image",
+              "kb": 264.7
+            },
+            {
+              "url": "https://monobank.ua/assets/index-Bl1D9J_5.js",
+              "type": "Script",
+              "kb": 243.3
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-EK8DB3C1CW&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 198.7
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-N2LLSX3",
+              "type": "Script",
+              "kb": 193
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=AW-844425728&l=gads_dataLayer",
+              "type": "Script",
+              "kb": 167.3
+            },
+            {
+              "url": "https://monobank.ua/assets/img/b2c/line6/line6-phone2@3x-Cb8-ISKc.avif",
+              "type": "Image",
+              "kb": 155.7
+            }
+          ]
+        },
+        {
+          "loadMs": 4168,
+          "lcp": 1108,
+          "fcp": 708,
+          "cls": 0.078,
+          "tbt": 1318,
+          "lcpTag": "IMG img",
+          "dom": 1543,
+          "requests": 122,
+          "totalKB": 2712.1,
+          "firstPartyKB": 1626.8,
+          "thirdPartyKB": 1085.3,
+          "thirdPartyRequests": 39,
+          "hosts": 16,
+          "thirdHosts": [
+            "icons.monobank.com.ua",
+            "www.googletagmanager.com",
+            "snap.licdn.com",
+            "googleads.g.doubleclick.net",
+            "connect.facebook.net",
+            "analytics.tiktok.com",
+            "www.google.com",
+            "ad.doubleclick.net",
+            "px.ads.linkedin.com",
+            "stats.g.doubleclick.net",
+            "analytics.google.com",
+            "10256581.fls.doubleclick.net",
+            "www.facebook.com",
+            "adservice.google.com",
+            "analytics-ipv6.tiktokw.us"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 56.7,
+              "decodedKB": 271.1
+            },
+            "Script": {
+              "n": 50,
+              "kb": 1747.6,
+              "decodedKB": 6120
+            },
+            "Stylesheet": {
+              "n": 17,
+              "kb": 64.3,
+              "decodedKB": 305.1
+            },
+            "Image": {
+              "n": 28,
+              "kb": 726.9,
+              "decodedKB": 711.2
+            },
+            "Font": {
+              "n": 3,
+              "kb": 105.1,
+              "decodedKB": 103.4
+            },
+            "Fetch": {
+              "n": 13,
+              "kb": 4,
+              "decodedKB": 0.7
+            },
+            "Ping": {
+              "n": 6,
+              "kb": 6.7,
+              "decodedKB": 0
+            },
+            "Preflight": {
+              "n": 1,
+              "kb": 0,
+              "decodedKB": 0
+            },
+            "Manifest": {
+              "n": 1,
+              "kb": 0.8,
+              "decodedKB": 0.1
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 37,
+            "kb": 1066.9,
+            "jsKB": 1052.4,
+            "hosts": 14
+          },
+          "top": [
+            {
+              "url": "https://monobank.ua/assets/img/b2c/line6/line6-phone1@3x-zBUrhkXF.avif",
+              "type": "Image",
+              "kb": 264.7
+            },
+            {
+              "url": "https://monobank.ua/assets/index-Bl1D9J_5.js",
+              "type": "Script",
+              "kb": 243.3
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-EK8DB3C1CW&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 198.7
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-N2LLSX3",
+              "type": "Script",
+              "kb": 193
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=AW-844425728&l=gads_dataLayer",
+              "type": "Script",
+              "kb": 167.3
+            },
+            {
+              "url": "https://monobank.ua/assets/img/b2c/line6/line6-phone2@3x-Cb8-ISKc.avif",
+              "type": "Image",
+              "kb": 155.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "monobank",
+      "url": "https://monobank.ua/deposit",
+      "framework": {
+        "vue": "3.5.26",
+        "nuxt": false,
+        "nuxtVer": null,
+        "react": false,
+        "jquery": null,
+        "october": false,
+        "htmlKB": 354.9,
+        "server": "n/a",
+        "poweredBy": null,
+        "cache": "Hit from cloudfront"
+      },
+      "median": {
+        "requests": 103,
+        "totalKB": 2441.7,
+        "firstPartyKB": 1356.8,
+        "thirdPartyKB": 1084.9,
+        "thirdPartyRequests": 38,
+        "hosts": 16,
+        "jsKB": 2099.5,
+        "jsDecodedKB": 7336.1,
+        "fcp": 428,
+        "lcp": 836,
+        "tbt": 1317,
+        "cls": 0.078,
+        "dom": 1471,
+        "loadMs": 3761
+      },
+      "tracker": {
+        "requests": 36,
+        "kb": 1066.5,
+        "jsKB": 1052.2,
+        "hosts": 14
+      },
+      "imagesKB": 111.9,
+      "mediaKB": 0,
+      "top": [
+        {
+          "url": "https://monobank.ua/assets/highlightjs-DH3vAQSe.js",
+          "type": "Script",
+          "kb": 269.6
+        },
+        {
+          "url": "https://monobank.ua/assets/index-Bl1D9J_5.js",
+          "type": "Script",
+          "kb": 243.3
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-EK8DB3C1CW&cx=c&gtm=4e6c21",
+          "type": "Script",
+          "kb": 198.7
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtm.js?id=GTM-N2LLSX3",
+          "type": "Script",
+          "kb": 193
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=AW-844425728&l=gads_dataLayer",
+          "type": "Script",
+          "kb": 167.3
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/destination?id=DC-10256581&cx=c&gtm=4e6c21",
+          "type": "Script",
+          "kb": 147.3
+        }
+      ],
+      "coverage": {
+        "totalKB": 7078.5,
+        "usedKB": 4417,
+        "unusedPct": 38,
+        "byHost": {
+          "monobank.ua": {
+            "totalKB": 3535.3,
+            "unusedPct": 25
+          },
+          "www.googletagmanager.com": {
+            "totalKB": 2170.7,
+            "unusedPct": 50
+          },
+          "snap.licdn.com": {
+            "totalKB": 61.1,
+            "unusedPct": 56
+          },
+          "analytics.tiktok.com": {
+            "totalKB": 640.3,
+            "unusedPct": 53
+          },
+          "googleads.g.doubleclick.net": {
+            "totalKB": 6.4,
+            "unusedPct": 49
+          },
+          "connect.facebook.net": {
+            "totalKB": 664.7,
+            "unusedPct": 46
+          }
+        }
+      },
+      "thirdHosts": [
+        "icons.monobank.com.ua",
+        "www.googletagmanager.com",
+        "snap.licdn.com",
+        "googleads.g.doubleclick.net",
+        "connect.facebook.net",
+        "analytics.tiktok.com",
+        "www.google.com",
+        "ad.doubleclick.net",
+        "px.ads.linkedin.com",
+        "stats.g.doubleclick.net",
+        "analytics.google.com",
+        "10256581.fls.doubleclick.net",
+        "www.facebook.com",
+        "adservice.google.com",
+        "analytics-ipv6.tiktokw.us"
+      ],
+      "types": {
+        "Document": {
+          "n": 3,
+          "kb": 51,
+          "decodedKB": 290
+        },
+        "Script": {
+          "n": 48,
+          "kb": 2099.3,
+          "decodedKB": 7336.1
+        },
+        "Stylesheet": {
+          "n": 17,
+          "kb": 66.1,
+          "decodedKB": 325.4
+        },
+        "Image": {
+          "n": 13,
+          "kb": 111.9,
+          "decodedKB": 103.9
+        },
+        "Font": {
+          "n": 3,
+          "kb": 105.1,
+          "decodedKB": 103.4
+        },
+        "Fetch": {
+          "n": 11,
+          "kb": 1,
+          "decodedKB": 0.1
+        },
+        "Ping": {
+          "n": 6,
+          "kb": 6.7,
+          "decodedKB": 0
+        },
+        "Preflight": {
+          "n": 1,
+          "kb": 0,
+          "decodedKB": 0
+        },
+        "Manifest": {
+          "n": 1,
+          "kb": 0.8,
+          "decodedKB": 0.1
+        }
+      },
+      "runs": [
+        {
+          "loadMs": 4646,
+          "lcp": 896,
+          "fcp": 412,
+          "cls": 0.078,
+          "tbt": 2487,
+          "lcpTag": "IMG img",
+          "dom": 1471,
+          "requests": 103,
+          "totalKB": 2441.9,
+          "firstPartyKB": 1356.8,
+          "thirdPartyKB": 1085.1,
+          "thirdPartyRequests": 38,
+          "hosts": 16,
+          "thirdHosts": [
+            "icons.monobank.com.ua",
+            "www.googletagmanager.com",
+            "snap.licdn.com",
+            "googleads.g.doubleclick.net",
+            "connect.facebook.net",
+            "analytics.tiktok.com",
+            "www.google.com",
+            "ad.doubleclick.net",
+            "px.ads.linkedin.com",
+            "stats.g.doubleclick.net",
+            "analytics.google.com",
+            "10256581.fls.doubleclick.net",
+            "www.facebook.com",
+            "adservice.google.com",
+            "analytics-ipv6.tiktokw.us"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 51,
+              "decodedKB": 290
+            },
+            "Script": {
+              "n": 48,
+              "kb": 2099.3,
+              "decodedKB": 7336.1
+            },
+            "Stylesheet": {
+              "n": 17,
+              "kb": 66.1,
+              "decodedKB": 325.4
+            },
+            "Image": {
+              "n": 13,
+              "kb": 111.9,
+              "decodedKB": 103.9
+            },
+            "Font": {
+              "n": 3,
+              "kb": 105.1,
+              "decodedKB": 103.4
+            },
+            "Fetch": {
+              "n": 11,
+              "kb": 1,
+              "decodedKB": 0.1
+            },
+            "Ping": {
+              "n": 6,
+              "kb": 6.7,
+              "decodedKB": 0
+            },
+            "Preflight": {
+              "n": 1,
+              "kb": 0,
+              "decodedKB": 0
+            },
+            "Manifest": {
+              "n": 1,
+              "kb": 0.8,
+              "decodedKB": 0.1
+            }
+          },
+          "cov": {
+            "totalKB": 7078.5,
+            "usedKB": 4417,
+            "unusedPct": 38,
+            "byHost": {
+              "monobank.ua": {
+                "totalKB": 3535.3,
+                "unusedPct": 25
+              },
+              "www.googletagmanager.com": {
+                "totalKB": 2170.7,
+                "unusedPct": 50
+              },
+              "snap.licdn.com": {
+                "totalKB": 61.1,
+                "unusedPct": 56
+              },
+              "analytics.tiktok.com": {
+                "totalKB": 640.3,
+                "unusedPct": 53
+              },
+              "googleads.g.doubleclick.net": {
+                "totalKB": 6.4,
+                "unusedPct": 49
+              },
+              "connect.facebook.net": {
+                "totalKB": 664.7,
+                "unusedPct": 46
+              }
+            }
+          },
+          "tracker": {
+            "requests": 36,
+            "kb": 1066.6,
+            "jsKB": 1052,
+            "hosts": 14
+          },
+          "top": [
+            {
+              "url": "https://monobank.ua/assets/highlightjs-DH3vAQSe.js",
+              "type": "Script",
+              "kb": 269.6
+            },
+            {
+              "url": "https://monobank.ua/assets/index-Bl1D9J_5.js",
+              "type": "Script",
+              "kb": 243.3
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-EK8DB3C1CW&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 198.7
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-N2LLSX3",
+              "type": "Script",
+              "kb": 193
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=AW-844425728&l=gads_dataLayer",
+              "type": "Script",
+              "kb": 167.3
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/destination?id=DC-10256581&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 147.3
+            }
+          ]
+        },
+        {
+          "loadMs": 4108,
+          "lcp": 748,
+          "fcp": 428,
+          "cls": 0.078,
+          "tbt": 1358,
+          "lcpTag": "IMG img",
+          "dom": 1471,
+          "requests": 103,
+          "totalKB": 2441.6,
+          "firstPartyKB": 1356.8,
+          "thirdPartyKB": 1084.8,
+          "thirdPartyRequests": 38,
+          "hosts": 16,
+          "thirdHosts": [
+            "icons.monobank.com.ua",
+            "www.googletagmanager.com",
+            "snap.licdn.com",
+            "googleads.g.doubleclick.net",
+            "connect.facebook.net",
+            "analytics.tiktok.com",
+            "www.google.com",
+            "ad.doubleclick.net",
+            "stats.g.doubleclick.net",
+            "analytics.google.com",
+            "px.ads.linkedin.com",
+            "10256581.fls.doubleclick.net",
+            "adservice.google.com",
+            "www.facebook.com",
+            "analytics-ipv6.tiktokw.us"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 50.9,
+              "decodedKB": 289.9
+            },
+            "Script": {
+              "n": 48,
+              "kb": 2099.5,
+              "decodedKB": 7336.1
+            },
+            "Stylesheet": {
+              "n": 17,
+              "kb": 66.1,
+              "decodedKB": 325.4
+            },
+            "Image": {
+              "n": 13,
+              "kb": 111.9,
+              "decodedKB": 103.9
+            },
+            "Font": {
+              "n": 3,
+              "kb": 105.1,
+              "decodedKB": 103.4
+            },
+            "Fetch": {
+              "n": 11,
+              "kb": 1,
+              "decodedKB": 0.1
+            },
+            "Ping": {
+              "n": 6,
+              "kb": 6.3,
+              "decodedKB": 0
+            },
+            "Preflight": {
+              "n": 1,
+              "kb": 0,
+              "decodedKB": 0
+            },
+            "Manifest": {
+              "n": 1,
+              "kb": 0.8,
+              "decodedKB": 0.1
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 36,
+            "kb": 1066.4,
+            "jsKB": 1052.2,
+            "hosts": 14
+          },
+          "top": [
+            {
+              "url": "https://monobank.ua/assets/highlightjs-DH3vAQSe.js",
+              "type": "Script",
+              "kb": 269.6
+            },
+            {
+              "url": "https://monobank.ua/assets/index-Bl1D9J_5.js",
+              "type": "Script",
+              "kb": 243.3
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-EK8DB3C1CW&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 198.7
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-N2LLSX3",
+              "type": "Script",
+              "kb": 193
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=AW-844425728&l=gads_dataLayer",
+              "type": "Script",
+              "kb": 167.3
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/destination?id=DC-10256581&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 147.3
+            }
+          ]
+        },
+        {
+          "loadMs": 3135,
+          "lcp": 836,
+          "fcp": 500,
+          "cls": 0.078,
+          "tbt": 1128,
+          "lcpTag": "IMG img",
+          "dom": 1471,
+          "requests": 103,
+          "totalKB": 2442.8,
+          "firstPartyKB": 1357.7,
+          "thirdPartyKB": 1085.1,
+          "thirdPartyRequests": 38,
+          "hosts": 16,
+          "thirdHosts": [
+            "icons.monobank.com.ua",
+            "www.googletagmanager.com",
+            "snap.licdn.com",
+            "googleads.g.doubleclick.net",
+            "connect.facebook.net",
+            "analytics.tiktok.com",
+            "www.google.com",
+            "ad.doubleclick.net",
+            "stats.g.doubleclick.net",
+            "analytics.google.com",
+            "px.ads.linkedin.com",
+            "10256581.fls.doubleclick.net",
+            "www.facebook.com",
+            "analytics-ipv6.tiktokw.us",
+            "adservice.google.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 50.9,
+              "decodedKB": 289.9
+            },
+            "Script": {
+              "n": 48,
+              "kb": 2099.3,
+              "decodedKB": 7336.1
+            },
+            "Stylesheet": {
+              "n": 17,
+              "kb": 66.1,
+              "decodedKB": 325.4
+            },
+            "Image": {
+              "n": 13,
+              "kb": 111.5,
+              "decodedKB": 103.9
+            },
+            "Font": {
+              "n": 3,
+              "kb": 105.1,
+              "decodedKB": 103.4
+            },
+            "Fetch": {
+              "n": 11,
+              "kb": 1.9,
+              "decodedKB": 0.2
+            },
+            "Ping": {
+              "n": 6,
+              "kb": 7.1,
+              "decodedKB": 0
+            },
+            "Preflight": {
+              "n": 1,
+              "kb": 0,
+              "decodedKB": 0
+            },
+            "Manifest": {
+              "n": 1,
+              "kb": 0.8,
+              "decodedKB": 0.1
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 36,
+            "kb": 1066.7,
+            "jsKB": 1052,
+            "hosts": 14
+          },
+          "top": [
+            {
+              "url": "https://monobank.ua/assets/highlightjs-DH3vAQSe.js",
+              "type": "Script",
+              "kb": 269.6
+            },
+            {
+              "url": "https://monobank.ua/assets/index-Bl1D9J_5.js",
+              "type": "Script",
+              "kb": 243.3
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-EK8DB3C1CW&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 198.7
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-N2LLSX3",
+              "type": "Script",
+              "kb": 193
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=AW-844425728&l=gads_dataLayer",
+              "type": "Script",
+              "kb": 167.3
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/destination?id=DC-10256581&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 147.3
+            }
+          ]
+        },
+        {
+          "loadMs": 2858,
+          "lcp": 788,
+          "fcp": 448,
+          "cls": 0.078,
+          "tbt": 1317,
+          "lcpTag": "IMG img",
+          "dom": 1471,
+          "requests": 103,
+          "totalKB": 2441.7,
+          "firstPartyKB": 1356.8,
+          "thirdPartyKB": 1084.9,
+          "thirdPartyRequests": 38,
+          "hosts": 16,
+          "thirdHosts": [
+            "icons.monobank.com.ua",
+            "www.googletagmanager.com",
+            "snap.licdn.com",
+            "googleads.g.doubleclick.net",
+            "www.google.com",
+            "connect.facebook.net",
+            "analytics.tiktok.com",
+            "ad.doubleclick.net",
+            "stats.g.doubleclick.net",
+            "analytics.google.com",
+            "px.ads.linkedin.com",
+            "10256581.fls.doubleclick.net",
+            "www.facebook.com",
+            "analytics-ipv6.tiktokw.us",
+            "adservice.google.com"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 50.9,
+              "decodedKB": 289.9
+            },
+            "Script": {
+              "n": 48,
+              "kb": 2099.6,
+              "decodedKB": 7336.7
+            },
+            "Stylesheet": {
+              "n": 17,
+              "kb": 66.1,
+              "decodedKB": 325.4
+            },
+            "Image": {
+              "n": 13,
+              "kb": 111.9,
+              "decodedKB": 103.9
+            },
+            "Font": {
+              "n": 3,
+              "kb": 105.1,
+              "decodedKB": 103.4
+            },
+            "Fetch": {
+              "n": 11,
+              "kb": 1,
+              "decodedKB": 0.1
+            },
+            "Ping": {
+              "n": 6,
+              "kb": 6.3,
+              "decodedKB": 0
+            },
+            "Preflight": {
+              "n": 1,
+              "kb": 0,
+              "decodedKB": 0
+            },
+            "Manifest": {
+              "n": 1,
+              "kb": 0.8,
+              "decodedKB": 0.1
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 36,
+            "kb": 1066.5,
+            "jsKB": 1052.3,
+            "hosts": 14
+          },
+          "top": [
+            {
+              "url": "https://monobank.ua/assets/highlightjs-DH3vAQSe.js",
+              "type": "Script",
+              "kb": 269.6
+            },
+            {
+              "url": "https://monobank.ua/assets/index-Bl1D9J_5.js",
+              "type": "Script",
+              "kb": 243.3
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-EK8DB3C1CW&cx=c&gtm=4e6c30h2",
+              "type": "Script",
+              "kb": 198.7
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-N2LLSX3",
+              "type": "Script",
+              "kb": 193.1
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=AW-844425728&l=gads_dataLayer",
+              "type": "Script",
+              "kb": 167.3
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/destination?id=DC-10256581&cx=c&gtm=4e6c30h2",
+              "type": "Script",
+              "kb": 147.4
+            }
+          ]
+        },
+        {
+          "loadMs": 3761,
+          "lcp": 848,
+          "fcp": 408,
+          "cls": 0.078,
+          "tbt": 1072,
+          "lcpTag": "IMG img",
+          "dom": 1471,
+          "requests": 103,
+          "totalKB": 2441.1,
+          "firstPartyKB": 1356.8,
+          "thirdPartyKB": 1084.3,
+          "thirdPartyRequests": 38,
+          "hosts": 16,
+          "thirdHosts": [
+            "icons.monobank.com.ua",
+            "www.googletagmanager.com",
+            "snap.licdn.com",
+            "googleads.g.doubleclick.net",
+            "connect.facebook.net",
+            "analytics.tiktok.com",
+            "www.google.com",
+            "ad.doubleclick.net",
+            "px.ads.linkedin.com",
+            "stats.g.doubleclick.net",
+            "analytics.google.com",
+            "www.facebook.com",
+            "10256581.fls.doubleclick.net",
+            "adservice.google.com",
+            "analytics-ipv6.tiktokw.us"
+          ],
+          "types": {
+            "Document": {
+              "n": 3,
+              "kb": 50.9,
+              "decodedKB": 289.9
+            },
+            "Script": {
+              "n": 48,
+              "kb": 2099.5,
+              "decodedKB": 7336.1
+            },
+            "Stylesheet": {
+              "n": 17,
+              "kb": 66.1,
+              "decodedKB": 325.4
+            },
+            "Image": {
+              "n": 13,
+              "kb": 111.5,
+              "decodedKB": 103.9
+            },
+            "Font": {
+              "n": 3,
+              "kb": 105.1,
+              "decodedKB": 103.4
+            },
+            "Fetch": {
+              "n": 11,
+              "kb": 1,
+              "decodedKB": 0.1
+            },
+            "Ping": {
+              "n": 6,
+              "kb": 6.2,
+              "decodedKB": 0
+            },
+            "Preflight": {
+              "n": 1,
+              "kb": 0,
+              "decodedKB": 0
+            },
+            "Manifest": {
+              "n": 1,
+              "kb": 0.8,
+              "decodedKB": 0.1
+            }
+          },
+          "cov": null,
+          "tracker": {
+            "requests": 36,
+            "kb": 1065.9,
+            "jsKB": 1052.2,
+            "hosts": 14
+          },
+          "top": [
+            {
+              "url": "https://monobank.ua/assets/highlightjs-DH3vAQSe.js",
+              "type": "Script",
+              "kb": 269.6
+            },
+            {
+              "url": "https://monobank.ua/assets/index-Bl1D9J_5.js",
+              "type": "Script",
+              "kb": 243.3
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-EK8DB3C1CW&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 198.7
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-N2LLSX3",
+              "type": "Script",
+              "kb": 193
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=AW-844425728&l=gads_dataLayer",
+              "type": "Script",
+              "kb": 167.3
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/destination?id=DC-10256581&cx=c&gtm=4e6c21",
+              "type": "Script",
+              "kb": 147.3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

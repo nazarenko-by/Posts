@@ -1,0 +1,7 @@
+{
+  "name": "ua-sites-weight",
+  "private": true,
+  "type": "module",
+  "scripts": { "bench": "node scripts/bench.mjs" },
+  "devDependencies": { "playwright": "^1.63.0" }
+}
