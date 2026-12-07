@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-07",
+  "n": 10000,
+  "runs": 5,
+  "cookieRuns": 3,
+  "cpus": 2,
+  "playwright": "1.63.0",
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36",
+      "cases": {
+        "localStorage": {
+          "writeMs": 50.4,
+          "syncMs": 50.4,
+          "readMs": 9.4,
+          "stored": 10000,
+          "allWrite": [
+            51.8,
+            47.4,
+            60.7,
+            48.8,
+            50.4
+          ]
+        },
+        "idbEach": {
+          "writeMs": 2717.9,
+          "syncMs": 463.2,
+          "readMs": 38.6,
+          "stored": 10000,
+          "allWrite": [
+            2710.8,
+            3166.8,
+            2957.4,
+            2468.4,
+            2717.9
+          ]
+        },
+        "idbBatch": {
+          "writeMs": 494.1,
+          "syncMs": 115.2,
+          "readMs": 41.7,
+          "stored": 10000,
+          "allWrite": [
+            523.4,
+            494.1,
+            476.1,
+            522.9,
+            457.5
+          ]
+        }
+      },
+      "cookies": {
+        "250": {
+          "writeMs": 2.2,
+          "firstReadMs": 6.5,
+          "totalMs": 12.2,
+          "stored": 157
+        },
+        "500": {
+          "writeMs": 1.9,
+          "firstReadMs": 23.9,
+          "totalMs": 27,
+          "stored": 159
+        },
+        "1000": {
+          "writeMs": 3.6,
+          "firstReadMs": 46.5,
+          "totalMs": 50.7,
+          "stored": 163
+        },
+        "2000": {
+          "writeMs": 6.6,
+          "firstReadMs": 118.6,
+          "totalMs": 125.2,
+          "stored": 171
+        },
+        "4000": {
+          "writeMs": 16.3,
+          "firstReadMs": 210.9,
+          "totalMs": 227.2,
+          "stored": 156
+        }
+      }
+    },
+    "firefox": {
+      "version": "155.0",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:155.0) Gecko/20100101 Firefox/155.0",
+      "cases": {
+        "localStorage": {
+          "writeMs": 47,
+          "syncMs": 47,
+          "readMs": 3,
+          "stored": 10000,
+          "allWrite": [
+            36,
+            59,
+            55,
+            34,
+            47
+          ]
+        },
+        "idbEach": {
+          "writeMs": 3236,
+          "syncMs": 355,
+          "readMs": 43,
+          "stored": 10000,
+          "allWrite": [
+            3236,
+            3350,
+            3443,
+            3138,
+            3051
+          ]
+        },
+        "idbBatch": {
+          "writeMs": 440,
+          "syncMs": 120,
+          "readMs": 42,
+          "stored": 10000,
+          "allWrite": [
+            428,
+            440,
+            376,
+            493,
+            643
+          ]
+        }
+      },
+      "cookies": {
+        "250": {
+          "writeMs": 5,
+          "firstReadMs": 0,
+          "totalMs": 5,
+          "stored": 250
+        },
+        "500": {
+          "writeMs": 12,
+          "firstReadMs": 0,
+          "totalMs": 12,
+          "stored": 500
+        },
+        "1000": {
+          "writeMs": 30,
+          "firstReadMs": 1,
+          "totalMs": 31,
+          "stored": 1000
+        },
+        "2000": {
+          "writeMs": 71,
+          "firstReadMs": 1,
+          "totalMs": 71,
+          "stored": 2000
+        },
+        "4000": {
+          "writeMs": 221,
+          "firstReadMs": 2,
+          "totalMs": 223,
+          "stored": 4000
+        }
+      }
+    },
+    "webkit": {
+      "version": "26.6",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Safari/605.1.15",
+      "cases": {
+        "localStorage": {
+          "writeMs": 24,
+          "syncMs": 24,
+          "readMs": 4,
+          "stored": 10000,
+          "allWrite": [
+            27,
+            24,
+            23,
+            39,
+            19
+          ]
+        },
+        "idbEach": {
+          "writeMs": 6412,
+          "syncMs": 247,
+          "readMs": 43,
+          "stored": 10000,
+          "allWrite": [
+            6352,
+            7269,
+            6559,
+            6113,
+            6412
+          ]
+        },
+        "idbBatch": {
+          "writeMs": 582,
+          "syncMs": 19,
+          "readMs": 42,
+          "stored": 10000,
+          "allWrite": [
+            581,
+            613,
+            587,
+            572,
+            582
+          ]
+        }
+      },
+      "cookies": {
+        "250": {
+          "writeMs": 0,
+          "firstReadMs": 25,
+          "totalMs": 26,
+          "stored": 250
+        },
+        "500": {
+          "writeMs": 2,
+          "firstReadMs": 101,
+          "totalMs": 105,
+          "stored": 500
+        },
+        "1000": {
+          "writeMs": 6,
+          "firstReadMs": 689,
+          "totalMs": 696,
+          "stored": 1000
+        },
+        "2000": {
+          "writeMs": 5,
+          "firstReadMs": 6935,
+          "totalMs": 6941,
+          "stored": 2000
+        },
+        "4000": {
+          "writeMs": 13,
+          "firstReadMs": 62832,
+          "totalMs": 62853,
+          "stored": 4000
+        }
+      }
+    }
+  }
+}

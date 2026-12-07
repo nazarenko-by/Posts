@@ -1,0 +1,11 @@
+{
+  "name": "storage-browsers",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "browsers": "playwright install chromium firefox webkit",
+    "bench": "node scripts/bench.mjs",
+    "persist": "node scripts/persist.mjs"
+  },
+  "devDependencies": { "playwright": "^1.63.0" }
+}
