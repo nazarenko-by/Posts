@@ -151,6 +151,7 @@ npm run dev
 
 | Папка | Опис |
 |-------|------|
+| [NodeBunDeno](NodeBunDeno) | Той самий API магазину на Node, Bun і Deno: запити, старт, пам'ять |
 | [NodeFrameworks](NodeFrameworks) | Express, Fastify, Hono: запитів на секунду |
 | [PrismaVsDrizzle](PrismaVsDrizzle) | Prisma 6, Prisma 7 і Drizzle на SQLite-базі NBY Shop |
 

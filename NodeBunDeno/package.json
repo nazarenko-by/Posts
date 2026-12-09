@@ -1,0 +1,17 @@
+{
+  "name": "node-bun-deno",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bench": "node scripts/bench.mjs 5 5"
+  },
+  "dependencies": {
+    "@hono/node-server": "2.1.11",
+    "hono": "4.13.24"
+  },
+  "devDependencies": {
+    "autocannon": "9.0.0",
+    "bun": "1.4.5",
+    "deno": "2.9.6"
+  }
+}
