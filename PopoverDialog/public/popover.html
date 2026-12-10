@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="uk">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>popover без JS</title>
+<link rel="stylesheet" href="style.css">
+<!-- popover - НЕмодальний шар: добре для меню й підказок, але фон лишається доступним. -->
+<main>
+  <h1>Кошик</h1>
+  <button id="bg">Кнопка на фоні</button>
+  <button id="trigger" popovertarget="checkout">Оформити замовлення</button>
+</main>
+
+<div id="checkout" popover role="dialog" aria-labelledby="checkout-title" class="content">
+  <h2 id="checkout-title">Оформлення</h2>
+  <label>Ім'я <input name="name" autocomplete="name"></label>
+  <label>Телефон <input name="phone" type="tel" autocomplete="tel"></label>
+  <div class="actions">
+    <button popovertarget="checkout" popovertargetaction="hide">Скасувати</button>
+  </div>
+</div>

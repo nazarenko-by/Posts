@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-10",
+  "playwright": "1.63.0",
+  "browsers": {
+    "chromium": {
+      "version": "158.0.8127.107",
+      "pages": {
+        "native.html": {
+          "opens": true,
+          "focusMovesIn": true,
+          "focusNeverReachesPage": true,
+          "focusCyclesOnlyInside": false,
+          "backgroundNotClickable": true,
+          "closesOnBackdropClick": true,
+          "scrollLocked": true,
+          "ariaRoleDialog": true,
+          "ariaSnapshot": "- dialog \"Оформлення\":",
+          "escCloses": true,
+          "focusReturns": true,
+          "errors": []
+        },
+        "popover.html": {
+          "opens": true,
+          "focusMovesIn": false,
+          "focusNeverReachesPage": false,
+          "focusCyclesOnlyInside": false,
+          "backgroundNotClickable": false,
+          "closesOnBackdropClick": true,
+          "scrollLocked": false,
+          "ariaRoleDialog": true,
+          "ariaSnapshot": "- dialog \"Оформлення\":",
+          "escCloses": true,
+          "focusReturns": true,
+          "errors": []
+        },
+        "radix.html": {
+          "opens": true,
+          "focusMovesIn": true,
+          "focusNeverReachesPage": true,
+          "focusCyclesOnlyInside": true,
+          "backgroundNotClickable": true,
+          "closesOnBackdropClick": true,
+          "scrollLocked": true,
+          "ariaRoleDialog": true,
+          "ariaSnapshot": "- dialog \"Оформлення\":",
+          "escCloses": true,
+          "focusReturns": true,
+          "errors": []
+        }
+      }
+    },
+    "firefox": {
+      "version": "155.0",
+      "pages": {
+        "native.html": {
+          "opens": true,
+          "focusMovesIn": true,
+          "focusNeverReachesPage": true,
+          "focusCyclesOnlyInside": true,
+          "backgroundNotClickable": true,
+          "closesOnBackdropClick": true,
+          "scrollLocked": true,
+          "ariaRoleDialog": true,
+          "ariaSnapshot": "- dialog \"Оформлення\":",
+          "escCloses": true,
+          "focusReturns": true,
+          "errors": []
+        },
+        "popover.html": {
+          "opens": true,
+          "focusMovesIn": false,
+          "focusNeverReachesPage": true,
+          "focusCyclesOnlyInside": true,
+          "backgroundNotClickable": false,
+          "closesOnBackdropClick": true,
+          "scrollLocked": false,
+          "ariaRoleDialog": true,
+          "ariaSnapshot": "- dialog \"Оформлення\":",
+          "escCloses": true,
+          "focusReturns": true,
+          "errors": []
+        },
+        "radix.html": {
+          "opens": true,
+          "focusMovesIn": true,
+          "focusNeverReachesPage": true,
+          "focusCyclesOnlyInside": true,
+          "backgroundNotClickable": true,
+          "closesOnBackdropClick": true,
+          "scrollLocked": true,
+          "ariaRoleDialog": true,
+          "ariaSnapshot": "- dialog \"Оформлення\":",
+          "escCloses": true,
+          "focusReturns": true,
+          "errors": []
+        }
+      }
+    },
+    "webkit": {
+      "version": "26.6",
+      "pages": {
+        "native.html": {
+          "opens": true,
+          "focusMovesIn": true,
+          "focusNeverReachesPage": true,
+          "focusCyclesOnlyInside": false,
+          "backgroundNotClickable": true,
+          "closesOnBackdropClick": true,
+          "scrollLocked": true,
+          "ariaRoleDialog": true,
+          "ariaSnapshot": "- dialog \"Оформлення\":",
+          "escCloses": true,
+          "focusReturns": true,
+          "errors": []
+        },
+        "popover.html": {
+          "opens": true,
+          "focusMovesIn": false,
+          "focusNeverReachesPage": false,
+          "focusCyclesOnlyInside": false,
+          "backgroundNotClickable": false,
+          "closesOnBackdropClick": true,
+          "scrollLocked": false,
+          "ariaRoleDialog": true,
+          "ariaSnapshot": "- dialog \"Оформлення\":",
+          "escCloses": true,
+          "focusReturns": true,
+          "errors": []
+        },
+        "radix.html": {
+          "opens": true,
+          "focusMovesIn": true,
+          "focusNeverReachesPage": true,
+          "focusCyclesOnlyInside": true,
+          "backgroundNotClickable": true,
+          "closesOnBackdropClick": true,
+          "scrollLocked": true,
+          "ariaRoleDialog": true,
+          "ariaSnapshot": "- dialog \"Оформлення\":",
+          "escCloses": true,
+          "focusReturns": true,
+          "errors": []
+        }
+      }
+    }
+  }
+}

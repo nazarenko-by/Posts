@@ -1,0 +1,12 @@
+body { font: 18px/1.5 system-ui, sans-serif; margin: 0; padding: 24px; background: #0f1729; color: #e8ecfb; min-height: 200vh; }
+button { font: inherit; padding: 10px 16px; border-radius: 10px; border: 0; background: #7aa2f7; color: #0b0f17; cursor: pointer; }
+#bg { background: #2a2c4a; color: #e8ecfb; margin-right: 8px; }
+dialog, .content { width: min(420px, 90vw); border: 0; border-radius: 16px; padding: 24px; background: #16213e; color: #e8ecfb; }
+dialog::backdrop, .overlay { background: rgb(0 0 0 / 0.6); }
+.overlay { position: fixed; inset: 0; }
+.content { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); }
+label { display: grid; gap: 4px; margin: 12px 0; }
+input { font: inherit; padding: 8px; border-radius: 8px; border: 1px solid #2a2c4a; background: #0f1729; color: inherit; }
+.actions { display: flex; gap: 8px; justify-content: end; margin-top: 16px; }
+/* блокування прокрутки фону, як у Radix - одним рядком CSS */
+html:has(dialog[open]:modal) { overflow: hidden; }

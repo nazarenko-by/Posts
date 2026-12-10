@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="uk">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dialog без JS</title>
+<link rel="stylesheet" href="style.css">
+<!-- Жодного рядка JavaScript: відкриття і закриття - через invoker commands (commandfor / command). -->
+<main>
+  <h1>Кошик</h1>
+  <button id="bg">Кнопка на фоні</button>
+  <button id="trigger" commandfor="checkout" command="show-modal">Оформити замовлення</button>
+</main>
+
+<dialog id="checkout" closedby="any" aria-labelledby="checkout-title">
+  <form method="dialog">
+    <h2 id="checkout-title">Оформлення</h2>
+    <label>Ім'я <input name="name" autocomplete="name"></label>
+    <label>Телефон <input name="phone" type="tel" autocomplete="tel"></label>
+    <div class="actions">
+      <button type="button" commandfor="checkout" command="close">Скасувати</button>
+      <button value="ok">Підтвердити</button>
+    </div>
+  </form>
+</dialog>

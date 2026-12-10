@@ -67,7 +67,7 @@ npm run dev
 | [RequestAnimationFrame](RequestAnimationFrame) | `requestAnimationFrame` |
 | [Shaders](Shaders) | Hero-секція з живим WebGPU-фоном |
 
-## CSS
+## HTML і CSS
 
 | Папка | Опис |
 |-------|------|
@@ -78,6 +78,7 @@ npm run dev
 | [CssWeight](CssWeight) | Скільки CSS (і JS) їде в браузер, якщо зверстати **ту саму сторінку** в Tailwind v4, CSS Modules і vanilla-extract? |
 | [FlexboxVsGrid](FlexboxVsGrid) | Flexbox vs Grid |
 | [FluidType](FluidType) | Один заголовок трьома способами: **`40px`**, **`2.5rem`** і **`clamp()`**. |
+| [PopoverDialog](PopoverDialog) | Модалка без JS: `<dialog>` і `popover` проти Radix Dialog — вага й доступність |
 
 ## Швидкість сторінки
 
