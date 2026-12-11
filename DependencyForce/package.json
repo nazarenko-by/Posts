@@ -1,0 +1,18 @@
+{
+  "name": "dependency-force",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "graph": "node scripts/graph.mjs ../package-lock.json darwin arm64 && mv graph.json src/graph.json"
+  },
+  "dependencies": {
+    "d3": "^7.9.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}

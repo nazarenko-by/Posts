@@ -21,6 +21,7 @@ npm run dev
 | [Beeswarm](Beeswarm) | Beeswarm на D3 |
 | [BumpChart](BumpChart) | Bump chart на D3 |
 | [BundleMap](BundleMap) | Що насправді вантажить браузер на кожній сторінці мого NBY Shop |
+| [DependencyForce](DependencyForce) | Force graph: 472 пакети NBY Shop з package-lock.json — хто що тягне |
 | [GaugeKpi](GaugeKpi) | напівкруглий **gauge** (спідометр зі стрілкою, зонами й міткою цілі) і **donut** (з чого складається ціле) на D3 |
 | [HeatmapCalendar](HeatmapCalendar) | Heatmap Calendar на D3 |
 | [ImportChord](ImportChord) | хто кого імпортує в NBY Shop |

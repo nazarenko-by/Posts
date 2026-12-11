@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DependencyForce — хто що тягне в node_modules</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <header>
+    <h1>DependencyForce</h1>
+    <p id="summary"></p>
+    <div class="controls">
+      <label><input type="radio" name="mode" value="all" checked> усі</label>
+      <label><input type="radio" name="mode" value="prod"> лише продакшн</label>
+      <label><input type="radio" name="mode" value="shims"> поліфіли</label>
+    </div>
+  </header>
+  <main>
+    <svg id="chart" role="img" aria-label="Граф залежностей NBY Shop"></svg>
+    <aside id="legend"></aside>
+  </main>
+  <div id="tip" hidden></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
