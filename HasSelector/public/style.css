@@ -1,0 +1,26 @@
+:root { color-scheme: dark; }
+body { margin: 0; font: 18px/1.5 system-ui, sans-serif; background: #0f1729; color: #e8ecfb; }
+.checkout { display: grid; gap: 12px; width: min(420px, 92vw); margin: 24px auto; padding: 24px; border-radius: 16px; background: #16213e; counter-reset: errors; }
+h1 { margin: 0 0 4px; font-size: 24px; }
+.field { display: grid; gap: 4px; }
+input:not([type=checkbox]) { font: inherit; padding: 8px 10px; border-radius: 8px; border: 2px solid #2a2c4a; background: #0f1729; color: inherit; }
+.check { display: flex; gap: 8px; align-items: center; }
+button { font: inherit; padding: 10px 16px; border-radius: 10px; border: 0; background: #7aa2f7; color: #0b0f17; font-weight: 700; }
+
+/* 1. Помилка поля - лише після того, як людина з ним попрацювала (:user-invalid), а не одразу при завантаженні */
+.error { display: none; color: #f7768e; font-size: 15px; }
+input:user-invalid { border-color: #f7768e; counter-increment: errors; }
+.field:has(input:user-invalid) .error { display: block; }
+input[required]:user-valid { border-color: #9ece6a; }
+
+/* 2. Поле адреси з'являється, лише коли обрано кур'єра (зробити його required так не вийде - для цього вже потрібен JS) */
+.address { display: none; }
+.checkout:has(#courier:checked) .address { display: grid; }
+
+/* 3. Підсумок: скільки полів з помилками - CSS-лічильник, без JS */
+.summary { display: none; margin: 0; color: #f7768e; font-weight: 700; }
+.checkout:has(:user-invalid) .summary { display: block; }
+.summary::after { content: counter(errors); }
+
+/* 4. Кнопка «недоступна» на вигляд, поки форма невалідна (сама перевірка - у браузера при відправці) */
+.checkout:has(:invalid) button { opacity: 0.5; }

@@ -1,0 +1,18 @@
+{
+  "name": "has-selector",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve public",
+    "size": "sh scripts/size.sh",
+    "browsers": "playwright install chromium firefox webkit",
+    "check": "node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "^1.63.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-hook-form": "7.93.0"
+  }
+}

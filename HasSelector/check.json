@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-14",
+  "browsers": {
+    "chromium": {
+      "version": "158.0.8127.107",
+      "noErrorsOnLoad": true,
+      "buttonDimmedWhileInvalid": true,
+      "errorAfterBlur": true,
+      "summaryShown": true,
+      "nameNotFlaggedBeforeTouch": true,
+      "addressHidden": true,
+      "addressShownOnCheck": true,
+      "errorGoneWhenFixed": true,
+      "summaryGoneWhenFixed": true,
+      "submitFlagsAll": true,
+      "submitBlocked": true,
+      "errors": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "noErrorsOnLoad": true,
+      "buttonDimmedWhileInvalid": true,
+      "errorAfterBlur": true,
+      "summaryShown": true,
+      "nameNotFlaggedBeforeTouch": true,
+      "addressHidden": true,
+      "addressShownOnCheck": true,
+      "errorGoneWhenFixed": true,
+      "summaryGoneWhenFixed": true,
+      "submitFlagsAll": true,
+      "submitBlocked": true,
+      "errors": []
+    },
+    "webkit": {
+      "version": "26.6",
+      "noErrorsOnLoad": true,
+      "buttonDimmedWhileInvalid": true,
+      "errorAfterBlur": true,
+      "summaryShown": true,
+      "nameNotFlaggedBeforeTouch": true,
+      "addressHidden": true,
+      "addressShownOnCheck": true,
+      "errorGoneWhenFixed": true,
+      "summaryGoneWhenFixed": true,
+      "submitFlagsAll": true,
+      "submitBlocked": true,
+      "errors": []
+    }
+  }
+}

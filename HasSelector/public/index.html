@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="uk">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Форма на :has() без JS-стану</title>
+<link rel="stylesheet" href="style.css">
+<!-- Жодного рядка JavaScript: помилки, лічильник, умовне поле й стан кнопки - на :has(), :user-invalid і CSS-лічильниках. -->
+<form class="checkout" action="#">
+  <h1>Оформлення</h1>
+
+  <label class="field">Ім'я
+    <input id="name" name="name" required minlength="2" autocomplete="name">
+    <span class="error">Мінімум 2 символи</span>
+  </label>
+
+  <label class="field">Email
+    <input id="email" name="email" type="email" required autocomplete="email">
+    <span class="error">Перевір email</span>
+  </label>
+
+  <label class="field">Телефон
+    <input id="phone" name="phone" type="tel" required pattern="\+380\d{9}" placeholder="+380XXXXXXXXX" autocomplete="tel">
+    <span class="error">Формат +380XXXXXXXXX</span>
+  </label>
+
+  <label class="check"><input id="courier" type="checkbox" name="courier"> Кур'єром за адресою</label>
+  <label class="field address">Адреса
+    <input id="address" name="address" autocomplete="street-address">
+  </label>
+
+  <p class="summary" role="status">Виправ полів: </p>
+  <button>Підтвердити</button>
+</form>
