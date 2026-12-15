@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-15",
+  "node": "v22.23.5",
+  "zlib": "1.3.1-e00f703",
+  "brotli": "1.1.0",
+  "zstd": "1.5.7",
+  "files": {
+    "assets": 23,
+    "html": 18
+  },
+  "raw": {
+    "assets": 786437,
+    "html": 985376
+  },
+  "results": {
+    "assets": {
+      "gzip-1": {
+        "algo": "gzip",
+        "level": 1,
+        "bytes": 273077,
+        "kb": 266.7,
+        "pct": 34.7,
+        "compressMs": 8.2,
+        "decompressMs": 3.18
+      },
+      "gzip-6": {
+        "algo": "gzip",
+        "level": 6,
+        "bytes": 244165,
+        "kb": 238.4,
+        "pct": 31,
+        "compressMs": 16.9,
+        "decompressMs": 2.5
+      },
+      "gzip-9": {
+        "algo": "gzip",
+        "level": 9,
+        "bytes": 243688,
+        "kb": 238,
+        "pct": 31,
+        "compressMs": 17.1,
+        "decompressMs": 2.44
+      },
+      "br-4": {
+        "algo": "brotli",
+        "level": 4,
+        "bytes": 245995,
+        "kb": 240.2,
+        "pct": 31.3,
+        "compressMs": 10.8,
+        "decompressMs": 2.26
+      },
+      "br-6": {
+        "algo": "brotli",
+        "level": 6,
+        "bytes": 230251,
+        "kb": 224.9,
+        "pct": 29.3,
+        "compressMs": 21.1,
+        "decompressMs": 2.57
+      },
+      "br-11": {
+        "algo": "brotli",
+        "level": 11,
+        "bytes": 210729,
+        "kb": 205.8,
+        "pct": 26.8,
+        "compressMs": 1062.5,
+        "decompressMs": 3.04
+      },
+      "zstd-3": {
+        "algo": "zstd",
+        "level": 3,
+        "bytes": 254057,
+        "kb": 248.1,
+        "pct": 32.3,
+        "compressMs": 8,
+        "decompressMs": 2.06
+      },
+      "zstd-9": {
+        "algo": "zstd",
+        "level": 9,
+        "bytes": 235212,
+        "kb": 229.7,
+        "pct": 29.9,
+        "compressMs": 18.8,
+        "decompressMs": 1.93
+      },
+      "zstd-19": {
+        "algo": "zstd",
+        "level": 19,
+        "bytes": 227223,
+        "kb": 221.9,
+        "pct": 28.9,
+        "compressMs": 215.9,
+        "decompressMs": 2.05
+      }
+    },
+    "html": {
+      "gzip-1": {
+        "algo": "gzip",
+        "level": 1,
+        "bytes": 205561,
+        "kb": 200.7,
+        "pct": 20.9,
+        "compressMs": 5.3,
+        "decompressMs": 1.99
+      },
+      "gzip-6": {
+        "algo": "gzip",
+        "level": 6,
+        "bytes": 173041,
+        "kb": 169,
+        "pct": 17.6,
+        "compressMs": 11,
+        "decompressMs": 1.66
+      },
+      "gzip-9": {
+        "algo": "gzip",
+        "level": 9,
+        "bytes": 172085,
+        "kb": 168.1,
+        "pct": 17.5,
+        "compressMs": 15.8,
+        "decompressMs": 1.66
+      },
+      "br-4": {
+        "algo": "brotli",
+        "level": 4,
+        "bytes": 171780,
+        "kb": 167.8,
+        "pct": 17.4,
+        "compressMs": 8.5,
+        "decompressMs": 2.01
+      },
+      "br-6": {
+        "algo": "brotli",
+        "level": 6,
+        "bytes": 156659,
+        "kb": 153,
+        "pct": 15.9,
+        "compressMs": 14.4,
+        "decompressMs": 2.07
+      },
+      "br-11": {
+        "algo": "brotli",
+        "level": 11,
+        "bytes": 141538,
+        "kb": 138.2,
+        "pct": 14.4,
+        "compressMs": 1046.1,
+        "decompressMs": 2.38
+      },
+      "zstd-3": {
+        "algo": "zstd",
+        "level": 3,
+        "bytes": 183803,
+        "kb": 179.5,
+        "pct": 18.7,
+        "compressMs": 3.8,
+        "decompressMs": 1.55
+      },
+      "zstd-9": {
+        "algo": "zstd",
+        "level": 9,
+        "bytes": 164150,
+        "kb": 160.3,
+        "pct": 16.7,
+        "compressMs": 12.9,
+        "decompressMs": 1.51
+      },
+      "zstd-19": {
+        "algo": "zstd",
+        "level": 19,
+        "bytes": 157301,
+        "kb": 153.6,
+        "pct": 16,
+        "compressMs": 311,
+        "decompressMs": 1.61
+      }
+    }
+  }
+}

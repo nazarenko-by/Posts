@@ -1,0 +1,9 @@
+{
+  "name": "compression",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.15" },
+  "scripts": {
+    "bench": "node scripts/bench.mjs ../.next"
+  }
+}

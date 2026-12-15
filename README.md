@@ -86,6 +86,7 @@ npm run dev
 
 | Папка | Опис |
 |-------|------|
+| [Compression](Compression) | gzip, Brotli чи zstd на бандлі NBY Shop: розмір і час стискання |
 | [FontLoading](FontLoading) | next/font, Google Fonts `<link>` чи системний шрифт: LCP і CLS |
 | [ImageFormats](ImageFormats) | Одне фото в JPEG, WebP, AVIF і JPEG XL: скільки важить **однакова якість**? |
 | [LoadingWaterfall](LoadingWaterfall) | Один і той самий лендінг (шапка з мобільним меню, hero, три картки, FAQ-акордеон), зібраний трьома способами |
