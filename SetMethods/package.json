@@ -1,0 +1,12 @@
+{
+  "name": "set-methods",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/bench.js --bundle --minify --format=iife --outfile=public/bench.js",
+    "browsers": "playwright install chromium firefox webkit",
+    "bench": "npm run build && node scripts/run.mjs"
+  },
+  "dependencies": { "lodash-es": "^4.18.1" },
+  "devDependencies": { "esbuild": "0.28.2", "playwright": "^1.63.0" }
+}

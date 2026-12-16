@@ -101,6 +101,7 @@ npm run dev
 | [GroupBy](GroupBy) | Object.groupBy, reduce і lodash groupBy на 100 000 товарів |
 | [LoopRace](LoopRace) | for, for...of, forEach, reduce, map на 1 000 000 елементів |
 | [PromiseTimeline](PromiseTimeline) | Один дашборд, три запити, один із них падає |
+| [SetMethods](SetMethods) | Методи Set (`union`, `intersection`, `difference`) проти lodash і ручних циклів у трьох браузерах |
 | [StorageBrowsers](StorageBrowsers) | Той самий запис сховищ у Chromium, Firefox і WebKit |
 | [StorageSpeed](StorageSpeed) | Запис 10 000 ключів: localStorage, IndexedDB, cookies |
 
