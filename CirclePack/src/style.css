@@ -1,0 +1,9 @@
+:root { color-scheme: dark; --bg: #0f1729; --panel: #16213e; --line: #2a2c4a; --text: #e8ecfb; --muted: #8a93c7; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; background: var(--bg); color: var(--text); }
+header { padding: 16px 24px 0; }
+h1 { margin: 0; font-size: 22px; }
+#summary { margin: 4px 0; }
+.hint { margin: 0 0 8px; color: var(--muted); font-size: 14px; }
+#chart { display: block; width: min(100vw - 32px, 100vh - 140px); aspect-ratio: 1; margin: 0 auto; cursor: pointer; }
+#tip { position: fixed; pointer-events: none; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font: 13px ui-monospace, monospace; }
+text { pointer-events: none; font: 700 13px ui-monospace, monospace; }

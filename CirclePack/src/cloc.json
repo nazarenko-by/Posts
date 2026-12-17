@@ -1,0 +1,368 @@
+{"header" : {
+  "cloc_url"           : "github.com/AlDanial/cloc",
+  "cloc_version"       : "2.12",
+  "elapsed_seconds"    : 0.0427579879760742,
+  "n_files"            : 71,
+  "n_lines"            : 5907,
+  "files_per_second"   : 1660.50844206535,
+  "lines_per_second"   : 138149.624891268},
+"components/CheckoutForm.tsx" :{
+  "blank": 27,
+  "comment": 42,
+  "code": 458,
+  "language": "TypeScript"},
+"prisma/seed.ts" :{
+  "blank": 17,
+  "comment": 28,
+  "code": 419,
+  "language": "TypeScript"},
+"components/ShopHeader.tsx" :{
+  "blank": 18,
+  "comment": 33,
+  "code": 237,
+  "language": "TypeScript"},
+"components/AuthForm.tsx" :{
+  "blank": 19,
+  "comment": 12,
+  "code": 205,
+  "language": "TypeScript"},
+"components/admin/ProductForm.tsx" :{
+  "blank": 18,
+  "comment": 10,
+  "code": 160,
+  "language": "TypeScript"},
+"app/product/[slug]/page.tsx" :{
+  "blank": 21,
+  "comment": 23,
+  "code": 155,
+  "language": "TypeScript"},
+"app/account/page.tsx" :{
+  "blank": 13,
+  "comment": 11,
+  "code": 148,
+  "language": "TypeScript"},
+"components/CatalogFilters.tsx" :{
+  "blank": 13,
+  "comment": 14,
+  "code": 138,
+  "language": "TypeScript"},
+"components/admin/ProductsTable.tsx" :{
+  "blank": 14,
+  "comment": 6,
+  "code": 135,
+  "language": "TypeScript"},
+"app/checkout/actions.ts" :{
+  "blank": 17,
+  "comment": 18,
+  "code": 114,
+  "language": "TypeScript"},
+"components/BuyBoxActions.tsx" :{
+  "blank": 9,
+  "comment": 14,
+  "code": 111,
+  "language": "TypeScript"},
+"components/ReviewsSection.tsx" :{
+  "blank": 8,
+  "comment": 8,
+  "code": 101,
+  "language": "TypeScript"},
+"app/admin/actions.ts" :{
+  "blank": 21,
+  "comment": 15,
+  "code": 100,
+  "language": "TypeScript"},
+"app/page.tsx" :{
+  "blank": 12,
+  "comment": 16,
+  "code": 100,
+  "language": "TypeScript"},
+"prisma/schema.prisma" :{
+  "blank": 13,
+  "comment": 50,
+  "code": 91,
+  "language": "Prisma Schema"},
+"app/search/page.tsx" :{
+  "blank": 8,
+  "comment": 18,
+  "code": 81,
+  "language": "TypeScript"},
+"app/globals.css" :{
+  "blank": 10,
+  "comment": 13,
+  "code": 80,
+  "language": "CSS"},
+"components/CommandMenu.tsx" :{
+  "blank": 10,
+  "comment": 12,
+  "code": 78,
+  "language": "TypeScript"},
+"context/CartContext.tsx" :{
+  "blank": 16,
+  "comment": 21,
+  "code": 78,
+  "language": "TypeScript"},
+"components/ProductCard.tsx" :{
+  "blank": 8,
+  "comment": 12,
+  "code": 77,
+  "language": "TypeScript"},
+"components/EmptyState.tsx" :{
+  "blank": 8,
+  "comment": 10,
+  "code": 69,
+  "language": "TypeScript"},
+"app/auth/actions.ts" :{
+  "blank": 15,
+  "comment": 8,
+  "code": 67,
+  "language": "TypeScript"},
+"components/Hero.tsx" :{
+  "blank": 6,
+  "comment": 3,
+  "code": 66,
+  "language": "TypeScript"},
+"app/admin/layout.tsx" :{
+  "blank": 7,
+  "comment": 15,
+  "code": 62,
+  "language": "TypeScript"},
+"components/ProductTabs.tsx" :{
+  "blank": 6,
+  "comment": 6,
+  "code": 60,
+  "language": "TypeScript"},
+"app/product/[slug]/opengraph-image.tsx" :{
+  "blank": 5,
+  "comment": 14,
+  "code": 58,
+  "language": "TypeScript"},
+"app/layout.tsx" :{
+  "blank": 4,
+  "comment": 32,
+  "code": 56,
+  "language": "TypeScript"},
+"lib/jwt.ts" :{
+  "blank": 16,
+  "comment": 12,
+  "code": 56,
+  "language": "TypeScript"},
+"components/Footer.tsx" :{
+  "blank": 5,
+  "comment": 3,
+  "code": 54,
+  "language": "TypeScript"},
+"components/ProductGallery.tsx" :{
+  "blank": 4,
+  "comment": 7,
+  "code": 54,
+  "language": "TypeScript"},
+"components/WishlistGrid.tsx" :{
+  "blank": 9,
+  "comment": 16,
+  "code": 53,
+  "language": "TypeScript"},
+"lib/slugify.ts" :{
+  "blank": 2,
+  "comment": 7,
+  "code": 53,
+  "language": "TypeScript"},
+"lib/auth.ts" :{
+  "blank": 12,
+  "comment": 12,
+  "code": 50,
+  "language": "TypeScript"},
+"context/WishlistContext.tsx" :{
+  "blank": 11,
+  "comment": 15,
+  "code": 46,
+  "language": "TypeScript"},
+"lib/card.ts" :{
+  "blank": 6,
+  "comment": 9,
+  "code": 43,
+  "language": "TypeScript"},
+"components/ToastViewport.tsx" :{
+  "blank": 3,
+  "comment": 8,
+  "code": 40,
+  "language": "TypeScript"},
+"components/PaymentDeclinedModal.tsx" :{
+  "blank": 2,
+  "comment": 6,
+  "code": 38,
+  "language": "TypeScript"},
+"lib/checkout-schema.ts" :{
+  "blank": 7,
+  "comment": 12,
+  "code": 38,
+  "language": "TypeScript"},
+"app/error.tsx" :{
+  "blank": 3,
+  "comment": 10,
+  "code": 37,
+  "language": "TypeScript"},
+"store/toastStore.ts" :{
+  "blank": 9,
+  "comment": 11,
+  "code": 35,
+  "language": "TypeScript"},
+"lib/mock-stripe.ts" :{
+  "blank": 3,
+  "comment": 12,
+  "code": 34,
+  "language": "TypeScript"},
+"components/ProductGridSkeleton.tsx" :{
+  "blank": 2,
+  "comment": 7,
+  "code": 32,
+  "language": "TypeScript"},
+"components/ui/button.tsx" :{
+  "blank": 5,
+  "comment": 9,
+  "code": 32,
+  "language": "TypeScript"},
+"app/not-found.tsx" :{
+  "blank": 4,
+  "comment": 7,
+  "code": 31,
+  "language": "TypeScript"},
+"lib/reviews.ts" :{
+  "blank": 6,
+  "comment": 4,
+  "code": 28,
+  "language": "TypeScript"},
+"components/ThemeToggle.tsx" :{
+  "blank": 3,
+  "comment": 5,
+  "code": 27,
+  "language": "TypeScript"},
+"app/sitemap.ts" :{
+  "blank": 4,
+  "comment": 7,
+  "code": 25,
+  "language": "TypeScript"},
+"lib/product-schema.ts" :{
+  "blank": 3,
+  "comment": 4,
+  "code": 24,
+  "language": "TypeScript"},
+"app/wishlist/page.tsx" :{
+  "blank": 4,
+  "comment": 6,
+  "code": 22,
+  "language": "TypeScript"},
+"components/RatingStars.tsx" :{
+  "blank": 2,
+  "comment": 4,
+  "code": 21,
+  "language": "TypeScript"},
+"app/api/products/route.ts" :{
+  "blank": 5,
+  "comment": 8,
+  "code": 19,
+  "language": "TypeScript"},
+"app/admin/products/page.tsx" :{
+  "blank": 3,
+  "comment": 3,
+  "code": 18,
+  "language": "TypeScript"},
+"app/auth/page.tsx" :{
+  "blank": 4,
+  "comment": 8,
+  "code": 18,
+  "language": "TypeScript"},
+"lib/pricing.ts" :{
+  "blank": 4,
+  "comment": 4,
+  "code": 18,
+  "language": "TypeScript"},
+"components/ThemeProvider.tsx" :{
+  "blank": 3,
+  "comment": 14,
+  "code": 17,
+  "language": "TypeScript"},
+"lib/checkout-state.ts" :{
+  "blank": 3,
+  "comment": 8,
+  "code": 16,
+  "language": "TypeScript"},
+"app/loading.tsx" :{
+  "blank": 2,
+  "comment": 6,
+  "code": 13,
+  "language": "TypeScript"},
+"app/robots.ts" :{
+  "blank": 2,
+  "comment": 6,
+  "code": 13,
+  "language": "TypeScript"},
+"lib/mock-email.ts" :{
+  "blank": 1,
+  "comment": 7,
+  "code": 12,
+  "language": "TypeScript"},
+"lib/prisma.ts" :{
+  "blank": 4,
+  "comment": 3,
+  "code": 12,
+  "language": "TypeScript"},
+"lib/auth-schema.ts" :{
+  "blank": 4,
+  "comment": 4,
+  "code": 11,
+  "language": "TypeScript"},
+"hooks/useDebounce.ts" :{
+  "blank": 4,
+  "comment": 6,
+  "code": 10,
+  "language": "TypeScript"},
+"app/checkout/page.tsx" :{
+  "blank": 2,
+  "comment": 8,
+  "code": 9,
+  "language": "TypeScript"},
+"app/search/loading.tsx" :{
+  "blank": 1,
+  "comment": 4,
+  "code": 9,
+  "language": "TypeScript"},
+"lib/require-admin.ts" :{
+  "blank": 1,
+  "comment": 4,
+  "code": 8,
+  "language": "TypeScript"},
+"lib/format.ts" :{
+  "blank": 0,
+  "comment": 4,
+  "code": 7,
+  "language": "TypeScript"},
+"lib/auth-state.ts" :{
+  "blank": 3,
+  "comment": 4,
+  "code": 6,
+  "language": "TypeScript"},
+"lib/products.ts" :{
+  "blank": 1,
+  "comment": 9,
+  "code": 5,
+  "language": "TypeScript"},
+"lib/site.ts" :{
+  "blank": 0,
+  "comment": 7,
+  "code": 5,
+  "language": "TypeScript"},
+"lib/utils.ts" :{
+  "blank": 1,
+  "comment": 2,
+  "code": 5,
+  "language": "TypeScript"},
+"lib/order-number.ts" :{
+  "blank": 0,
+  "comment": 4,
+  "code": 3,
+  "language": "TypeScript"},
+"SUM": {
+  "blank": 516,
+  "comment": 780,
+  "code": 4611,
+  "nFiles": 71} }
