@@ -82,6 +82,7 @@ npm run dev
 | [FluidType](FluidType) | Один заголовок трьома способами: **`40px`**, **`2.5rem`** і **`clamp()`**. |
 | [HasSelector](HasSelector) | Форма з валідацією без JS-стану: `:has()` і `:user-invalid` проти React Hook Form |
 | [PopoverDialog](PopoverDialog) | Модалка без JS: `<dialog>` і `popover` проти Radix Dialog — вага й доступність |
+| [ScrollTimeline](ScrollTimeline) | Індикатор читання без JS: `animation-timeline: scroll()` проти scroll-слухача |
 
 ## Швидкість сторінки
 

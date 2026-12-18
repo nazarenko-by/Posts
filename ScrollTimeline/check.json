@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-18",
+  "correctness": {
+    "chromium": {
+      "version": "158.0.8127.107",
+      "supported": true,
+      "pts": [
+        {
+          "scroll": 0,
+          "scaleX": 0,
+          "visible": true
+        },
+        {
+          "scroll": 0.25,
+          "scaleX": 0.25,
+          "visible": true
+        },
+        {
+          "scroll": 0.5,
+          "scaleX": 0.5,
+          "visible": true
+        },
+        {
+          "scroll": 0.75,
+          "scaleX": 0.75,
+          "visible": true
+        },
+        {
+          "scroll": 1,
+          "scaleX": 1,
+          "visible": true
+        }
+      ]
+    },
+    "firefox": {
+      "version": "155.0",
+      "supported": false,
+      "pts": [
+        {
+          "scroll": 0,
+          "scaleX": null,
+          "visible": false
+        },
+        {
+          "scroll": 0.25,
+          "scaleX": null,
+          "visible": false
+        },
+        {
+          "scroll": 0.5,
+          "scaleX": null,
+          "visible": false
+        },
+        {
+          "scroll": 0.75,
+          "scaleX": null,
+          "visible": false
+        },
+        {
+          "scroll": 1,
+          "scaleX": null,
+          "visible": false
+        }
+      ]
+    },
+    "webkit": {
+      "version": "26.6",
+      "supported": true,
+      "pts": [
+        {
+          "scroll": 0,
+          "scaleX": 0,
+          "visible": true
+        },
+        {
+          "scroll": 0.25,
+          "scaleX": 0.25,
+          "visible": true
+        },
+        {
+          "scroll": 0.5,
+          "scaleX": 0.5,
+          "visible": true
+        },
+        {
+          "scroll": 0.75,
+          "scaleX": 0.75,
+          "visible": true
+        },
+        {
+          "scroll": 1,
+          "scaleX": 1,
+          "visible": true
+        }
+      ]
+    }
+  },
+  "mainThread": {
+    "css-only": {
+      "scriptMs": 0,
+      "calls": 0,
+      "runs": [
+        {
+          "scriptMs": 0,
+          "calls": 0,
+          "scrollY": 4453
+        },
+        {
+          "scriptMs": 0,
+          "calls": 0,
+          "scrollY": 4453
+        },
+        {
+          "scriptMs": 0,
+          "calls": 0,
+          "scrollY": 4453
+        },
+        {
+          "scriptMs": 0,
+          "calls": 0,
+          "scrollY": 4453
+        },
+        {
+          "scriptMs": 0,
+          "calls": 0,
+          "scrollY": 4453
+        }
+      ]
+    },
+    "js-only": {
+      "scriptMs": 29.5,
+      "calls": 60,
+      "runs": [
+        {
+          "scriptMs": 29.5,
+          "calls": 60,
+          "scrollY": 6000
+        },
+        {
+          "scriptMs": 30.8,
+          "calls": 60,
+          "scrollY": 6000
+        },
+        {
+          "scriptMs": 33.7,
+          "calls": 60,
+          "scrollY": 6000
+        },
+        {
+          "scriptMs": 28.3,
+          "calls": 60,
+          "scrollY": 6000
+        },
+        {
+          "scriptMs": 22.1,
+          "calls": 60,
+          "scrollY": 6000
+        }
+      ]
+    },
+    "chromium": "158.0.8127.107"
+  }
+}

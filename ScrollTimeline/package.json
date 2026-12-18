@@ -1,0 +1,11 @@
+{
+  "name": "scroll-timeline",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "browsers": "playwright install chromium firefox webkit",
+    "serve": "npx serve public",
+    "check": "node scripts/check.mjs"
+  },
+  "devDependencies": { "playwright": "^1.63.0" }
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="uk">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Індикатор читання: CSS проти JS</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; font: 18px/1.7 system-ui, sans-serif; background: #0f1729; color: #c0caf5; }
+  article { max-width: 640px; margin: 0 auto; padding: 72px 20px 40vh; }
+  h1 { color: #e8ecfb; }
+  .bar { position: fixed; left: 0; right: 0; height: 10px; transform-origin: 0 50%; }
+
+  /* 1. CSS: прогрес прив'язаний до прокрутки сторінки - жодного JS */
+  .bar.css { top: 0; background: #9ece6a; animation: grow linear both; animation-timeline: scroll(root block); }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  /* браузер без scroll-driven animations (Firefox до 159): ховаємо смугу, а не показуємо повну */
+  @supports not (animation-timeline: scroll()) { .bar.css { display: none; } }
+
+  /* 2. JS: класичний scroll-слухач (для порівняння) */
+  .bar.js { top: 14px; background: #f7768e; transform: scaleX(0); }
+</style>
+<div class="bar css" aria-hidden="true"></div>
+<div class="bar js" aria-hidden="true"></div>
+<article id="a"></article>
+<script>
+  // Текст статті - просто багато абзаців.
+  const a = document.getElementById("a");
+  a.innerHTML = "<h1>Як ми рахували кошик</h1>" + Array.from({ length: 60 }, (_, i) =>
+    `<p>Абзац ${i + 1}. Індикатор зверху показує, скільки статті прочитано. Зелений - на CSS scroll-driven animations, червоний - на scroll-слухачі в JavaScript.</p>`).join("");
+
+  // JS-версія індикатора: слухач прокрутки + requestAnimationFrame
+  const bar = document.querySelector(".bar.js");
+  let ticking = false;
+  window.__jsCalls = 0;
+  addEventListener("scroll", () => {
+    window.__jsCalls++;
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      const max = document.documentElement.scrollHeight - innerHeight;
+      bar.style.transform = `scaleX(${scrollY / max})`;
+      ticking = false;
+    });
+  }, { passive: true });
+</script>
